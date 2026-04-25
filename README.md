@@ -40,7 +40,11 @@ Icon Arena is not a static site; it is a full-fledged **Serverless Discovery Eng
 
 ## 🛡️ License & Contributing
 
-This project is released under an **Open Source License**. The community is welcome to fork the repository, suggest improvements, and integrate the infrastructure into their workflows.
+This project's source code and infrastructure are released under the **MIT License**. The community is welcome to fork the repository, suggest improvements, and integrate the infrastructure into their workflows.
+
+> **⚠️ IMPORTANT LEGAL NOTICE REGARDING ICON ASSETS:**
+> The MIT License applies **ONLY** to the source code, architecture, and backend infrastructure of the Icon Arena search engine. 
+> The actual icon assets (SVG/PNG files) and associated metadata hosted or indexed by this platform are **NOT** covered by this repository's MIT License. All icon assets remain the intellectual property of their respective original creators and are subject to their own upstream licenses (e.g., Apache 2.0, MIT, GPL, CC BY). Users must review and comply with the specific licenses of the upstream icon providers before using any downloaded assets.
 
 ---
 <div align="center">
