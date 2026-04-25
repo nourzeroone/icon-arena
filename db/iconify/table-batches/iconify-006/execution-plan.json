@@ -1,0 +1,1273 @@
+{
+  "chunkId": "iconify-006",
+  "generatedAt": "2026-04-20T19:33:36.932Z",
+  "dbName": "icon-arena-db",
+  "executionOrder": [
+    "packages",
+    "icons",
+    "icon_formats",
+    "icon_tags",
+    "icon_aliases"
+  ],
+  "counts": {
+    "icons": 4966,
+    "icon_formats": 4966,
+    "icon_tags": 26418,
+    "icon_aliases": 128
+  },
+  "totalFiles": 139,
+  "totalRows": 36479,
+  "steps": [
+    {
+      "sequence": 1,
+      "table": "packages",
+      "batchIndex": null,
+      "rows": 1,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\packages.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\packages.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 2,
+      "table": "icons",
+      "batchIndex": 1,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0001.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0001.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 3,
+      "table": "icons",
+      "batchIndex": 2,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0002.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0002.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 4,
+      "table": "icons",
+      "batchIndex": 3,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0003.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0003.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 5,
+      "table": "icons",
+      "batchIndex": 4,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0004.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0004.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 6,
+      "table": "icons",
+      "batchIndex": 5,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0005.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0005.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 7,
+      "table": "icons",
+      "batchIndex": 6,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0006.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0006.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 8,
+      "table": "icons",
+      "batchIndex": 7,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0007.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0007.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 9,
+      "table": "icons",
+      "batchIndex": 8,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0008.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0008.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 10,
+      "table": "icons",
+      "batchIndex": 9,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0009.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0009.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 11,
+      "table": "icons",
+      "batchIndex": 10,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0010.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0010.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 12,
+      "table": "icons",
+      "batchIndex": 11,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0011.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0011.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 13,
+      "table": "icons",
+      "batchIndex": 12,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0012.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0012.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 14,
+      "table": "icons",
+      "batchIndex": 13,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0013.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0013.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 15,
+      "table": "icons",
+      "batchIndex": 14,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0014.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0014.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 16,
+      "table": "icons",
+      "batchIndex": 15,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0015.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0015.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 17,
+      "table": "icons",
+      "batchIndex": 16,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0016.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0016.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 18,
+      "table": "icons",
+      "batchIndex": 17,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0017.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0017.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 19,
+      "table": "icons",
+      "batchIndex": 18,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0018.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0018.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 20,
+      "table": "icons",
+      "batchIndex": 19,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0019.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0019.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 21,
+      "table": "icons",
+      "batchIndex": 20,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0020.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0020.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 22,
+      "table": "icons",
+      "batchIndex": 21,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0021.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0021.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 23,
+      "table": "icons",
+      "batchIndex": 22,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0022.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0022.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 24,
+      "table": "icons",
+      "batchIndex": 23,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0023.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0023.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 25,
+      "table": "icons",
+      "batchIndex": 24,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0024.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0024.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 26,
+      "table": "icons",
+      "batchIndex": 25,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0025.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0025.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 27,
+      "table": "icons",
+      "batchIndex": 26,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0026.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0026.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 28,
+      "table": "icons",
+      "batchIndex": 27,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0027.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0027.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 29,
+      "table": "icons",
+      "batchIndex": 28,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0028.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0028.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 30,
+      "table": "icons",
+      "batchIndex": 29,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0029.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0029.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 31,
+      "table": "icons",
+      "batchIndex": 30,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0030.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0030.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 32,
+      "table": "icons",
+      "batchIndex": 31,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0031.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0031.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 33,
+      "table": "icons",
+      "batchIndex": 32,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0032.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0032.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 34,
+      "table": "icons",
+      "batchIndex": 33,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0033.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0033.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 35,
+      "table": "icons",
+      "batchIndex": 34,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0034.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0034.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 36,
+      "table": "icons",
+      "batchIndex": 35,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0035.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0035.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 37,
+      "table": "icons",
+      "batchIndex": 36,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0036.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0036.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 38,
+      "table": "icons",
+      "batchIndex": 37,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0037.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0037.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 39,
+      "table": "icons",
+      "batchIndex": 38,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0038.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0038.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 40,
+      "table": "icons",
+      "batchIndex": 39,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0039.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0039.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 41,
+      "table": "icons",
+      "batchIndex": 40,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0040.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0040.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 42,
+      "table": "icons",
+      "batchIndex": 41,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0041.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0041.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 43,
+      "table": "icons",
+      "batchIndex": 42,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0042.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0042.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 44,
+      "table": "icons",
+      "batchIndex": 43,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0043.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0043.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 45,
+      "table": "icons",
+      "batchIndex": 44,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0044.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0044.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 46,
+      "table": "icons",
+      "batchIndex": 45,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0045.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0045.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 47,
+      "table": "icons",
+      "batchIndex": 46,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0046.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0046.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 48,
+      "table": "icons",
+      "batchIndex": 47,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0047.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0047.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 49,
+      "table": "icons",
+      "batchIndex": 48,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0048.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0048.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 50,
+      "table": "icons",
+      "batchIndex": 49,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0049.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0049.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 51,
+      "table": "icons",
+      "batchIndex": 50,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0050.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0050.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 52,
+      "table": "icons",
+      "batchIndex": 51,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0051.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0051.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 53,
+      "table": "icons",
+      "batchIndex": 52,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0052.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0052.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 54,
+      "table": "icons",
+      "batchIndex": 53,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0053.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0053.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 55,
+      "table": "icons",
+      "batchIndex": 54,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0054.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0054.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 56,
+      "table": "icons",
+      "batchIndex": 55,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0055.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0055.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 57,
+      "table": "icons",
+      "batchIndex": 56,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0056.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0056.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 58,
+      "table": "icons",
+      "batchIndex": 57,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0057.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0057.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 59,
+      "table": "icons",
+      "batchIndex": 58,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0058.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0058.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 60,
+      "table": "icons",
+      "batchIndex": 59,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0059.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0059.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 61,
+      "table": "icons",
+      "batchIndex": 60,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0060.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0060.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 62,
+      "table": "icons",
+      "batchIndex": 61,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0061.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0061.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 63,
+      "table": "icons",
+      "batchIndex": 62,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0062.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0062.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 64,
+      "table": "icons",
+      "batchIndex": 63,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0063.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0063.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 65,
+      "table": "icons",
+      "batchIndex": 64,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0064.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0064.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 66,
+      "table": "icons",
+      "batchIndex": 65,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0065.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0065.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 67,
+      "table": "icons",
+      "batchIndex": 66,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0066.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0066.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 68,
+      "table": "icons",
+      "batchIndex": 67,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0067.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0067.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 69,
+      "table": "icons",
+      "batchIndex": 68,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0068.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0068.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 70,
+      "table": "icons",
+      "batchIndex": 69,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0069.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0069.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 71,
+      "table": "icons",
+      "batchIndex": 70,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0070.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0070.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 72,
+      "table": "icons",
+      "batchIndex": 71,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0071.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0071.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 73,
+      "table": "icons",
+      "batchIndex": 72,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0072.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0072.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 74,
+      "table": "icons",
+      "batchIndex": 73,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0073.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0073.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 75,
+      "table": "icons",
+      "batchIndex": 74,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0074.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0074.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 76,
+      "table": "icons",
+      "batchIndex": 75,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0075.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0075.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 77,
+      "table": "icons",
+      "batchIndex": 76,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0076.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0076.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 78,
+      "table": "icons",
+      "batchIndex": 77,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0077.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0077.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 79,
+      "table": "icons",
+      "batchIndex": 78,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0078.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0078.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 80,
+      "table": "icons",
+      "batchIndex": 79,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0079.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0079.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 81,
+      "table": "icons",
+      "batchIndex": 80,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0080.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0080.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 82,
+      "table": "icons",
+      "batchIndex": 81,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0081.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0081.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 83,
+      "table": "icons",
+      "batchIndex": 82,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0082.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0082.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 84,
+      "table": "icons",
+      "batchIndex": 83,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0083.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0083.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 85,
+      "table": "icons",
+      "batchIndex": 84,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0084.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0084.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 86,
+      "table": "icons",
+      "batchIndex": 85,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0085.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0085.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 87,
+      "table": "icons",
+      "batchIndex": 86,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0086.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0086.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 88,
+      "table": "icons",
+      "batchIndex": 87,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0087.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0087.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 89,
+      "table": "icons",
+      "batchIndex": 88,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0088.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0088.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 90,
+      "table": "icons",
+      "batchIndex": 89,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0089.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0089.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 91,
+      "table": "icons",
+      "batchIndex": 90,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0090.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0090.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 92,
+      "table": "icons",
+      "batchIndex": 91,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0091.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0091.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 93,
+      "table": "icons",
+      "batchIndex": 92,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0092.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0092.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 94,
+      "table": "icons",
+      "batchIndex": 93,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0093.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0093.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 95,
+      "table": "icons",
+      "batchIndex": 94,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0094.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0094.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 96,
+      "table": "icons",
+      "batchIndex": 95,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0095.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0095.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 97,
+      "table": "icons",
+      "batchIndex": 96,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0096.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0096.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 98,
+      "table": "icons",
+      "batchIndex": 97,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0097.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0097.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 99,
+      "table": "icons",
+      "batchIndex": 98,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0098.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0098.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 100,
+      "table": "icons",
+      "batchIndex": 99,
+      "rows": 50,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0099.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0099.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 101,
+      "table": "icons",
+      "batchIndex": 100,
+      "rows": 16,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0100.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0100.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 102,
+      "table": "icon_formats",
+      "batchIndex": 1,
+      "rows": 500,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0001.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0001.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 103,
+      "table": "icon_formats",
+      "batchIndex": 2,
+      "rows": 500,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0002.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0002.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 104,
+      "table": "icon_formats",
+      "batchIndex": 3,
+      "rows": 500,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0003.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0003.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 105,
+      "table": "icon_formats",
+      "batchIndex": 4,
+      "rows": 500,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0004.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0004.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 106,
+      "table": "icon_formats",
+      "batchIndex": 5,
+      "rows": 500,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0005.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0005.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 107,
+      "table": "icon_formats",
+      "batchIndex": 6,
+      "rows": 500,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0006.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0006.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 108,
+      "table": "icon_formats",
+      "batchIndex": 7,
+      "rows": 500,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0007.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0007.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 109,
+      "table": "icon_formats",
+      "batchIndex": 8,
+      "rows": 500,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0008.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0008.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 110,
+      "table": "icon_formats",
+      "batchIndex": 9,
+      "rows": 500,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0009.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0009.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 111,
+      "table": "icon_formats",
+      "batchIndex": 10,
+      "rows": 466,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0010.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0010.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 112,
+      "table": "icon_tags",
+      "batchIndex": 1,
+      "rows": 1000,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0001.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0001.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 113,
+      "table": "icon_tags",
+      "batchIndex": 2,
+      "rows": 1000,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0002.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0002.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 114,
+      "table": "icon_tags",
+      "batchIndex": 3,
+      "rows": 1000,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0003.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0003.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 115,
+      "table": "icon_tags",
+      "batchIndex": 4,
+      "rows": 1000,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0004.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0004.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 116,
+      "table": "icon_tags",
+      "batchIndex": 5,
+      "rows": 1000,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0005.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0005.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 117,
+      "table": "icon_tags",
+      "batchIndex": 6,
+      "rows": 1000,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0006.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0006.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 118,
+      "table": "icon_tags",
+      "batchIndex": 7,
+      "rows": 1000,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0007.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0007.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 119,
+      "table": "icon_tags",
+      "batchIndex": 8,
+      "rows": 1000,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0008.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0008.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 120,
+      "table": "icon_tags",
+      "batchIndex": 9,
+      "rows": 1000,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0009.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0009.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 121,
+      "table": "icon_tags",
+      "batchIndex": 10,
+      "rows": 1000,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0010.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0010.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 122,
+      "table": "icon_tags",
+      "batchIndex": 11,
+      "rows": 1000,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0011.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0011.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 123,
+      "table": "icon_tags",
+      "batchIndex": 12,
+      "rows": 1000,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0012.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0012.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 124,
+      "table": "icon_tags",
+      "batchIndex": 13,
+      "rows": 1000,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0013.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0013.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 125,
+      "table": "icon_tags",
+      "batchIndex": 14,
+      "rows": 1000,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0014.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0014.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 126,
+      "table": "icon_tags",
+      "batchIndex": 15,
+      "rows": 1000,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0015.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0015.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 127,
+      "table": "icon_tags",
+      "batchIndex": 16,
+      "rows": 1000,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0016.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0016.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 128,
+      "table": "icon_tags",
+      "batchIndex": 17,
+      "rows": 1000,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0017.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0017.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 129,
+      "table": "icon_tags",
+      "batchIndex": 18,
+      "rows": 1000,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0018.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0018.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 130,
+      "table": "icon_tags",
+      "batchIndex": 19,
+      "rows": 1000,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0019.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0019.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 131,
+      "table": "icon_tags",
+      "batchIndex": 20,
+      "rows": 1000,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0020.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0020.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 132,
+      "table": "icon_tags",
+      "batchIndex": 21,
+      "rows": 1000,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0021.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0021.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 133,
+      "table": "icon_tags",
+      "batchIndex": 22,
+      "rows": 1000,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0022.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0022.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 134,
+      "table": "icon_tags",
+      "batchIndex": 23,
+      "rows": 1000,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0023.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0023.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 135,
+      "table": "icon_tags",
+      "batchIndex": 24,
+      "rows": 1000,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0024.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0024.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 136,
+      "table": "icon_tags",
+      "batchIndex": 25,
+      "rows": 1000,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0025.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0025.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 137,
+      "table": "icon_tags",
+      "batchIndex": 26,
+      "rows": 1000,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0026.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0026.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 138,
+      "table": "icon_tags",
+      "batchIndex": 27,
+      "rows": 418,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0027.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0027.sql",
+      "dbName": "icon-arena-db"
+    },
+    {
+      "sequence": 139,
+      "table": "icon_aliases",
+      "batchIndex": 1,
+      "rows": 128,
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_aliases\\icon_aliases.batch-0001.sql",
+      "relativePath": "db\\iconify\\table-batches\\iconify-006\\icon_aliases\\icon_aliases.batch-0001.sql",
+      "dbName": "icon-arena-db"
+    }
+  ]
+}

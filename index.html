@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+        content="Icon Arena - A massive, free, open-source icon repository for designers and developers. Download or copy SVG/PNG icons for any project." />
+  <meta name="theme-color" content="#6C63FF" />
+
+  
+  <meta property="og:type"        content="website" />
+  <meta property="og:title"       content="Icon Arena - Free Open-Source Icon Repository" />
+  <meta property="og:description" content="Thousands of free SVG & PNG icons for designers and developers." />
+  <meta property="og:image"       content="assets/og-image.png" />
+
+  <title>Icon Arena - Free Open-Source Icon Repository</title>
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/site-icon.png" />
+  <link rel="apple-touch-icon" href="assets/site-icon.png" />
+
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  
+  <link rel="stylesheet" href="css/style.css?v=20260414_001" />
+
+  
+  <script src="js/theme-engine.js?v=20260417_002"></script>
+<script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+<script src="js/resolver-registry.js?v=20260422_001"></script>
+</head>
+
+<body>
+
+  
+  <div class="app-shell">
+
+    
+    <header class="app-header" role="banner">
+
+      
+      <button class="btn-menu"
+              id="btn-menu"
+              aria-label="Open filters sidebar"
+              aria-expanded="false"
+              aria-controls="app-sidebar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+             aria-hidden="true">
+          <line x1="3"  y1="6"  x2="21" y2="6" />
+          <line x1="3"  y1="12" x2="21" y2="12"/>
+          <line x1="3"  y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+
+      
+      <a class="header-logo" href="/" aria-label="Icon Arena - Home">
+        <div class="header-logo__icon" aria-hidden="true">
+          <img class="header-logo__icon-image" src="assets/site-icon.png" alt="" />
+        </div>
+        <div class="header-logo__wordmark">
+          <span class="header-logo__name">Icon Arena</span>
+        </div>
+      </a>
+
+      
+      <form class="search-wrapper" id="search-form" role="search">
+        
+        <button class="search-submit"
+                id="search-submit"
+                type="submit"
+                aria-label="Run search"
+                title="Search">
+          <svg class="search-wrapper__icon" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2" stroke-linecap="round"
+               stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+        </button>
+
+        <label for="search-input" class="sr-only">Search icons by name or tag</label>
+        <input
+          type="search"
+          id="search-input"
+          class="search-input"
+          placeholder="Search icons by name, tag..."
+          autocomplete="off"
+          autocorrect="off"
+          autocapitalize="off"
+          spellcheck="false"
+          aria-label="Search icons"
+        />
+
+        
+        <button class="search-clear"
+                id="search-clear"
+                type="button"
+                aria-label="Clear search"
+                title="Clear search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6"  y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </form>
+
+      
+      <div class="header-actions">
+        <div class="theme-menu" id="theme-menu">
+          <button class="theme-menu__button"
+                  id="theme-menu-button"
+                  type="button"
+                  aria-label="Open theme colors"
+                  aria-expanded="false"
+                  aria-controls="theme-menu-popover">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                 aria-hidden="true">
+              <path d="M12 3a9 9 0 0 0 0 18h1a3 3 0 0 0 0-6h-1a3 3 0 0 1 0-6h1a3 3 0 0 0 0-6h-1z"/>
+              <circle cx="8" cy="9" r="1.2" fill="currentColor" stroke="none"/>
+              <circle cx="16" cy="8" r="1.2" fill="currentColor" stroke="none"/>
+              <circle cx="17" cy="15" r="1.2" fill="currentColor" stroke="none"/>
+              <circle cx="9" cy="16" r="1.2" fill="currentColor" stroke="none"/>
+            </svg>
+          </button>
+          <div class="theme-menu__popover hidden"
+               id="theme-menu-popover"
+               role="dialog"
+               aria-label="Theme colors">
+            <div class="theme-picker">
+              <div class="theme-picker__label">Theme Colors</div>
+              <div class="theme-picker-grid" role="group" aria-label="Choose theme color">
+                <button type="button" class="theme-swatch" data-theme-choice="light" aria-label="Theme light" aria-pressed="false" style="--theme-swatch-color:#d9e0ea;"></button>
+                <button type="button" class="theme-swatch" data-theme-choice="dark" aria-label="Theme dark" aria-pressed="false" style="--theme-swatch-color:#181a1f;"></button>
+                <button type="button" class="theme-swatch" data-theme-choice="purple" aria-label="Theme purple" aria-pressed="false" style="--theme-swatch-color:#7c3aed;"></button>
+                <button type="button" class="theme-swatch" data-theme-choice="blue" aria-label="Theme blue" aria-pressed="false" style="--theme-swatch-color:#2563eb;"></button>
+                <button type="button" class="theme-swatch" data-theme-choice="cyan" aria-label="Theme cyan" aria-pressed="false" style="--theme-swatch-color:#0891b2;"></button>
+                <button type="button" class="theme-swatch" data-theme-choice="teal" aria-label="Theme teal" aria-pressed="false" style="--theme-swatch-color:#0f766e;"></button>
+                <button type="button" class="theme-swatch" data-theme-choice="green" aria-label="Theme green" aria-pressed="false" style="--theme-swatch-color:#2f855a;"></button>
+                <button type="button" class="theme-swatch" data-theme-choice="yellow" aria-label="Theme yellow" aria-pressed="false" style="--theme-swatch-color:#ca8a04;"></button>
+                <button type="button" class="theme-swatch" data-theme-choice="orange" aria-label="Theme orange" aria-pressed="false" style="--theme-swatch-color:#ea580c;"></button>
+                <button type="button" class="theme-swatch" data-theme-choice="red" aria-label="Theme red" aria-pressed="false" style="--theme-swatch-color:#dc2626;"></button>
+                <button type="button" class="theme-swatch" data-theme-choice="pink" aria-label="Theme pink" aria-pressed="false" style="--theme-swatch-color:#db2777;"></button>
+                <button type="button" class="theme-swatch" data-theme-choice="rose" aria-label="Theme rose" aria-pressed="false" style="--theme-swatch-color:#e11d48;"></button>
+                <button type="button" class="theme-swatch" data-theme-choice="brown" aria-label="Theme brown" aria-pressed="false" style="--theme-swatch-color:#8b5e3c;"></button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a class="btn-github"
+           id="btn-sources"
+           href="/sources.html"
+           aria-label="Open licensing and sources">
+          <span>Licensing &amp; sources</span>
+        </a>
+      </div>
+
+    </header>
+    
+
+    
+    <aside class="app-sidebar"
+           id="app-sidebar"
+           role="complementary"
+           aria-label="Icon filters">
+
+      
+      <div class="sidebar-header">
+        <span class="sidebar-header__title">Filters</span>
+        <button class="sidebar-reset-btn"
+                id="sidebar-reset"
+                title="Reset all filters">
+          Reset all
+        </button>
+      </div>
+
+      
+      <div class="filter-section" id="filter-section-category">
+        <button class="filter-toggle"
+                aria-expanded="true"
+                aria-controls="filter-body-category">
+          <span class="filter-toggle__label">
+            
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                 aria-hidden="true">
+              <rect x="3"  y="3"  width="7" height="7"/>
+              <rect x="14" y="3"  width="7" height="7"/>
+              <rect x="14" y="14" width="7" height="7"/>
+              <rect x="3"  y="14" width="7" height="7"/>
+            </svg>
+            Types
+          </span>
+          
+          <svg class="filter-toggle__chevron" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+               stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9"/>
+          </svg>
+        </button>
+
+        <div class="filter-body" id="filter-body-category">
+
+          
+          <label class="filter-item" data-type="checkbox">
+            <input type="checkbox"
+                   class="filter-checkbox"
+                   data-filter-type="category"
+                   data-filter-value="UI Actions" />
+            <span class="filter-item__mark">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="3.5" stroke-linecap="round"
+                   stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </span>
+            <span class="filter-item__text">UI Actions</span>
+            <span class="filter-item__count">0</span>
+          </label>
+
+          
+          <label class="filter-item" data-type="checkbox">
+            <input type="checkbox"
+                   class="filter-checkbox"
+                   data-filter-type="category"
+                   data-filter-value="Brand Logos" />
+            <span class="filter-item__mark">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="3.5" stroke-linecap="round"
+                   stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </span>
+            <span class="filter-item__text">Brand Logos</span>
+            <span class="filter-item__count">0</span>
+          </label>
+
+          <label class="filter-item" data-type="checkbox">
+            <input type="checkbox"
+                   class="filter-checkbox"
+                   data-filter-type="category"
+                   data-filter-value="Flags" />
+            <span class="filter-item__mark">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="3.5" stroke-linecap="round"
+                   stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </span>
+            <span class="filter-item__text">Flags</span>
+            <span class="filter-item__count">0</span>
+          </label>
+
+        </div>
+      </div>
+      
+
+      
+      <div class="filter-section" id="filter-section-style">
+        <button class="filter-toggle"
+                aria-expanded="true"
+                aria-controls="filter-body-style">
+          <span class="filter-toggle__label">
+            
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                 aria-hidden="true">
+              <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+              <polyline points="2 17 12 22 22 17"/>
+              <polyline points="2 12 12 17 22 12"/>
+            </svg>
+            Styles
+          </span>
+          <svg class="filter-toggle__chevron" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+               stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9"/>
+          </svg>
+        </button>
+
+        <div class="filter-body" id="filter-body-style">
+
+          
+          <label class="filter-item" data-type="checkbox">
+            <input type="checkbox"
+                   class="filter-checkbox"
+                   data-filter-type="style"
+                   data-filter-value="Outline" />
+            <span class="filter-item__mark">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="3.5" stroke-linecap="round"
+                   stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </span>
+            <span class="filter-item__text">Outline</span>
+            <span class="filter-item__count">0</span>
+          </label>
+
+          <label class="filter-item" data-type="checkbox">
+            <input type="checkbox"
+                   class="filter-checkbox"
+                   data-filter-type="style"
+                   data-filter-value="Filled" />
+            <span class="filter-item__mark">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="3.5" stroke-linecap="round"
+                   stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </span>
+            <span class="filter-item__text">Filled</span>
+            <span class="filter-item__count">0</span>
+          </label>
+
+          <label class="filter-item" data-type="checkbox">
+            <input type="checkbox"
+                   class="filter-checkbox"
+                   data-filter-type="style"
+                   data-filter-value="Multicolor" />
+            <span class="filter-item__mark">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="3.5" stroke-linecap="round"
+                   stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </span>
+            <span class="filter-item__text">Multicolor</span>
+            <span class="filter-item__count">0</span>
+          </label>
+
+          <label class="filter-item" data-type="checkbox">
+            <input type="checkbox"
+                   class="filter-checkbox"
+                   data-filter-type="style"
+                   data-filter-value="Rectangular" />
+            <span class="filter-item__mark">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="3.5" stroke-linecap="round"
+                   stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </span>
+            <span class="filter-item__text">Rectangular</span>
+            <span class="filter-item__count">0</span>
+          </label>
+
+        </div>
+      </div>
+      
+
+      
+      <div class="filter-section" id="filter-section-format">
+        <button class="filter-toggle"
+                aria-expanded="true"
+                aria-controls="filter-body-format">
+          <span class="filter-toggle__label">
+            
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                 aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+            </svg>
+            Formats
+          </span>
+          <svg class="filter-toggle__chevron" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+               stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9"/>
+          </svg>
+        </button>
+
+        <div class="filter-body" id="filter-body-format">
+
+          
+          <label class="filter-item" data-type="checkbox">
+            <input type="checkbox"
+                   class="filter-checkbox"
+                   data-filter-type="format"
+                   data-filter-value="SVG" />
+            <span class="filter-item__mark">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="3.5" stroke-linecap="round"
+                   stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </span>
+            <span class="filter-item__text">SVG</span>
+            <span class="filter-item__count">0</span>
+          </label>
+
+          
+          <label class="filter-item" data-type="checkbox">
+            <input type="checkbox"
+                   class="filter-checkbox"
+                   data-filter-type="format"
+                   data-filter-value="PNG" />
+            <span class="filter-item__mark">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="3.5" stroke-linecap="round"
+                   stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </span>
+            <span class="filter-item__text">PNG</span>
+            <span class="filter-item__count">0</span>
+          </label>
+
+          
+          <label class="filter-item" data-type="checkbox">
+            <input type="checkbox"
+                   class="filter-checkbox"
+                   data-filter-type="format"
+                   data-filter-value="WEBP" />
+            <span class="filter-item__mark">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="3.5" stroke-linecap="round"
+                   stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </span>
+            <span class="filter-item__text">WEBP</span>
+            <span class="filter-item__count">0</span>
+          </label>
+
+          <label class="filter-item" data-type="checkbox">
+            <input type="checkbox"
+                   class="filter-checkbox"
+                   data-filter-type="format"
+                   data-filter-value="XML" />
+            <span class="filter-item__mark">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="3.5" stroke-linecap="round"
+                   stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </span>
+            <span class="filter-item__text">XML</span>
+            <span class="filter-item__count">0</span>
+          </label>
+
+          
+          <label class="filter-item" data-type="checkbox">
+            <input type="checkbox"
+                   class="filter-checkbox"
+                   data-filter-type="format"
+                   data-filter-value="EPS" />
+            <span class="filter-item__mark">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="3.5" stroke-linecap="round"
+                   stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </span>
+            <span class="filter-item__text">EPS</span>
+            <span class="filter-item__count">0</span>
+          </label>
+
+        </div>
+      </div>
+      
+
+      
+      <div class="filter-section" id="filter-section-color">
+        <button class="filter-toggle"
+                aria-expanded="true"
+                aria-controls="filter-body-color">
+          <span class="filter-toggle__label">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                 aria-hidden="true">
+              <circle cx="12" cy="12" r="8"/>
+              <path d="M12 4a8 8 0 0 1 0 16"/>
+            </svg>
+            Color Modes
+          </span>
+          <svg class="filter-toggle__chevron" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+               stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9"/>
+          </svg>
+        </button>
+
+        <div class="filter-body" id="filter-body-color">
+          <label class="filter-item" data-type="checkbox"><input type="checkbox" class="filter-checkbox" data-filter-type="colorMode" data-filter-value="Monochrome" /><span class="filter-item__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span><span class="filter-item__text">Monochrome</span><span class="filter-item__count">0</span></label>
+          <label class="filter-item" data-type="checkbox"><input type="checkbox" class="filter-checkbox" data-filter-type="colorMode" data-filter-value="Multicolor" /><span class="filter-item__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span><span class="filter-item__text">Multicolor</span><span class="filter-item__count">0</span></label>
+          <label class="filter-item" data-type="checkbox"><input type="checkbox" class="filter-checkbox" data-filter-type="colorMode" data-filter-value="Brand Color" /><span class="filter-item__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span><span class="filter-item__text">Brand Color</span><span class="filter-item__count">0</span></label>
+        </div>
+      </div>
+      
+    </aside>
+    
+
+    
+    <div class="sidebar-overlay"
+         id="sidebar-overlay"
+         role="presentation"
+         aria-hidden="true">
+    </div>
+
+    
+    <main class="app-main" id="app-main" role="main">
+
+      
+      <div class="main-toolbar">
+        <p class="main-toolbar__info">
+          Showing <strong id="toolbar-count">all sections</strong>
+        </p>
+        <button class="main-toolbar__reset hidden"
+                id="top-reset"
+                type="button"
+                aria-label="Reset current browse state">
+          Reset
+        </button>
+      </div>
+
+      
+      <div class="active-filters"
+           id="active-filters"
+           role="list"
+           aria-label="Active filters">
+      </div>
+
+      <div class="load-more-status hidden"
+           id="load-more-status"
+           role="status"
+           aria-live="polite">
+      </div>
+
+      <div class="icon-grid"
+           id="sections-grid"
+           role="list"
+           aria-label="Icon sections">
+      </div>
+
+      
+      <div class="icon-grid hidden"
+           id="icon-grid"
+           role="list"
+           aria-label="Icon results"
+           aria-live="polite"
+           aria-atomic="false">
+        
+        <div class="empty-state">
+          <div class="empty-state__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M13 2L4.5 13.5H11L10 22L19.5 10H13L13 2Z"/>
+            </svg>
+          </div>
+          <h2 class="empty-state__title">Loading icons...</h2>
+        </div>
+      </div>
+
+      <div class="load-more-sentinel hidden"
+           id="load-more-sentinel"
+           aria-hidden="true">
+      </div>
+
+      <div class="pagination hidden"
+           id="pagination"
+           aria-label="Results pagination">
+      </div>
+
+    </main>
+    
+
+  </div>
+  
+
+  
+  <div class="toast-container"
+       id="toast-container"
+       role="log"
+       aria-live="polite"
+       aria-atomic="false"
+       aria-label="Notifications">
+  </div>
+
+  <div class="preview-modal hidden"
+       id="preview-modal"
+       role="dialog"
+       aria-modal="true"
+       aria-labelledby="preview-modal-title">
+    <div class="preview-modal__backdrop"
+         id="preview-modal-backdrop"
+         aria-hidden="true"></div>
+    <div class="preview-modal__panel">
+      <button class="preview-modal__close"
+              id="preview-modal-close"
+              type="button"
+              aria-label="Close preview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+      <div class="preview-card">
+        <div class="preview-card__visual"
+             id="preview-modal-visual"
+             aria-hidden="true"></div>
+        <div class="preview-card__meta"
+             id="preview-modal-meta"
+             aria-label="Preview details"></div>
+        <div class="preview-card__actions"
+             id="preview-modal-actions"
+             aria-label="Preview actions"></div>
+        <h2 class="sr-only" id="preview-modal-title">Icon preview</h2>
+      </div>
+    </div>
+  </div>
+
+  
+<script src="js/app.js?v=20260423_002"></script>
+
+</body>
+</html>
+
+

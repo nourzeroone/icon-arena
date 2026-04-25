@@ -1,0 +1,2914 @@
+{
+  "key": "c",
+  "version": "20260414_001",
+  "records": [
+    {
+      "id": "db-c",
+      "name": "c",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "c",
+      "category": "Brand Logos",
+      "tags": [
+        "c"
+      ]
+    },
+    {
+      "id": "db-cabernet",
+      "name": "cabernet",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cabernet",
+      "category": "Brand Logos",
+      "tags": [
+        "cabernet"
+      ]
+    },
+    {
+      "id": "db-cachyos-linux",
+      "name": "cachyos linux",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cachyos-linux",
+      "category": "Brand Logos",
+      "tags": [
+        "cachyos",
+        "linux"
+      ]
+    },
+    {
+      "id": "db-cacti",
+      "name": "cacti",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cacti",
+      "category": "Brand Logos",
+      "tags": [
+        "cacti"
+      ]
+    },
+    {
+      "id": "db-caddy",
+      "name": "caddy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "caddy",
+      "category": "Brand Logos",
+      "tags": [
+        "caddy"
+      ]
+    },
+    {
+      "id": "db-cal-com-light",
+      "name": "cal com light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cal-com-light",
+      "category": "Brand Logos",
+      "tags": [
+        "cal",
+        "com",
+        "light"
+      ]
+    },
+    {
+      "id": "db-cal-com",
+      "name": "cal com",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cal-com",
+      "category": "Brand Logos",
+      "tags": [
+        "cal",
+        "com"
+      ]
+    },
+    {
+      "id": "db-calibre-web",
+      "name": "calibre web",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "calibre-web",
+      "category": "Brand Logos",
+      "tags": [
+        "calibre",
+        "web"
+      ]
+    },
+    {
+      "id": "db-calibre",
+      "name": "calibre",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "calibre",
+      "category": "Brand Logos",
+      "tags": [
+        "calibre"
+      ]
+    },
+    {
+      "id": "db-canonical",
+      "name": "canonical",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "canonical",
+      "category": "Brand Logos",
+      "tags": [
+        "canonical"
+      ]
+    },
+    {
+      "id": "db-canvas-lms",
+      "name": "canvas lms",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "canvas-lms",
+      "category": "Brand Logos",
+      "tags": [
+        "canvas",
+        "lms"
+      ]
+    },
+    {
+      "id": "db-cap-cut-dark",
+      "name": "cap cut dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cap-cut-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "cap",
+        "cut",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-cap-cut",
+      "name": "cap cut",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cap-cut",
+      "category": "Brand Logos",
+      "tags": [
+        "cap",
+        "cut"
+      ]
+    },
+    {
+      "id": "db-capacities-dark",
+      "name": "capacities dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "capacities-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "capacities",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-capacities",
+      "name": "capacities",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "capacities",
+      "category": "Brand Logos",
+      "tags": [
+        "capacities"
+      ]
+    },
+    {
+      "id": "db-caprover",
+      "name": "caprover",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "caprover",
+      "category": "Brand Logos",
+      "tags": [
+        "caprover"
+      ]
+    },
+    {
+      "id": "db-carousell",
+      "name": "carousell",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "carousell",
+      "category": "Brand Logos",
+      "tags": [
+        "carousell"
+      ]
+    },
+    {
+      "id": "db-carrefour",
+      "name": "carrefour",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "carrefour",
+      "category": "Brand Logos",
+      "tags": [
+        "carrefour"
+      ]
+    },
+    {
+      "id": "db-casaos",
+      "name": "casaos",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "casaos",
+      "category": "Brand Logos",
+      "tags": [
+        "casaos"
+      ]
+    },
+    {
+      "id": "db-castopod",
+      "name": "castopod",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "castopod",
+      "category": "Brand Logos",
+      "tags": [
+        "castopod"
+      ]
+    },
+    {
+      "id": "db-catppuccin",
+      "name": "catppuccin",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "catppuccin",
+      "category": "Brand Logos",
+      "tags": [
+        "catppuccin"
+      ]
+    },
+    {
+      "id": "db-cc-light",
+      "name": "cc light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cc-light",
+      "category": "Brand Logos",
+      "tags": [
+        "cc",
+        "light"
+      ]
+    },
+    {
+      "id": "db-cc",
+      "name": "cc",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cc",
+      "category": "Brand Logos",
+      "tags": [
+        "cc"
+      ]
+    },
+    {
+      "id": "db-cd-dark",
+      "name": "cd dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cd-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "cd",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-cd-light",
+      "name": "cd light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cd-light",
+      "category": "Brand Logos",
+      "tags": [
+        "cd",
+        "light"
+      ]
+    },
+    {
+      "id": "db-cd",
+      "name": "cd",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cd",
+      "category": "Brand Logos",
+      "tags": [
+        "cd"
+      ]
+    },
+    {
+      "id": "db-centos",
+      "name": "centos",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "centos",
+      "category": "Brand Logos",
+      "tags": [
+        "centos"
+      ]
+    },
+    {
+      "id": "db-ceph",
+      "name": "ceph",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ceph",
+      "category": "Brand Logos",
+      "tags": [
+        "ceph"
+      ]
+    },
+    {
+      "id": "db-cert-manager",
+      "name": "cert manager",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cert-manager",
+      "category": "Brand Logos",
+      "tags": [
+        "cert",
+        "manager"
+      ]
+    },
+    {
+      "id": "db-cert-warden-light",
+      "name": "cert warden light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cert-warden-light",
+      "category": "Brand Logos",
+      "tags": [
+        "cert",
+        "warden",
+        "light"
+      ]
+    },
+    {
+      "id": "db-cert-warden",
+      "name": "cert warden",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cert-warden",
+      "category": "Brand Logos",
+      "tags": [
+        "cert",
+        "warden"
+      ]
+    },
+    {
+      "id": "db-cessna",
+      "name": "cessna",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cessna",
+      "category": "Brand Logos",
+      "tags": [
+        "cessna"
+      ]
+    },
+    {
+      "id": "db-chainguard",
+      "name": "chainguard",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "chainguard",
+      "category": "Brand Logos",
+      "tags": [
+        "chainguard"
+      ]
+    },
+    {
+      "id": "db-changedetection",
+      "name": "changedetection",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "changedetection",
+      "category": "Brand Logos",
+      "tags": [
+        "changedetection"
+      ]
+    },
+    {
+      "id": "db-channels-dvr",
+      "name": "channels dvr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "channels-dvr",
+      "category": "Brand Logos",
+      "tags": [
+        "channels",
+        "dvr"
+      ]
+    },
+    {
+      "id": "db-chaptarr",
+      "name": "chaptarr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "chaptarr",
+      "category": "Brand Logos",
+      "tags": [
+        "chaptarr"
+      ]
+    },
+    {
+      "id": "db-chatgpt",
+      "name": "chatgpt",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "chatgpt",
+      "category": "Brand Logos",
+      "tags": [
+        "chatgpt"
+      ]
+    },
+    {
+      "id": "db-chatpad-ai",
+      "name": "chatpad ai",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "chatpad-ai",
+      "category": "Brand Logos",
+      "tags": [
+        "chatpad",
+        "ai"
+      ]
+    },
+    {
+      "id": "db-chatwoot",
+      "name": "chatwoot",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "chatwoot",
+      "category": "Brand Logos",
+      "tags": [
+        "chatwoot"
+      ]
+    },
+    {
+      "id": "db-check-cle",
+      "name": "check cle",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "check-cle",
+      "category": "Brand Logos",
+      "tags": [
+        "check",
+        "cle"
+      ]
+    },
+    {
+      "id": "db-check-point-wordmark-light",
+      "name": "check point wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "check-point-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "check",
+        "point",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-check-point",
+      "name": "check point",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "check-point",
+      "category": "Brand Logos",
+      "tags": [
+        "check",
+        "point"
+      ]
+    },
+    {
+      "id": "db-checkmate",
+      "name": "checkmate",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "checkmate",
+      "category": "Brand Logos",
+      "tags": [
+        "checkmate"
+      ]
+    },
+    {
+      "id": "db-checkmk",
+      "name": "checkmk",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "checkmk",
+      "category": "Brand Logos",
+      "tags": [
+        "checkmk"
+      ]
+    },
+    {
+      "id": "db-chess",
+      "name": "chess",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "chess",
+      "category": "Brand Logos",
+      "tags": [
+        "chess"
+      ]
+    },
+    {
+      "id": "db-chevereto",
+      "name": "chevereto",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "chevereto",
+      "category": "Brand Logos",
+      "tags": [
+        "chevereto"
+      ]
+    },
+    {
+      "id": "db-chhoto-url",
+      "name": "chhoto url",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "chhoto-url",
+      "category": "Brand Logos",
+      "tags": [
+        "chhoto",
+        "url"
+      ]
+    },
+    {
+      "id": "db-chibisafe",
+      "name": "chibisafe",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "chibisafe",
+      "category": "Brand Logos",
+      "tags": [
+        "chibisafe"
+      ]
+    },
+    {
+      "id": "db-chirpy",
+      "name": "chirpy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "chirpy",
+      "category": "Brand Logos",
+      "tags": [
+        "chirpy"
+      ]
+    },
+    {
+      "id": "db-chroma",
+      "name": "chroma",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "chroma",
+      "category": "Brand Logos",
+      "tags": [
+        "chroma"
+      ]
+    },
+    {
+      "id": "db-chrome-canary",
+      "name": "chrome canary",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "chrome-canary",
+      "category": "Brand Logos",
+      "tags": [
+        "chrome",
+        "canary"
+      ]
+    },
+    {
+      "id": "db-chrome-dev",
+      "name": "chrome dev",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "chrome-dev",
+      "category": "Brand Logos",
+      "tags": [
+        "chrome",
+        "dev"
+      ]
+    },
+    {
+      "id": "db-chrome-devtools",
+      "name": "chrome devtools",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "chrome-devtools",
+      "category": "Brand Logos",
+      "tags": [
+        "chrome",
+        "devtools"
+      ]
+    },
+    {
+      "id": "db-chrome-remote-desktop",
+      "name": "chrome remote desktop",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "chrome-remote-desktop",
+      "category": "Brand Logos",
+      "tags": [
+        "chrome",
+        "remote",
+        "desktop"
+      ]
+    },
+    {
+      "id": "db-chrome",
+      "name": "chrome",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "chrome",
+      "category": "Brand Logos",
+      "tags": [
+        "chrome"
+      ]
+    },
+    {
+      "id": "db-chromium",
+      "name": "chromium",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "chromium",
+      "category": "Brand Logos",
+      "tags": [
+        "chromium"
+      ]
+    },
+    {
+      "id": "db-cilium-light",
+      "name": "cilium light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cilium-light",
+      "category": "Brand Logos",
+      "tags": [
+        "cilium",
+        "light"
+      ]
+    },
+    {
+      "id": "db-cilium",
+      "name": "cilium",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cilium",
+      "category": "Brand Logos",
+      "tags": [
+        "cilium"
+      ]
+    },
+    {
+      "id": "db-cinny-light",
+      "name": "cinny light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cinny-light",
+      "category": "Brand Logos",
+      "tags": [
+        "cinny",
+        "light"
+      ]
+    },
+    {
+      "id": "db-cinny",
+      "name": "cinny",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cinny",
+      "category": "Brand Logos",
+      "tags": [
+        "cinny"
+      ]
+    },
+    {
+      "id": "db-ciphermail",
+      "name": "ciphermail",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ciphermail",
+      "category": "Brand Logos",
+      "tags": [
+        "ciphermail"
+      ]
+    },
+    {
+      "id": "db-cisco",
+      "name": "cisco",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cisco",
+      "category": "Brand Logos",
+      "tags": [
+        "cisco"
+      ]
+    },
+    {
+      "id": "db-citrix",
+      "name": "citrix",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "citrix",
+      "category": "Brand Logos",
+      "tags": [
+        "citrix"
+      ]
+    },
+    {
+      "id": "db-clam-av",
+      "name": "clam av",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "clam-av",
+      "category": "Brand Logos",
+      "tags": [
+        "clam",
+        "av"
+      ]
+    },
+    {
+      "id": "db-claude-ai-dark",
+      "name": "claude ai dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": false,
+        "xml": false
+      },
+      "routeKey": "claude-ai-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "claude",
+        "ai",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-claude-ai-light",
+      "name": "claude ai light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "claude-ai-light",
+      "category": "Brand Logos",
+      "tags": [
+        "claude",
+        "ai",
+        "light"
+      ]
+    },
+    {
+      "id": "db-claude-ai",
+      "name": "claude ai",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "claude-ai",
+      "category": "Brand Logos",
+      "tags": [
+        "claude",
+        "ai"
+      ]
+    },
+    {
+      "id": "db-cleanuperr",
+      "name": "cleanuperr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cleanuperr",
+      "category": "Brand Logos",
+      "tags": [
+        "cleanuperr"
+      ]
+    },
+    {
+      "id": "db-clickhouse",
+      "name": "clickhouse",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "clickhouse",
+      "category": "Brand Logos",
+      "tags": [
+        "clickhouse"
+      ]
+    },
+    {
+      "id": "db-clickup",
+      "name": "clickup",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "clickup",
+      "category": "Brand Logos",
+      "tags": [
+        "clickup"
+      ]
+    },
+    {
+      "id": "db-cloud66",
+      "name": "cloud66",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cloud66",
+      "category": "Brand Logos",
+      "tags": [
+        "cloud66"
+      ]
+    },
+    {
+      "id": "db-cloud9-light",
+      "name": "cloud9 light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cloud9-light",
+      "category": "Brand Logos",
+      "tags": [
+        "cloud9",
+        "light"
+      ]
+    },
+    {
+      "id": "db-cloud9",
+      "name": "cloud9",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cloud9",
+      "category": "Brand Logos",
+      "tags": [
+        "cloud9"
+      ]
+    },
+    {
+      "id": "db-cloudbeaver",
+      "name": "cloudbeaver",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cloudbeaver",
+      "category": "Brand Logos",
+      "tags": [
+        "cloudbeaver"
+      ]
+    },
+    {
+      "id": "db-cloudflare-pages",
+      "name": "cloudflare pages",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cloudflare-pages",
+      "category": "Brand Logos",
+      "tags": [
+        "cloudflare",
+        "pages"
+      ]
+    },
+    {
+      "id": "db-cloudflare-zero-trust",
+      "name": "cloudflare zero trust",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cloudflare-zero-trust",
+      "category": "Brand Logos",
+      "tags": [
+        "cloudflare",
+        "zero",
+        "trust"
+      ]
+    },
+    {
+      "id": "db-cloudflare",
+      "name": "cloudflare",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cloudflare",
+      "category": "Brand Logos",
+      "tags": [
+        "cloudflare"
+      ]
+    },
+    {
+      "id": "db-cloudpanel",
+      "name": "cloudpanel",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cloudpanel",
+      "category": "Brand Logos",
+      "tags": [
+        "cloudpanel"
+      ]
+    },
+    {
+      "id": "db-cloudreve",
+      "name": "cloudreve",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cloudreve",
+      "category": "Brand Logos",
+      "tags": [
+        "cloudreve"
+      ]
+    },
+    {
+      "id": "db-cloudstream",
+      "name": "cloudstream",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cloudstream",
+      "category": "Brand Logos",
+      "tags": [
+        "cloudstream"
+      ]
+    },
+    {
+      "id": "db-cobalt-dark",
+      "name": "cobalt dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cobalt-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "cobalt",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-cobalt",
+      "name": "cobalt",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cobalt",
+      "category": "Brand Logos",
+      "tags": [
+        "cobalt"
+      ]
+    },
+    {
+      "id": "db-cockpit-cms-light",
+      "name": "cockpit cms light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cockpit-cms-light",
+      "category": "Brand Logos",
+      "tags": [
+        "cockpit",
+        "cms",
+        "light"
+      ]
+    },
+    {
+      "id": "db-cockpit-cms",
+      "name": "cockpit cms",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cockpit-cms",
+      "category": "Brand Logos",
+      "tags": [
+        "cockpit",
+        "cms"
+      ]
+    },
+    {
+      "id": "db-cockpit-light",
+      "name": "cockpit light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cockpit-light",
+      "category": "Brand Logos",
+      "tags": [
+        "cockpit",
+        "light"
+      ]
+    },
+    {
+      "id": "db-cockpit",
+      "name": "cockpit",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cockpit",
+      "category": "Brand Logos",
+      "tags": [
+        "cockpit"
+      ]
+    },
+    {
+      "id": "db-code-cademy-dark",
+      "name": "code cademy dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "code-cademy-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "code",
+        "cademy",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-code-cademy",
+      "name": "code cademy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "code-cademy",
+      "category": "Brand Logos",
+      "tags": [
+        "code",
+        "cademy"
+      ]
+    },
+    {
+      "id": "db-code",
+      "name": "code",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "code",
+      "category": "Brand Logos",
+      "tags": [
+        "code"
+      ]
+    },
+    {
+      "id": "db-codeberg",
+      "name": "codeberg",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "codeberg",
+      "category": "Brand Logos",
+      "tags": [
+        "codeberg"
+      ]
+    },
+    {
+      "id": "db-codellm",
+      "name": "codellm",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "codellm",
+      "category": "Brand Logos",
+      "tags": [
+        "codellm"
+      ]
+    },
+    {
+      "id": "db-coder-light",
+      "name": "coder light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "coder-light",
+      "category": "Brand Logos",
+      "tags": [
+        "coder",
+        "light"
+      ]
+    },
+    {
+      "id": "db-coder",
+      "name": "coder",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "coder",
+      "category": "Brand Logos",
+      "tags": [
+        "coder"
+      ]
+    },
+    {
+      "id": "db-codestats-light",
+      "name": "codestats light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "codestats-light",
+      "category": "Brand Logos",
+      "tags": [
+        "codestats",
+        "light"
+      ]
+    },
+    {
+      "id": "db-codestats",
+      "name": "codestats",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "codestats",
+      "category": "Brand Logos",
+      "tags": [
+        "codestats"
+      ]
+    },
+    {
+      "id": "db-codex-light",
+      "name": "codex light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "codex-light",
+      "category": "Brand Logos",
+      "tags": [
+        "codex",
+        "light"
+      ]
+    },
+    {
+      "id": "db-codex",
+      "name": "codex",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "codex",
+      "category": "Brand Logos",
+      "tags": [
+        "codex"
+      ]
+    },
+    {
+      "id": "db-collabora-online",
+      "name": "collabora online",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "collabora-online",
+      "category": "Brand Logos",
+      "tags": [
+        "collabora",
+        "online"
+      ]
+    },
+    {
+      "id": "db-comfyui-dark",
+      "name": "comfyui dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "comfyui-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "comfyui",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-comfyui-light",
+      "name": "comfyui light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "comfyui-light",
+      "category": "Brand Logos",
+      "tags": [
+        "comfyui",
+        "light"
+      ]
+    },
+    {
+      "id": "db-comfyui-wordmark-dark",
+      "name": "comfyui wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "comfyui-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "comfyui",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-comfyui-wordmark-light",
+      "name": "comfyui wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "comfyui-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "comfyui",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-comfyui",
+      "name": "comfyui",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "comfyui",
+      "category": "Brand Logos",
+      "tags": [
+        "comfyui"
+      ]
+    },
+    {
+      "id": "db-commafeed-light",
+      "name": "commafeed light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "commafeed-light",
+      "category": "Brand Logos",
+      "tags": [
+        "commafeed",
+        "light"
+      ]
+    },
+    {
+      "id": "db-commafeed",
+      "name": "commafeed",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "commafeed",
+      "category": "Brand Logos",
+      "tags": [
+        "commafeed"
+      ]
+    },
+    {
+      "id": "db-commento-light",
+      "name": "commento light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "commento-light",
+      "category": "Brand Logos",
+      "tags": [
+        "commento",
+        "light"
+      ]
+    },
+    {
+      "id": "db-commento",
+      "name": "commento",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "commento",
+      "category": "Brand Logos",
+      "tags": [
+        "commento"
+      ]
+    },
+    {
+      "id": "db-compreface",
+      "name": "compreface",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "compreface",
+      "category": "Brand Logos",
+      "tags": [
+        "compreface"
+      ]
+    },
+    {
+      "id": "db-concourse",
+      "name": "concourse",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "concourse",
+      "category": "Brand Logos",
+      "tags": [
+        "concourse"
+      ]
+    },
+    {
+      "id": "db-configarr",
+      "name": "configarr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "configarr",
+      "category": "Brand Logos",
+      "tags": [
+        "configarr"
+      ]
+    },
+    {
+      "id": "db-confix",
+      "name": "confix",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "confix",
+      "category": "Brand Logos",
+      "tags": [
+        "confix"
+      ]
+    },
+    {
+      "id": "db-confluence",
+      "name": "confluence",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "confluence",
+      "category": "Brand Logos",
+      "tags": [
+        "confluence"
+      ]
+    },
+    {
+      "id": "db-confluent-dark",
+      "name": "confluent dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "confluent-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "confluent",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-confluent-light",
+      "name": "confluent light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "confluent-light",
+      "category": "Brand Logos",
+      "tags": [
+        "confluent",
+        "light"
+      ]
+    },
+    {
+      "id": "db-confluent",
+      "name": "confluent",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "confluent",
+      "category": "Brand Logos",
+      "tags": [
+        "confluent"
+      ]
+    },
+    {
+      "id": "db-consul",
+      "name": "consul",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "consul",
+      "category": "Brand Logos",
+      "tags": [
+        "consul"
+      ]
+    },
+    {
+      "id": "db-contabo",
+      "name": "contabo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "contabo",
+      "category": "Brand Logos",
+      "tags": [
+        "contabo"
+      ]
+    },
+    {
+      "id": "db-control-d-dark",
+      "name": "control d dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "control-d-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "control",
+        "d",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-control-d",
+      "name": "control d",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "control-d",
+      "category": "Brand Logos",
+      "tags": [
+        "control",
+        "d"
+      ]
+    },
+    {
+      "id": "db-converse-light",
+      "name": "converse light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "converse-light",
+      "category": "Brand Logos",
+      "tags": [
+        "converse",
+        "light"
+      ]
+    },
+    {
+      "id": "db-converse",
+      "name": "converse",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "converse",
+      "category": "Brand Logos",
+      "tags": [
+        "converse"
+      ]
+    },
+    {
+      "id": "db-convex",
+      "name": "convex",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "convex",
+      "category": "Brand Logos",
+      "tags": [
+        "convex"
+      ]
+    },
+    {
+      "id": "db-cooler-control",
+      "name": "cooler control",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cooler-control",
+      "category": "Brand Logos",
+      "tags": [
+        "cooler",
+        "control"
+      ]
+    },
+    {
+      "id": "db-coolify",
+      "name": "coolify",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "coolify",
+      "category": "Brand Logos",
+      "tags": [
+        "coolify"
+      ]
+    },
+    {
+      "id": "db-copyparty",
+      "name": "copyparty",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "copyparty",
+      "category": "Brand Logos",
+      "tags": [
+        "copyparty"
+      ]
+    },
+    {
+      "id": "db-copyq",
+      "name": "copyq",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "copyq",
+      "category": "Brand Logos",
+      "tags": [
+        "copyq"
+      ]
+    },
+    {
+      "id": "db-coredns",
+      "name": "coredns",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "coredns",
+      "category": "Brand Logos",
+      "tags": [
+        "coredns"
+      ]
+    },
+    {
+      "id": "db-coreos",
+      "name": "coreos",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "coreos",
+      "category": "Brand Logos",
+      "tags": [
+        "coreos"
+      ]
+    },
+    {
+      "id": "db-cosign",
+      "name": "cosign",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cosign",
+      "category": "Brand Logos",
+      "tags": [
+        "cosign"
+      ]
+    },
+    {
+      "id": "db-cosmic",
+      "name": "cosmic",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cosmic",
+      "category": "Brand Logos",
+      "tags": [
+        "cosmic"
+      ]
+    },
+    {
+      "id": "db-costco",
+      "name": "costco",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "costco",
+      "category": "Brand Logos",
+      "tags": [
+        "costco"
+      ]
+    },
+    {
+      "id": "db-couchdb",
+      "name": "couchdb",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "couchdb",
+      "category": "Brand Logos",
+      "tags": [
+        "couchdb"
+      ]
+    },
+    {
+      "id": "db-counter-analytics",
+      "name": "counter analytics",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "counter-analytics",
+      "category": "Brand Logos",
+      "tags": [
+        "counter",
+        "analytics"
+      ]
+    },
+    {
+      "id": "db-cozy",
+      "name": "cozy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cozy",
+      "category": "Brand Logos",
+      "tags": [
+        "cozy"
+      ]
+    },
+    {
+      "id": "db-cpanel",
+      "name": "cpanel",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cpanel",
+      "category": "Brand Logos",
+      "tags": [
+        "cpanel"
+      ]
+    },
+    {
+      "id": "db-cpp",
+      "name": "cpp",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cpp",
+      "category": "Brand Logos",
+      "tags": [
+        "cpp"
+      ]
+    },
+    {
+      "id": "db-crafty-controller",
+      "name": "crafty controller",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "crafty-controller",
+      "category": "Brand Logos",
+      "tags": [
+        "crafty",
+        "controller"
+      ]
+    },
+    {
+      "id": "db-cronicle",
+      "name": "cronicle",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cronicle",
+      "category": "Brand Logos",
+      "tags": [
+        "cronicle"
+      ]
+    },
+    {
+      "id": "db-cronmaster-dark",
+      "name": "cronmaster dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cronmaster-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "cronmaster",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-cronmaster-light",
+      "name": "cronmaster light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cronmaster-light",
+      "category": "Brand Logos",
+      "tags": [
+        "cronmaster",
+        "light"
+      ]
+    },
+    {
+      "id": "db-cronmaster",
+      "name": "cronmaster",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cronmaster",
+      "category": "Brand Logos",
+      "tags": [
+        "cronmaster"
+      ]
+    },
+    {
+      "id": "db-crosswatch",
+      "name": "crosswatch",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "crosswatch",
+      "category": "Brand Logos",
+      "tags": [
+        "crosswatch"
+      ]
+    },
+    {
+      "id": "db-crowdin-dark",
+      "name": "crowdin dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "crowdin-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "crowdin",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-crowdin",
+      "name": "crowdin",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "crowdin",
+      "category": "Brand Logos",
+      "tags": [
+        "crowdin"
+      ]
+    },
+    {
+      "id": "db-crowdsec-web-ui",
+      "name": "crowdsec web ui",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "crowdsec-web-ui",
+      "category": "Brand Logos",
+      "tags": [
+        "crowdsec",
+        "web",
+        "ui"
+      ]
+    },
+    {
+      "id": "db-crowdsec",
+      "name": "crowdsec",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "crowdsec",
+      "category": "Brand Logos",
+      "tags": [
+        "crowdsec"
+      ]
+    },
+    {
+      "id": "db-crowdstrike-dark",
+      "name": "crowdstrike dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "crowdstrike-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "crowdstrike",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-crowdstrike-light",
+      "name": "crowdstrike light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "crowdstrike-light",
+      "category": "Brand Logos",
+      "tags": [
+        "crowdstrike",
+        "light"
+      ]
+    },
+    {
+      "id": "db-crowdstrike-wordmark-dark",
+      "name": "crowdstrike wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "crowdstrike-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "crowdstrike",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-crowdstrike-wordmark-light",
+      "name": "crowdstrike wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "crowdstrike-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "crowdstrike",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-crowdstrike",
+      "name": "crowdstrike",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "crowdstrike",
+      "category": "Brand Logos",
+      "tags": [
+        "crowdstrike"
+      ]
+    },
+    {
+      "id": "db-crunchyroll",
+      "name": "crunchyroll",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "crunchyroll",
+      "category": "Brand Logos",
+      "tags": [
+        "crunchyroll"
+      ]
+    },
+    {
+      "id": "db-cryptomator",
+      "name": "cryptomator",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cryptomator",
+      "category": "Brand Logos",
+      "tags": [
+        "cryptomator"
+      ]
+    },
+    {
+      "id": "db-cryptpad",
+      "name": "cryptpad",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cryptpad",
+      "category": "Brand Logos",
+      "tags": [
+        "cryptpad"
+      ]
+    },
+    {
+      "id": "db-csharp",
+      "name": "csharp",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "csharp",
+      "category": "Brand Logos",
+      "tags": [
+        "csharp"
+      ]
+    },
+    {
+      "id": "db-css-light",
+      "name": "css light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "css-light",
+      "category": "Brand Logos",
+      "tags": [
+        "css",
+        "light"
+      ]
+    },
+    {
+      "id": "db-css",
+      "name": "css",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "css",
+      "category": "Brand Logos",
+      "tags": [
+        "css"
+      ]
+    },
+    {
+      "id": "db-ctfreak",
+      "name": "ctfreak",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ctfreak",
+      "category": "Brand Logos",
+      "tags": [
+        "ctfreak"
+      ]
+    },
+    {
+      "id": "db-cup",
+      "name": "cup",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cup",
+      "category": "Brand Logos",
+      "tags": [
+        "cup"
+      ]
+    },
+    {
+      "id": "db-cups-light",
+      "name": "cups light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cups-light",
+      "category": "Brand Logos",
+      "tags": [
+        "cups",
+        "light"
+      ]
+    },
+    {
+      "id": "db-cups",
+      "name": "cups",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cups",
+      "category": "Brand Logos",
+      "tags": [
+        "cups"
+      ]
+    },
+    {
+      "id": "db-cura",
+      "name": "cura",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cura",
+      "category": "Brand Logos",
+      "tags": [
+        "cura"
+      ]
+    },
+    {
+      "id": "db-cyber-power-full",
+      "name": "cyber power full",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cyber-power-full",
+      "category": "Brand Logos",
+      "tags": [
+        "cyber",
+        "power",
+        "full"
+      ]
+    },
+    {
+      "id": "db-cyberchef",
+      "name": "cyberchef",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cyberchef",
+      "category": "Brand Logos",
+      "tags": [
+        "cyberchef"
+      ]
+    },
+    {
+      "id": "db-cypress",
+      "name": "cypress",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "cypress",
+      "category": "Brand Logos",
+      "tags": [
+        "cypress"
+      ]
+    },
+    {
+      "id": "db-czkawka",
+      "name": "czkawka",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "czkawka",
+      "category": "Brand Logos",
+      "tags": [
+        "czkawka"
+      ]
+    }
+  ]
+}

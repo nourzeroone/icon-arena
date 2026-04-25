@@ -1,0 +1,981 @@
+{
+  "chunkId": "iconify-003",
+  "packageKey": "iconify-iconify-003",
+  "generatedAt": "2026-04-19T14:39:40.515Z",
+  "batchSize": 200,
+  "totalIcons": 32338,
+  "files": [
+    {
+      "batchIndex": 1,
+      "fileName": "delete-icons.batch-0001.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0001.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 2,
+      "fileName": "delete-icons.batch-0002.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0002.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 3,
+      "fileName": "delete-icons.batch-0003.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0003.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 4,
+      "fileName": "delete-icons.batch-0004.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0004.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 5,
+      "fileName": "delete-icons.batch-0005.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0005.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 6,
+      "fileName": "delete-icons.batch-0006.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0006.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 7,
+      "fileName": "delete-icons.batch-0007.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0007.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 8,
+      "fileName": "delete-icons.batch-0008.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0008.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 9,
+      "fileName": "delete-icons.batch-0009.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0009.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 10,
+      "fileName": "delete-icons.batch-0010.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0010.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 11,
+      "fileName": "delete-icons.batch-0011.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0011.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 12,
+      "fileName": "delete-icons.batch-0012.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0012.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 13,
+      "fileName": "delete-icons.batch-0013.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0013.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 14,
+      "fileName": "delete-icons.batch-0014.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0014.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 15,
+      "fileName": "delete-icons.batch-0015.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0015.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 16,
+      "fileName": "delete-icons.batch-0016.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0016.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 17,
+      "fileName": "delete-icons.batch-0017.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0017.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 18,
+      "fileName": "delete-icons.batch-0018.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0018.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 19,
+      "fileName": "delete-icons.batch-0019.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0019.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 20,
+      "fileName": "delete-icons.batch-0020.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0020.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 21,
+      "fileName": "delete-icons.batch-0021.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0021.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 22,
+      "fileName": "delete-icons.batch-0022.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0022.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 23,
+      "fileName": "delete-icons.batch-0023.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0023.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 24,
+      "fileName": "delete-icons.batch-0024.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0024.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 25,
+      "fileName": "delete-icons.batch-0025.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0025.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 26,
+      "fileName": "delete-icons.batch-0026.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0026.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 27,
+      "fileName": "delete-icons.batch-0027.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0027.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 28,
+      "fileName": "delete-icons.batch-0028.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0028.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 29,
+      "fileName": "delete-icons.batch-0029.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0029.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 30,
+      "fileName": "delete-icons.batch-0030.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0030.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 31,
+      "fileName": "delete-icons.batch-0031.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0031.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 32,
+      "fileName": "delete-icons.batch-0032.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0032.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 33,
+      "fileName": "delete-icons.batch-0033.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0033.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 34,
+      "fileName": "delete-icons.batch-0034.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0034.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 35,
+      "fileName": "delete-icons.batch-0035.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0035.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 36,
+      "fileName": "delete-icons.batch-0036.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0036.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 37,
+      "fileName": "delete-icons.batch-0037.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0037.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 38,
+      "fileName": "delete-icons.batch-0038.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0038.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 39,
+      "fileName": "delete-icons.batch-0039.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0039.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 40,
+      "fileName": "delete-icons.batch-0040.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0040.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 41,
+      "fileName": "delete-icons.batch-0041.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0041.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 42,
+      "fileName": "delete-icons.batch-0042.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0042.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 43,
+      "fileName": "delete-icons.batch-0043.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0043.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 44,
+      "fileName": "delete-icons.batch-0044.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0044.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 45,
+      "fileName": "delete-icons.batch-0045.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0045.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 46,
+      "fileName": "delete-icons.batch-0046.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0046.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 47,
+      "fileName": "delete-icons.batch-0047.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0047.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 48,
+      "fileName": "delete-icons.batch-0048.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0048.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 49,
+      "fileName": "delete-icons.batch-0049.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0049.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 50,
+      "fileName": "delete-icons.batch-0050.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0050.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 51,
+      "fileName": "delete-icons.batch-0051.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0051.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 52,
+      "fileName": "delete-icons.batch-0052.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0052.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 53,
+      "fileName": "delete-icons.batch-0053.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0053.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 54,
+      "fileName": "delete-icons.batch-0054.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0054.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 55,
+      "fileName": "delete-icons.batch-0055.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0055.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 56,
+      "fileName": "delete-icons.batch-0056.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0056.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 57,
+      "fileName": "delete-icons.batch-0057.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0057.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 58,
+      "fileName": "delete-icons.batch-0058.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0058.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 59,
+      "fileName": "delete-icons.batch-0059.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0059.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 60,
+      "fileName": "delete-icons.batch-0060.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0060.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 61,
+      "fileName": "delete-icons.batch-0061.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0061.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 62,
+      "fileName": "delete-icons.batch-0062.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0062.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 63,
+      "fileName": "delete-icons.batch-0063.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0063.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 64,
+      "fileName": "delete-icons.batch-0064.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0064.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 65,
+      "fileName": "delete-icons.batch-0065.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0065.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 66,
+      "fileName": "delete-icons.batch-0066.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0066.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 67,
+      "fileName": "delete-icons.batch-0067.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0067.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 68,
+      "fileName": "delete-icons.batch-0068.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0068.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 69,
+      "fileName": "delete-icons.batch-0069.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0069.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 70,
+      "fileName": "delete-icons.batch-0070.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0070.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 71,
+      "fileName": "delete-icons.batch-0071.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0071.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 72,
+      "fileName": "delete-icons.batch-0072.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0072.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 73,
+      "fileName": "delete-icons.batch-0073.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0073.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 74,
+      "fileName": "delete-icons.batch-0074.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0074.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 75,
+      "fileName": "delete-icons.batch-0075.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0075.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 76,
+      "fileName": "delete-icons.batch-0076.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0076.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 77,
+      "fileName": "delete-icons.batch-0077.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0077.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 78,
+      "fileName": "delete-icons.batch-0078.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0078.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 79,
+      "fileName": "delete-icons.batch-0079.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0079.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 80,
+      "fileName": "delete-icons.batch-0080.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0080.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 81,
+      "fileName": "delete-icons.batch-0081.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0081.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 82,
+      "fileName": "delete-icons.batch-0082.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0082.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 83,
+      "fileName": "delete-icons.batch-0083.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0083.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 84,
+      "fileName": "delete-icons.batch-0084.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0084.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 85,
+      "fileName": "delete-icons.batch-0085.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0085.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 86,
+      "fileName": "delete-icons.batch-0086.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0086.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 87,
+      "fileName": "delete-icons.batch-0087.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0087.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 88,
+      "fileName": "delete-icons.batch-0088.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0088.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 89,
+      "fileName": "delete-icons.batch-0089.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0089.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 90,
+      "fileName": "delete-icons.batch-0090.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0090.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 91,
+      "fileName": "delete-icons.batch-0091.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0091.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 92,
+      "fileName": "delete-icons.batch-0092.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0092.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 93,
+      "fileName": "delete-icons.batch-0093.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0093.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 94,
+      "fileName": "delete-icons.batch-0094.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0094.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 95,
+      "fileName": "delete-icons.batch-0095.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0095.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 96,
+      "fileName": "delete-icons.batch-0096.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0096.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 97,
+      "fileName": "delete-icons.batch-0097.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0097.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 98,
+      "fileName": "delete-icons.batch-0098.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0098.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 99,
+      "fileName": "delete-icons.batch-0099.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0099.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 100,
+      "fileName": "delete-icons.batch-0100.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0100.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 101,
+      "fileName": "delete-icons.batch-0101.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0101.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 102,
+      "fileName": "delete-icons.batch-0102.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0102.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 103,
+      "fileName": "delete-icons.batch-0103.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0103.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 104,
+      "fileName": "delete-icons.batch-0104.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0104.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 105,
+      "fileName": "delete-icons.batch-0105.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0105.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 106,
+      "fileName": "delete-icons.batch-0106.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0106.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 107,
+      "fileName": "delete-icons.batch-0107.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0107.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 108,
+      "fileName": "delete-icons.batch-0108.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0108.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 109,
+      "fileName": "delete-icons.batch-0109.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0109.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 110,
+      "fileName": "delete-icons.batch-0110.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0110.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 111,
+      "fileName": "delete-icons.batch-0111.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0111.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 112,
+      "fileName": "delete-icons.batch-0112.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0112.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 113,
+      "fileName": "delete-icons.batch-0113.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0113.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 114,
+      "fileName": "delete-icons.batch-0114.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0114.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 115,
+      "fileName": "delete-icons.batch-0115.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0115.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 116,
+      "fileName": "delete-icons.batch-0116.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0116.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 117,
+      "fileName": "delete-icons.batch-0117.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0117.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 118,
+      "fileName": "delete-icons.batch-0118.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0118.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 119,
+      "fileName": "delete-icons.batch-0119.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0119.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 120,
+      "fileName": "delete-icons.batch-0120.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0120.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 121,
+      "fileName": "delete-icons.batch-0121.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0121.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 122,
+      "fileName": "delete-icons.batch-0122.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0122.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 123,
+      "fileName": "delete-icons.batch-0123.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0123.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 124,
+      "fileName": "delete-icons.batch-0124.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0124.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 125,
+      "fileName": "delete-icons.batch-0125.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0125.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 126,
+      "fileName": "delete-icons.batch-0126.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0126.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 127,
+      "fileName": "delete-icons.batch-0127.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0127.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 128,
+      "fileName": "delete-icons.batch-0128.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0128.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 129,
+      "fileName": "delete-icons.batch-0129.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0129.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 130,
+      "fileName": "delete-icons.batch-0130.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0130.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 131,
+      "fileName": "delete-icons.batch-0131.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0131.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 132,
+      "fileName": "delete-icons.batch-0132.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0132.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 133,
+      "fileName": "delete-icons.batch-0133.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0133.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 134,
+      "fileName": "delete-icons.batch-0134.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0134.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 135,
+      "fileName": "delete-icons.batch-0135.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0135.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 136,
+      "fileName": "delete-icons.batch-0136.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0136.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 137,
+      "fileName": "delete-icons.batch-0137.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0137.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 138,
+      "fileName": "delete-icons.batch-0138.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0138.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 139,
+      "fileName": "delete-icons.batch-0139.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0139.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 140,
+      "fileName": "delete-icons.batch-0140.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0140.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 141,
+      "fileName": "delete-icons.batch-0141.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0141.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 142,
+      "fileName": "delete-icons.batch-0142.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0142.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 143,
+      "fileName": "delete-icons.batch-0143.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0143.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 144,
+      "fileName": "delete-icons.batch-0144.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0144.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 145,
+      "fileName": "delete-icons.batch-0145.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0145.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 146,
+      "fileName": "delete-icons.batch-0146.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0146.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 147,
+      "fileName": "delete-icons.batch-0147.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0147.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 148,
+      "fileName": "delete-icons.batch-0148.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0148.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 149,
+      "fileName": "delete-icons.batch-0149.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0149.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 150,
+      "fileName": "delete-icons.batch-0150.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0150.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 151,
+      "fileName": "delete-icons.batch-0151.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0151.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 152,
+      "fileName": "delete-icons.batch-0152.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0152.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 153,
+      "fileName": "delete-icons.batch-0153.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0153.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 154,
+      "fileName": "delete-icons.batch-0154.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0154.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 155,
+      "fileName": "delete-icons.batch-0155.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0155.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 156,
+      "fileName": "delete-icons.batch-0156.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0156.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 157,
+      "fileName": "delete-icons.batch-0157.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0157.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 158,
+      "fileName": "delete-icons.batch-0158.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0158.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 159,
+      "fileName": "delete-icons.batch-0159.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0159.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 160,
+      "fileName": "delete-icons.batch-0160.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0160.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 161,
+      "fileName": "delete-icons.batch-0161.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0161.sql",
+      "rows": 200
+    },
+    {
+      "batchIndex": 162,
+      "fileName": "delete-icons.batch-0162.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\cleanup-icons\\delete-icons.batch-0162.sql",
+      "rows": 138
+    }
+  ]
+}

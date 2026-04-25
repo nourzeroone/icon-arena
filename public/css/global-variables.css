@@ -1,0 +1,13 @@
+:root {
+  --brand-bg: #0f1115;
+  --brand-surface: #171b22;
+  --brand-surface-2: #202733;
+  --brand-text: #f5f7fb;
+  --brand-text-muted: #9aa5b5;
+  --brand-primary: #6c63ff;
+  --brand-primary-strong: #5248d9;
+  --brand-border: #2b3442;
+  --brand-radius-md: 12px;
+  --brand-radius-lg: 18px;
+  --brand-font-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}

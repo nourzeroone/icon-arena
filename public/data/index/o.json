@@ -1,0 +1,2385 @@
+{
+  "key": "o",
+  "version": "20260414_001",
+  "records": [
+    {
+      "id": "db-oauth2-proxy",
+      "name": "oauth2 proxy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "oauth2-proxy",
+      "category": "Brand Logos",
+      "tags": [
+        "oauth2",
+        "proxy"
+      ]
+    },
+    {
+      "id": "db-obico",
+      "name": "obico",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "obico",
+      "category": "Brand Logos",
+      "tags": [
+        "obico"
+      ]
+    },
+    {
+      "id": "db-obsidian",
+      "name": "obsidian",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "obsidian",
+      "category": "Brand Logos",
+      "tags": [
+        "obsidian"
+      ]
+    },
+    {
+      "id": "db-obtainium",
+      "name": "obtainium",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "obtainium",
+      "category": "Brand Logos",
+      "tags": [
+        "obtainium"
+      ]
+    },
+    {
+      "id": "db-ocaml",
+      "name": "ocaml",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ocaml",
+      "category": "Brand Logos",
+      "tags": [
+        "ocaml"
+      ]
+    },
+    {
+      "id": "db-octoprint",
+      "name": "octoprint",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "octoprint",
+      "category": "Brand Logos",
+      "tags": [
+        "octoprint"
+      ]
+    },
+    {
+      "id": "db-ocular",
+      "name": "ocular",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ocular",
+      "category": "Brand Logos",
+      "tags": [
+        "ocular"
+      ]
+    },
+    {
+      "id": "db-oculus-light",
+      "name": "oculus light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "oculus-light",
+      "category": "Brand Logos",
+      "tags": [
+        "oculus",
+        "light"
+      ]
+    },
+    {
+      "id": "db-oculus",
+      "name": "oculus",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "oculus",
+      "category": "Brand Logos",
+      "tags": [
+        "oculus"
+      ]
+    },
+    {
+      "id": "db-odoo",
+      "name": "odoo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "odoo",
+      "category": "Brand Logos",
+      "tags": [
+        "odoo"
+      ]
+    },
+    {
+      "id": "db-odysee-full-dark",
+      "name": "odysee full dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "odysee-full-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "odysee",
+        "full",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-odysee-full-light",
+      "name": "odysee full light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "odysee-full-light",
+      "category": "Brand Logos",
+      "tags": [
+        "odysee",
+        "full",
+        "light"
+      ]
+    },
+    {
+      "id": "db-odysee",
+      "name": "odysee",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "odysee",
+      "category": "Brand Logos",
+      "tags": [
+        "odysee"
+      ]
+    },
+    {
+      "id": "db-oepnvmap",
+      "name": "oepnvmap",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "oepnvmap",
+      "category": "Brand Logos",
+      "tags": [
+        "oepnvmap"
+      ]
+    },
+    {
+      "id": "db-office-365",
+      "name": "office 365",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "office-365",
+      "category": "Brand Logos",
+      "tags": [
+        "office",
+        "365"
+      ]
+    },
+    {
+      "id": "db-office-eu-dark",
+      "name": "office eu dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "office-eu-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "office",
+        "eu",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-office-eu-light",
+      "name": "office eu light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "office-eu-light",
+      "category": "Brand Logos",
+      "tags": [
+        "office",
+        "eu",
+        "light"
+      ]
+    },
+    {
+      "id": "db-office-eu-wordmark-dark",
+      "name": "office eu wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "office-eu-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "office",
+        "eu",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-office-eu-wordmark-light",
+      "name": "office eu wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "office-eu-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "office",
+        "eu",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-office-eu",
+      "name": "office eu",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "office-eu",
+      "category": "Brand Logos",
+      "tags": [
+        "office",
+        "eu"
+      ]
+    },
+    {
+      "id": "db-oh-my-posh-dark",
+      "name": "oh my posh dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "oh-my-posh-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "oh",
+        "my",
+        "posh",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-oh-my-posh",
+      "name": "oh my posh",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "oh-my-posh",
+      "category": "Brand Logos",
+      "tags": [
+        "oh",
+        "my",
+        "posh"
+      ]
+    },
+    {
+      "id": "db-okta-dark",
+      "name": "okta dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "okta-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "okta",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-okta",
+      "name": "okta",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "okta",
+      "category": "Brand Logos",
+      "tags": [
+        "okta"
+      ]
+    },
+    {
+      "id": "db-olivetin-light",
+      "name": "olivetin light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "olivetin-light",
+      "category": "Brand Logos",
+      "tags": [
+        "olivetin",
+        "light"
+      ]
+    },
+    {
+      "id": "db-olivetin",
+      "name": "olivetin",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "olivetin",
+      "category": "Brand Logos",
+      "tags": [
+        "olivetin"
+      ]
+    },
+    {
+      "id": "db-ollama-dark",
+      "name": "ollama dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ollama-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "ollama",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-ollama",
+      "name": "ollama",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ollama",
+      "category": "Brand Logos",
+      "tags": [
+        "ollama"
+      ]
+    },
+    {
+      "id": "db-omada",
+      "name": "omada",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "omada",
+      "category": "Brand Logos",
+      "tags": [
+        "omada"
+      ]
+    },
+    {
+      "id": "db-ombi",
+      "name": "ombi",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ombi",
+      "category": "Brand Logos",
+      "tags": [
+        "ombi"
+      ]
+    },
+    {
+      "id": "db-omnic-forge-dark",
+      "name": "omnic forge dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "omnic-forge-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "omnic",
+        "forge",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-omnic-forge",
+      "name": "omnic forge",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "omnic-forge",
+      "category": "Brand Logos",
+      "tags": [
+        "omnic",
+        "forge"
+      ]
+    },
+    {
+      "id": "db-omnidb",
+      "name": "omnidb",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "omnidb",
+      "category": "Brand Logos",
+      "tags": [
+        "omnidb"
+      ]
+    },
+    {
+      "id": "db-omnivore",
+      "name": "omnivore",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "omnivore",
+      "category": "Brand Logos",
+      "tags": [
+        "omnivore"
+      ]
+    },
+    {
+      "id": "db-onedev-light",
+      "name": "onedev light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "onedev-light",
+      "category": "Brand Logos",
+      "tags": [
+        "onedev",
+        "light"
+      ]
+    },
+    {
+      "id": "db-onedev",
+      "name": "onedev",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "onedev",
+      "category": "Brand Logos",
+      "tags": [
+        "onedev"
+      ]
+    },
+    {
+      "id": "db-oneuptime-light",
+      "name": "oneuptime light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "oneuptime-light",
+      "category": "Brand Logos",
+      "tags": [
+        "oneuptime",
+        "light"
+      ]
+    },
+    {
+      "id": "db-oneuptime",
+      "name": "oneuptime",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "oneuptime",
+      "category": "Brand Logos",
+      "tags": [
+        "oneuptime"
+      ]
+    },
+    {
+      "id": "db-onlyfans-dark",
+      "name": "onlyfans dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "onlyfans-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "onlyfans",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-onlyfans",
+      "name": "onlyfans",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "onlyfans",
+      "category": "Brand Logos",
+      "tags": [
+        "onlyfans"
+      ]
+    },
+    {
+      "id": "db-onlyoffice",
+      "name": "onlyoffice",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "onlyoffice",
+      "category": "Brand Logos",
+      "tags": [
+        "onlyoffice"
+      ]
+    },
+    {
+      "id": "db-onshape-dark",
+      "name": "onshape dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "onshape-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "onshape",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-onshape",
+      "name": "onshape",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "onshape",
+      "category": "Brand Logos",
+      "tags": [
+        "onshape"
+      ]
+    },
+    {
+      "id": "db-ookla-speedtest",
+      "name": "ookla speedtest",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ookla-speedtest",
+      "category": "Brand Logos",
+      "tags": [
+        "ookla",
+        "speedtest"
+      ]
+    },
+    {
+      "id": "db-open-classrooms",
+      "name": "open classrooms",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "open-classrooms",
+      "category": "Brand Logos",
+      "tags": [
+        "open",
+        "classrooms"
+      ]
+    },
+    {
+      "id": "db-open-cloud-dark",
+      "name": "open cloud dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "open-cloud-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "open",
+        "cloud",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-open-cloud",
+      "name": "open cloud",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "open-cloud",
+      "category": "Brand Logos",
+      "tags": [
+        "open",
+        "cloud"
+      ]
+    },
+    {
+      "id": "db-open-observe",
+      "name": "open observe",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "open-observe",
+      "category": "Brand Logos",
+      "tags": [
+        "open",
+        "observe"
+      ]
+    },
+    {
+      "id": "db-open-regex",
+      "name": "open regex",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "open-regex",
+      "category": "Brand Logos",
+      "tags": [
+        "open",
+        "regex"
+      ]
+    },
+    {
+      "id": "db-open-resume",
+      "name": "open resume",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "open-resume",
+      "category": "Brand Logos",
+      "tags": [
+        "open",
+        "resume"
+      ]
+    },
+    {
+      "id": "db-open-router-dark",
+      "name": "open router dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "open-router-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "open",
+        "router",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-open-router",
+      "name": "open router",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "open-router",
+      "category": "Brand Logos",
+      "tags": [
+        "open",
+        "router"
+      ]
+    },
+    {
+      "id": "db-open-source-initiative",
+      "name": "open source initiative",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "open-source-initiative",
+      "category": "Brand Logos",
+      "tags": [
+        "open",
+        "source",
+        "initiative"
+      ]
+    },
+    {
+      "id": "db-open-wb",
+      "name": "open wb",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "open-wb",
+      "category": "Brand Logos",
+      "tags": [
+        "open",
+        "wb"
+      ]
+    },
+    {
+      "id": "db-open-webui-light",
+      "name": "open webui light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "open-webui-light",
+      "category": "Brand Logos",
+      "tags": [
+        "open",
+        "webui",
+        "light"
+      ]
+    },
+    {
+      "id": "db-open-webui",
+      "name": "open webui",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "open-webui",
+      "category": "Brand Logos",
+      "tags": [
+        "open",
+        "webui"
+      ]
+    },
+    {
+      "id": "db-openai-light",
+      "name": "openai light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openai-light",
+      "category": "Brand Logos",
+      "tags": [
+        "openai",
+        "light"
+      ]
+    },
+    {
+      "id": "db-openai",
+      "name": "openai",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openai",
+      "category": "Brand Logos",
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "id": "db-openbao-light",
+      "name": "openbao light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openbao-light",
+      "category": "Brand Logos",
+      "tags": [
+        "openbao",
+        "light"
+      ]
+    },
+    {
+      "id": "db-openbao",
+      "name": "openbao",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openbao",
+      "category": "Brand Logos",
+      "tags": [
+        "openbao"
+      ]
+    },
+    {
+      "id": "db-openchangelog-light",
+      "name": "openchangelog light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openchangelog-light",
+      "category": "Brand Logos",
+      "tags": [
+        "openchangelog",
+        "light"
+      ]
+    },
+    {
+      "id": "db-openchangelog",
+      "name": "openchangelog",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openchangelog",
+      "category": "Brand Logos",
+      "tags": [
+        "openchangelog"
+      ]
+    },
+    {
+      "id": "db-openclaw-dark",
+      "name": "openclaw dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openclaw-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "openclaw",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-openclaw-wordmark-dark",
+      "name": "openclaw wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openclaw-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "openclaw",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-openclaw-wordmark-light",
+      "name": "openclaw wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openclaw-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "openclaw",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-openclaw",
+      "name": "openclaw",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openclaw",
+      "category": "Brand Logos",
+      "tags": [
+        "openclaw"
+      ]
+    },
+    {
+      "id": "db-opencode-dark",
+      "name": "opencode dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "opencode-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "opencode",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-opencode-light",
+      "name": "opencode light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "opencode-light",
+      "category": "Brand Logos",
+      "tags": [
+        "opencode",
+        "light"
+      ]
+    },
+    {
+      "id": "db-opencode-wordmark-dark",
+      "name": "opencode wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "opencode-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "opencode",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-opencode-wordmark-light",
+      "name": "opencode wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "opencode-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "opencode",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-opencode",
+      "name": "opencode",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "opencode",
+      "category": "Brand Logos",
+      "tags": [
+        "opencode"
+      ]
+    },
+    {
+      "id": "db-opencost",
+      "name": "opencost",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "opencost",
+      "category": "Brand Logos",
+      "tags": [
+        "opencost"
+      ]
+    },
+    {
+      "id": "db-openeats-light",
+      "name": "openeats light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openeats-light",
+      "category": "Brand Logos",
+      "tags": [
+        "openeats",
+        "light"
+      ]
+    },
+    {
+      "id": "db-openeats",
+      "name": "openeats",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openeats",
+      "category": "Brand Logos",
+      "tags": [
+        "openeats"
+      ]
+    },
+    {
+      "id": "db-openemr-light",
+      "name": "openemr light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openemr-light",
+      "category": "Brand Logos",
+      "tags": [
+        "openemr",
+        "light"
+      ]
+    },
+    {
+      "id": "db-openemr",
+      "name": "openemr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openemr",
+      "category": "Brand Logos",
+      "tags": [
+        "openemr"
+      ]
+    },
+    {
+      "id": "db-opengist-light",
+      "name": "opengist light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "opengist-light",
+      "category": "Brand Logos",
+      "tags": [
+        "opengist",
+        "light"
+      ]
+    },
+    {
+      "id": "db-opengist",
+      "name": "opengist",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "opengist",
+      "category": "Brand Logos",
+      "tags": [
+        "opengist"
+      ]
+    },
+    {
+      "id": "db-openhab",
+      "name": "openhab",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openhab",
+      "category": "Brand Logos",
+      "tags": [
+        "openhab"
+      ]
+    },
+    {
+      "id": "db-openldap",
+      "name": "openldap",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openldap",
+      "category": "Brand Logos",
+      "tags": [
+        "openldap"
+      ]
+    },
+    {
+      "id": "db-openlist",
+      "name": "openlist",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openlist",
+      "category": "Brand Logos",
+      "tags": [
+        "openlist"
+      ]
+    },
+    {
+      "id": "db-openmediavault",
+      "name": "openmediavault",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openmediavault",
+      "category": "Brand Logos",
+      "tags": [
+        "openmediavault"
+      ]
+    },
+    {
+      "id": "db-openoffice",
+      "name": "openoffice",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openoffice",
+      "category": "Brand Logos",
+      "tags": [
+        "openoffice"
+      ]
+    },
+    {
+      "id": "db-openpanel-light",
+      "name": "openpanel light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openpanel-light",
+      "category": "Brand Logos",
+      "tags": [
+        "openpanel",
+        "light"
+      ]
+    },
+    {
+      "id": "db-openpanel",
+      "name": "openpanel",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openpanel",
+      "category": "Brand Logos",
+      "tags": [
+        "openpanel"
+      ]
+    },
+    {
+      "id": "db-openproject",
+      "name": "openproject",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openproject",
+      "category": "Brand Logos",
+      "tags": [
+        "openproject"
+      ]
+    },
+    {
+      "id": "db-openreads",
+      "name": "openreads",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openreads",
+      "category": "Brand Logos",
+      "tags": [
+        "openreads"
+      ]
+    },
+    {
+      "id": "db-opensearch",
+      "name": "opensearch",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "opensearch",
+      "category": "Brand Logos",
+      "tags": [
+        "opensearch"
+      ]
+    },
+    {
+      "id": "db-openshift-dark",
+      "name": "openshift dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openshift-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "openshift",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-openshift",
+      "name": "openshift",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openshift",
+      "category": "Brand Logos",
+      "tags": [
+        "openshift"
+      ]
+    },
+    {
+      "id": "db-openspeedtest",
+      "name": "openspeedtest",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openspeedtest",
+      "category": "Brand Logos",
+      "tags": [
+        "openspeedtest"
+      ]
+    },
+    {
+      "id": "db-openstack",
+      "name": "openstack",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openstack",
+      "category": "Brand Logos",
+      "tags": [
+        "openstack"
+      ]
+    },
+    {
+      "id": "db-openstreetmap",
+      "name": "openstreetmap",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openstreetmap",
+      "category": "Brand Logos",
+      "tags": [
+        "openstreetmap"
+      ]
+    },
+    {
+      "id": "db-opensuse",
+      "name": "opensuse",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "opensuse",
+      "category": "Brand Logos",
+      "tags": [
+        "opensuse"
+      ]
+    },
+    {
+      "id": "db-opentalk",
+      "name": "opentalk",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "opentalk",
+      "category": "Brand Logos",
+      "tags": [
+        "opentalk"
+      ]
+    },
+    {
+      "id": "db-opentofu",
+      "name": "opentofu",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "opentofu",
+      "category": "Brand Logos",
+      "tags": [
+        "opentofu"
+      ]
+    },
+    {
+      "id": "db-openuem",
+      "name": "openuem",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openuem",
+      "category": "Brand Logos",
+      "tags": [
+        "openuem"
+      ]
+    },
+    {
+      "id": "db-openvas",
+      "name": "openvas",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openvas",
+      "category": "Brand Logos",
+      "tags": [
+        "openvas"
+      ]
+    },
+    {
+      "id": "db-openvpn",
+      "name": "openvpn",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openvpn",
+      "category": "Brand Logos",
+      "tags": [
+        "openvpn"
+      ]
+    },
+    {
+      "id": "db-openwebrx-plus-dark",
+      "name": "openwebrx plus dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openwebrx-plus-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "openwebrx",
+        "plus",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-openwebrx-plus",
+      "name": "openwebrx plus",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openwebrx-plus",
+      "category": "Brand Logos",
+      "tags": [
+        "openwebrx",
+        "plus"
+      ]
+    },
+    {
+      "id": "db-openwrt",
+      "name": "openwrt",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openwrt",
+      "category": "Brand Logos",
+      "tags": [
+        "openwrt"
+      ]
+    },
+    {
+      "id": "db-openziti",
+      "name": "openziti",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "openziti",
+      "category": "Brand Logos",
+      "tags": [
+        "openziti"
+      ]
+    },
+    {
+      "id": "db-opera-touch",
+      "name": "opera touch",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "opera-touch",
+      "category": "Brand Logos",
+      "tags": [
+        "opera",
+        "touch"
+      ]
+    },
+    {
+      "id": "db-opera",
+      "name": "opera",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "opera",
+      "category": "Brand Logos",
+      "tags": [
+        "opera"
+      ]
+    },
+    {
+      "id": "db-opnform",
+      "name": "opnform",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "opnform",
+      "category": "Brand Logos",
+      "tags": [
+        "opnform"
+      ]
+    },
+    {
+      "id": "db-opnsense",
+      "name": "opnsense",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "opnsense",
+      "category": "Brand Logos",
+      "tags": [
+        "opnsense"
+      ]
+    },
+    {
+      "id": "db-oracle-cloud",
+      "name": "oracle cloud",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "oracle-cloud",
+      "category": "Brand Logos",
+      "tags": [
+        "oracle",
+        "cloud"
+      ]
+    },
+    {
+      "id": "db-oracle",
+      "name": "oracle",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "oracle",
+      "category": "Brand Logos",
+      "tags": [
+        "oracle"
+      ]
+    },
+    {
+      "id": "db-orange",
+      "name": "orange",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "orange",
+      "category": "Brand Logos",
+      "tags": [
+        "orange"
+      ]
+    },
+    {
+      "id": "db-orb",
+      "name": "orb",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "orb",
+      "category": "Brand Logos",
+      "tags": [
+        "orb"
+      ]
+    },
+    {
+      "id": "db-oreilly-dark",
+      "name": "oreilly dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "oreilly-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "oreilly",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-oreilly",
+      "name": "oreilly",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "oreilly",
+      "category": "Brand Logos",
+      "tags": [
+        "oreilly"
+      ]
+    },
+    {
+      "id": "db-origin",
+      "name": "origin",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "origin",
+      "category": "Brand Logos",
+      "tags": [
+        "origin"
+      ]
+    },
+    {
+      "id": "db-oscarr-light",
+      "name": "oscarr light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "oscarr-light",
+      "category": "Brand Logos",
+      "tags": [
+        "oscarr",
+        "light"
+      ]
+    },
+    {
+      "id": "db-oscarr",
+      "name": "oscarr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "oscarr",
+      "category": "Brand Logos",
+      "tags": [
+        "oscarr"
+      ]
+    },
+    {
+      "id": "db-osmapp",
+      "name": "osmapp",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "osmapp",
+      "category": "Brand Logos",
+      "tags": [
+        "osmapp"
+      ]
+    },
+    {
+      "id": "db-osticket",
+      "name": "osticket",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "osticket",
+      "category": "Brand Logos",
+      "tags": [
+        "osticket"
+      ]
+    },
+    {
+      "id": "db-osu",
+      "name": "osu",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "osu",
+      "category": "Brand Logos",
+      "tags": [
+        "osu"
+      ]
+    },
+    {
+      "id": "db-otter-wiki-dark",
+      "name": "otter wiki dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "otter-wiki-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "otter",
+        "wiki",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-otter-wiki",
+      "name": "otter wiki",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "otter-wiki",
+      "category": "Brand Logos",
+      "tags": [
+        "otter",
+        "wiki"
+      ]
+    },
+    {
+      "id": "db-our-shopping-list",
+      "name": "our shopping list",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "our-shopping-list",
+      "category": "Brand Logos",
+      "tags": [
+        "our",
+        "shopping",
+        "list"
+      ]
+    },
+    {
+      "id": "db-outline-light",
+      "name": "outline light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "outline-light",
+      "category": "Brand Logos",
+      "tags": [
+        "outline",
+        "light"
+      ]
+    },
+    {
+      "id": "db-outline",
+      "name": "outline",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "outline",
+      "category": "Brand Logos",
+      "tags": [
+        "outline"
+      ]
+    },
+    {
+      "id": "db-overleaf",
+      "name": "overleaf",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "overleaf",
+      "category": "Brand Logos",
+      "tags": [
+        "overleaf"
+      ]
+    },
+    {
+      "id": "db-overseerr",
+      "name": "overseerr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "overseerr",
+      "category": "Brand Logos",
+      "tags": [
+        "overseerr"
+      ]
+    },
+    {
+      "id": "db-ovh",
+      "name": "ovh",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ovh",
+      "category": "Brand Logos",
+      "tags": [
+        "ovh"
+      ]
+    },
+    {
+      "id": "db-ovirt-light",
+      "name": "ovirt light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ovirt-light",
+      "category": "Brand Logos",
+      "tags": [
+        "ovirt",
+        "light"
+      ]
+    },
+    {
+      "id": "db-ovirt",
+      "name": "ovirt",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ovirt",
+      "category": "Brand Logos",
+      "tags": [
+        "ovirt"
+      ]
+    },
+    {
+      "id": "db-owncast",
+      "name": "owncast",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "owncast",
+      "category": "Brand Logos",
+      "tags": [
+        "owncast"
+      ]
+    },
+    {
+      "id": "db-owncloud",
+      "name": "owncloud",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "owncloud",
+      "category": "Brand Logos",
+      "tags": [
+        "owncloud"
+      ]
+    },
+    {
+      "id": "db-owntone",
+      "name": "owntone",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "owntone",
+      "category": "Brand Logos",
+      "tags": [
+        "owntone"
+      ]
+    },
+    {
+      "id": "db-owntracks",
+      "name": "owntracks",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "owntracks",
+      "category": "Brand Logos",
+      "tags": [
+        "owntracks"
+      ]
+    },
+    {
+      "id": "db-oxker-light",
+      "name": "oxker light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "oxker-light",
+      "category": "Brand Logos",
+      "tags": [
+        "oxker",
+        "light"
+      ]
+    },
+    {
+      "id": "db-oxker",
+      "name": "oxker",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "oxker",
+      "category": "Brand Logos",
+      "tags": [
+        "oxker"
+      ]
+    }
+  ]
+}

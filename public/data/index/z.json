@@ -1,0 +1,709 @@
+{
+  "key": "z",
+  "version": "20260414_001",
+  "records": [
+    {
+      "id": "db-z-ai",
+      "name": "z ai",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "z-ai",
+      "category": "Brand Logos",
+      "tags": [
+        "z",
+        "ai"
+      ]
+    },
+    {
+      "id": "db-z-wave-js-ui",
+      "name": "z wave js ui",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "z-wave-js-ui",
+      "category": "Brand Logos",
+      "tags": [
+        "z",
+        "wave",
+        "js",
+        "ui"
+      ]
+    },
+    {
+      "id": "db-zabbix",
+      "name": "zabbix",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zabbix",
+      "category": "Brand Logos",
+      "tags": [
+        "zabbix"
+      ]
+    },
+    {
+      "id": "db-zabka",
+      "name": "zabka",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zabka",
+      "category": "Brand Logos",
+      "tags": [
+        "zabka"
+      ]
+    },
+    {
+      "id": "db-zalo",
+      "name": "zalo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zalo",
+      "category": "Brand Logos",
+      "tags": [
+        "zalo"
+      ]
+    },
+    {
+      "id": "db-zammad",
+      "name": "zammad",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zammad",
+      "category": "Brand Logos",
+      "tags": [
+        "zammad"
+      ]
+    },
+    {
+      "id": "db-zapier-dark",
+      "name": "zapier dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zapier-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "zapier",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-zapier",
+      "name": "zapier",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zapier",
+      "category": "Brand Logos",
+      "tags": [
+        "zapier"
+      ]
+    },
+    {
+      "id": "db-zappier",
+      "name": "zappier",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zappier",
+      "category": "Brand Logos",
+      "tags": [
+        "zappier"
+      ]
+    },
+    {
+      "id": "db-zashboard-dark",
+      "name": "zashboard dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zashboard-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "zashboard",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-zashboard",
+      "name": "zashboard",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zashboard",
+      "category": "Brand Logos",
+      "tags": [
+        "zashboard"
+      ]
+    },
+    {
+      "id": "db-zen-browser-dark",
+      "name": "zen browser dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zen-browser-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "zen",
+        "browser",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-zen-browser",
+      "name": "zen browser",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zen-browser",
+      "category": "Brand Logos",
+      "tags": [
+        "zen",
+        "browser"
+      ]
+    },
+    {
+      "id": "db-zenarmor",
+      "name": "zenarmor",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zenarmor",
+      "category": "Brand Logos",
+      "tags": [
+        "zenarmor"
+      ]
+    },
+    {
+      "id": "db-zendesk",
+      "name": "zendesk",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zendesk",
+      "category": "Brand Logos",
+      "tags": [
+        "zendesk"
+      ]
+    },
+    {
+      "id": "db-zenmux",
+      "name": "zenmux",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zenmux",
+      "category": "Brand Logos",
+      "tags": [
+        "zenmux"
+      ]
+    },
+    {
+      "id": "db-zerotier-light",
+      "name": "zerotier light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zerotier-light",
+      "category": "Brand Logos",
+      "tags": [
+        "zerotier",
+        "light"
+      ]
+    },
+    {
+      "id": "db-zerotier",
+      "name": "zerotier",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zerotier",
+      "category": "Brand Logos",
+      "tags": [
+        "zerotier"
+      ]
+    },
+    {
+      "id": "db-zigbee",
+      "name": "zigbee",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zigbee",
+      "category": "Brand Logos",
+      "tags": [
+        "zigbee"
+      ]
+    },
+    {
+      "id": "db-zigbee2mqtt-light",
+      "name": "zigbee2mqtt light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zigbee2mqtt-light",
+      "category": "Brand Logos",
+      "tags": [
+        "zigbee2mqtt",
+        "light"
+      ]
+    },
+    {
+      "id": "db-zigbee2mqtt",
+      "name": "zigbee2mqtt",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zigbee2mqtt",
+      "category": "Brand Logos",
+      "tags": [
+        "zigbee2mqtt"
+      ]
+    },
+    {
+      "id": "db-zimbra",
+      "name": "zimbra",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zimbra",
+      "category": "Brand Logos",
+      "tags": [
+        "zimbra"
+      ]
+    },
+    {
+      "id": "db-zipcaptions",
+      "name": "zipcaptions",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zipcaptions",
+      "category": "Brand Logos",
+      "tags": [
+        "zipcaptions"
+      ]
+    },
+    {
+      "id": "db-zipline-diced",
+      "name": "zipline diced",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zipline-diced",
+      "category": "Brand Logos",
+      "tags": [
+        "zipline",
+        "diced"
+      ]
+    },
+    {
+      "id": "db-zipline-light",
+      "name": "zipline light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zipline-light",
+      "category": "Brand Logos",
+      "tags": [
+        "zipline",
+        "light"
+      ]
+    },
+    {
+      "id": "db-zipline",
+      "name": "zipline",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zipline",
+      "category": "Brand Logos",
+      "tags": [
+        "zipline"
+      ]
+    },
+    {
+      "id": "db-zitadel-light",
+      "name": "zitadel light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zitadel-light",
+      "category": "Brand Logos",
+      "tags": [
+        "zitadel",
+        "light"
+      ]
+    },
+    {
+      "id": "db-zitadel",
+      "name": "zitadel",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zitadel",
+      "category": "Brand Logos",
+      "tags": [
+        "zitadel"
+      ]
+    },
+    {
+      "id": "db-zohomail",
+      "name": "zohomail",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zohomail",
+      "category": "Brand Logos",
+      "tags": [
+        "zohomail"
+      ]
+    },
+    {
+      "id": "db-zomro",
+      "name": "zomro",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zomro",
+      "category": "Brand Logos",
+      "tags": [
+        "zomro"
+      ]
+    },
+    {
+      "id": "db-zoom-alt",
+      "name": "zoom alt",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zoom-alt",
+      "category": "Brand Logos",
+      "tags": [
+        "zoom",
+        "alt"
+      ]
+    },
+    {
+      "id": "db-zoom",
+      "name": "zoom",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zoom",
+      "category": "Brand Logos",
+      "tags": [
+        "zoom"
+      ]
+    },
+    {
+      "id": "db-zoraxy",
+      "name": "zoraxy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zoraxy",
+      "category": "Brand Logos",
+      "tags": [
+        "zoraxy"
+      ]
+    },
+    {
+      "id": "db-zorin-linux",
+      "name": "zorin linux",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zorin-linux",
+      "category": "Brand Logos",
+      "tags": [
+        "zorin",
+        "linux"
+      ]
+    },
+    {
+      "id": "db-zot-registry",
+      "name": "zot registry",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zot-registry",
+      "category": "Brand Logos",
+      "tags": [
+        "zot",
+        "registry"
+      ]
+    },
+    {
+      "id": "db-zulip",
+      "name": "zulip",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zulip",
+      "category": "Brand Logos",
+      "tags": [
+        "zulip"
+      ]
+    },
+    {
+      "id": "db-zyxel-communications-light",
+      "name": "zyxel communications light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zyxel-communications-light",
+      "category": "Brand Logos",
+      "tags": [
+        "zyxel",
+        "communications",
+        "light"
+      ]
+    },
+    {
+      "id": "db-zyxel-communications",
+      "name": "zyxel communications",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zyxel-communications",
+      "category": "Brand Logos",
+      "tags": [
+        "zyxel",
+        "communications"
+      ]
+    },
+    {
+      "id": "db-zyxel-networks-light",
+      "name": "zyxel networks light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zyxel-networks-light",
+      "category": "Brand Logos",
+      "tags": [
+        "zyxel",
+        "networks",
+        "light"
+      ]
+    },
+    {
+      "id": "db-zyxel-networks",
+      "name": "zyxel networks",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "zyxel-networks",
+      "category": "Brand Logos",
+      "tags": [
+        "zyxel",
+        "networks"
+      ]
+    }
+  ]
+}

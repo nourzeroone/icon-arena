@@ -1,0 +1,59 @@
+{
+  "generatedAt": "2026-04-19T04:11:47.464Z",
+  "source": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\iconify-003-metadata.sql",
+  "statementsPerPart": 250,
+  "totalStatements": 2423,
+  "partCount": 10,
+  "parts": [
+    {
+      "partIndex": 1,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003\\iconify-003-metadata.part-001.sql",
+      "statements": 250
+    },
+    {
+      "partIndex": 2,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003\\iconify-003-metadata.part-002.sql",
+      "statements": 250
+    },
+    {
+      "partIndex": 3,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003\\iconify-003-metadata.part-003.sql",
+      "statements": 250
+    },
+    {
+      "partIndex": 4,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003\\iconify-003-metadata.part-004.sql",
+      "statements": 250
+    },
+    {
+      "partIndex": 5,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003\\iconify-003-metadata.part-005.sql",
+      "statements": 250
+    },
+    {
+      "partIndex": 6,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003\\iconify-003-metadata.part-006.sql",
+      "statements": 250
+    },
+    {
+      "partIndex": 7,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003\\iconify-003-metadata.part-007.sql",
+      "statements": 250
+    },
+    {
+      "partIndex": 8,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003\\iconify-003-metadata.part-008.sql",
+      "statements": 250
+    },
+    {
+      "partIndex": 9,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003\\iconify-003-metadata.part-009.sql",
+      "statements": 250
+    },
+    {
+      "partIndex": 10,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003\\iconify-003-metadata.part-010.sql",
+      "statements": 173
+    }
+  ]
+}

@@ -1,0 +1,8494 @@
+{
+  "key": "p",
+  "version": "20260414_001",
+  "records": [
+    {
+      "id": "db-p-cal",
+      "name": "p cal",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "p-cal",
+      "category": "Brand Logos",
+      "tags": [
+        "p",
+        "cal"
+      ]
+    },
+    {
+      "id": "db-p1ib",
+      "name": "p1ib",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "p1ib",
+      "category": "Brand Logos",
+      "tags": [
+        "p1ib"
+      ]
+    },
+    {
+      "id": "db-packetfence-dark",
+      "name": "packetfence dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "packetfence-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "packetfence",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-packetfence-full-dark",
+      "name": "packetfence full dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "packetfence-full-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "packetfence",
+        "full",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-packetfence-full",
+      "name": "packetfence full",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "packetfence-full",
+      "category": "Brand Logos",
+      "tags": [
+        "packetfence",
+        "full"
+      ]
+    },
+    {
+      "id": "db-packetfence",
+      "name": "packetfence",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "packetfence",
+      "category": "Brand Logos",
+      "tags": [
+        "packetfence"
+      ]
+    },
+    {
+      "id": "db-pagerduty",
+      "name": "pagerduty",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pagerduty",
+      "category": "Brand Logos",
+      "tags": [
+        "pagerduty"
+      ]
+    },
+    {
+      "id": "db-palemoon",
+      "name": "palemoon",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "palemoon",
+      "category": "Brand Logos",
+      "tags": [
+        "palemoon"
+      ]
+    },
+    {
+      "id": "db-palo-alto",
+      "name": "palo alto",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "palo-alto",
+      "category": "Brand Logos",
+      "tags": [
+        "palo",
+        "alto"
+      ]
+    },
+    {
+      "id": "db-pangolin",
+      "name": "pangolin",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pangolin",
+      "category": "Brand Logos",
+      "tags": [
+        "pangolin"
+      ]
+    },
+    {
+      "id": "db-paper",
+      "name": "paper",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "paper",
+      "category": "Brand Logos",
+      "tags": [
+        "paper"
+      ]
+    },
+    {
+      "id": "db-paperless-gpt",
+      "name": "paperless gpt",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "paperless-gpt",
+      "category": "Brand Logos",
+      "tags": [
+        "paperless",
+        "gpt"
+      ]
+    },
+    {
+      "id": "db-paperless-ng",
+      "name": "paperless ng",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "paperless-ng",
+      "category": "Brand Logos",
+      "tags": [
+        "paperless",
+        "ng"
+      ]
+    },
+    {
+      "id": "db-paperless-ngx",
+      "name": "paperless ngx",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "paperless-ngx",
+      "category": "Brand Logos",
+      "tags": [
+        "paperless",
+        "ngx"
+      ]
+    },
+    {
+      "id": "db-paperless",
+      "name": "paperless",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "paperless",
+      "category": "Brand Logos",
+      "tags": [
+        "paperless"
+      ]
+    },
+    {
+      "id": "db-papermark-light",
+      "name": "papermark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "papermark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "papermark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-papermark",
+      "name": "papermark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "papermark",
+      "category": "Brand Logos",
+      "tags": [
+        "papermark"
+      ]
+    },
+    {
+      "id": "db-papermerge-light",
+      "name": "papermerge light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "papermerge-light",
+      "category": "Brand Logos",
+      "tags": [
+        "papermerge",
+        "light"
+      ]
+    },
+    {
+      "id": "db-papermerge",
+      "name": "papermerge",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "papermerge",
+      "category": "Brand Logos",
+      "tags": [
+        "papermerge"
+      ]
+    },
+    {
+      "id": "db-papra",
+      "name": "papra",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "papra",
+      "category": "Brand Logos",
+      "tags": [
+        "papra"
+      ]
+    },
+    {
+      "id": "db-parseable",
+      "name": "parseable",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "parseable",
+      "category": "Brand Logos",
+      "tags": [
+        "parseable"
+      ]
+    },
+    {
+      "id": "db-part-db-light",
+      "name": "part db light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "part-db-light",
+      "category": "Brand Logos",
+      "tags": [
+        "part",
+        "db",
+        "light"
+      ]
+    },
+    {
+      "id": "db-part-db",
+      "name": "part db",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "part-db",
+      "category": "Brand Logos",
+      "tags": [
+        "part",
+        "db"
+      ]
+    },
+    {
+      "id": "db-partkeepr",
+      "name": "partkeepr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "partkeepr",
+      "category": "Brand Logos",
+      "tags": [
+        "partkeepr"
+      ]
+    },
+    {
+      "id": "db-passbolt",
+      "name": "passbolt",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "passbolt",
+      "category": "Brand Logos",
+      "tags": [
+        "passbolt"
+      ]
+    },
+    {
+      "id": "db-passwork",
+      "name": "passwork",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "passwork",
+      "category": "Brand Logos",
+      "tags": [
+        "passwork"
+      ]
+    },
+    {
+      "id": "db-pastebin-dark",
+      "name": "pastebin dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pastebin-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pastebin",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pastebin",
+      "name": "pastebin",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pastebin",
+      "category": "Brand Logos",
+      "tags": [
+        "pastebin"
+      ]
+    },
+    {
+      "id": "db-patchmon",
+      "name": "patchmon",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "patchmon",
+      "category": "Brand Logos",
+      "tags": [
+        "patchmon"
+      ]
+    },
+    {
+      "id": "db-patreon-light",
+      "name": "patreon light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "patreon-light",
+      "category": "Brand Logos",
+      "tags": [
+        "patreon",
+        "light"
+      ]
+    },
+    {
+      "id": "db-patreon",
+      "name": "patreon",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "patreon",
+      "category": "Brand Logos",
+      "tags": [
+        "patreon"
+      ]
+    },
+    {
+      "id": "db-payload-light",
+      "name": "payload light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "payload-light",
+      "category": "Brand Logos",
+      "tags": [
+        "payload",
+        "light"
+      ]
+    },
+    {
+      "id": "db-payload",
+      "name": "payload",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "payload",
+      "category": "Brand Logos",
+      "tags": [
+        "payload"
+      ]
+    },
+    {
+      "id": "db-paymenter",
+      "name": "paymenter",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "paymenter",
+      "category": "Brand Logos",
+      "tags": [
+        "paymenter"
+      ]
+    },
+    {
+      "id": "db-paypal",
+      "name": "paypal",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "paypal",
+      "category": "Brand Logos",
+      "tags": [
+        "paypal"
+      ]
+    },
+    {
+      "id": "db-pdf24",
+      "name": "pdf24",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pdf24",
+      "category": "Brand Logos",
+      "tags": [
+        "pdf24"
+      ]
+    },
+    {
+      "id": "db-pdfding-light",
+      "name": "pdfding light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pdfding-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pdfding",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pdfding",
+      "name": "pdfding",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pdfding",
+      "category": "Brand Logos",
+      "tags": [
+        "pdfding"
+      ]
+    },
+    {
+      "id": "db-peacock-light",
+      "name": "peacock light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "peacock-light",
+      "category": "Brand Logos",
+      "tags": [
+        "peacock",
+        "light"
+      ]
+    },
+    {
+      "id": "db-peacock",
+      "name": "peacock",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "peacock",
+      "category": "Brand Logos",
+      "tags": [
+        "peacock"
+      ]
+    },
+    {
+      "id": "db-peanut-light",
+      "name": "peanut light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "peanut-light",
+      "category": "Brand Logos",
+      "tags": [
+        "peanut",
+        "light"
+      ]
+    },
+    {
+      "id": "db-peanut",
+      "name": "peanut",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "peanut",
+      "category": "Brand Logos",
+      "tags": [
+        "peanut"
+      ]
+    },
+    {
+      "id": "db-peertube",
+      "name": "peertube",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "peertube",
+      "category": "Brand Logos",
+      "tags": [
+        "peertube"
+      ]
+    },
+    {
+      "id": "db-pelican-panel",
+      "name": "pelican panel",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pelican-panel",
+      "category": "Brand Logos",
+      "tags": [
+        "pelican",
+        "panel"
+      ]
+    },
+    {
+      "id": "db-penpot-light",
+      "name": "penpot light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "penpot-light",
+      "category": "Brand Logos",
+      "tags": [
+        "penpot",
+        "light"
+      ]
+    },
+    {
+      "id": "db-penpot",
+      "name": "penpot",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "penpot",
+      "category": "Brand Logos",
+      "tags": [
+        "penpot"
+      ]
+    },
+    {
+      "id": "db-pepperbox-tv-dark",
+      "name": "pepperbox tv dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pepperbox-tv-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pepperbox",
+        "tv",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pepperbox-tv",
+      "name": "pepperbox tv",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pepperbox-tv",
+      "category": "Brand Logos",
+      "tags": [
+        "pepperbox",
+        "tv"
+      ]
+    },
+    {
+      "id": "db-peppermint",
+      "name": "peppermint",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "peppermint",
+      "category": "Brand Logos",
+      "tags": [
+        "peppermint"
+      ]
+    },
+    {
+      "id": "db-pepperminty-wiki",
+      "name": "pepperminty wiki",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pepperminty-wiki",
+      "category": "Brand Logos",
+      "tags": [
+        "pepperminty",
+        "wiki"
+      ]
+    },
+    {
+      "id": "db-pepperstone",
+      "name": "pepperstone",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pepperstone",
+      "category": "Brand Logos",
+      "tags": [
+        "pepperstone"
+      ]
+    },
+    {
+      "id": "db-perlite",
+      "name": "perlite",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "perlite",
+      "category": "Brand Logos",
+      "tags": [
+        "perlite"
+      ]
+    },
+    {
+      "id": "db-perplexity-dark",
+      "name": "perplexity dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "perplexity-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "perplexity",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-perplexity-light",
+      "name": "perplexity light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "perplexity-light",
+      "category": "Brand Logos",
+      "tags": [
+        "perplexity",
+        "light"
+      ]
+    },
+    {
+      "id": "db-perplexity-wordmark-dark",
+      "name": "perplexity wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "perplexity-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "perplexity",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-perplexity-wordmark-light",
+      "name": "perplexity wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "perplexity-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "perplexity",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-perplexity",
+      "name": "perplexity",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "perplexity",
+      "category": "Brand Logos",
+      "tags": [
+        "perplexity"
+      ]
+    },
+    {
+      "id": "db-pfsense-light",
+      "name": "pfsense light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pfsense-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pfsense",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pfsense",
+      "name": "pfsense",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pfsense",
+      "category": "Brand Logos",
+      "tags": [
+        "pfsense"
+      ]
+    },
+    {
+      "id": "db-pg-back-web",
+      "name": "pg back web",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pg-back-web",
+      "category": "Brand Logos",
+      "tags": [
+        "pg",
+        "back",
+        "web"
+      ]
+    },
+    {
+      "id": "db-pgadmin",
+      "name": "pgadmin",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pgadmin",
+      "category": "Brand Logos",
+      "tags": [
+        "pgadmin"
+      ]
+    },
+    {
+      "id": "db-pgbackweb-dark",
+      "name": "pgbackweb dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pgbackweb-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pgbackweb",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pgbackweb-light",
+      "name": "pgbackweb light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pgbackweb-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pgbackweb",
+        "light"
+      ]
+    },
+    {
+      "id": "db-phanpy",
+      "name": "phanpy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "phanpy",
+      "category": "Brand Logos",
+      "tags": [
+        "phanpy"
+      ]
+    },
+    {
+      "id": "db-phase-dark",
+      "name": "phase dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "phase-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "phase",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-phase",
+      "name": "phase",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "phase",
+      "category": "Brand Logos",
+      "tags": [
+        "phase"
+      ]
+    },
+    {
+      "id": "db-phoneinfoga-light",
+      "name": "phoneinfoga light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "phoneinfoga-light",
+      "category": "Brand Logos",
+      "tags": [
+        "phoneinfoga",
+        "light"
+      ]
+    },
+    {
+      "id": "db-phoneinfoga",
+      "name": "phoneinfoga",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "phoneinfoga",
+      "category": "Brand Logos",
+      "tags": [
+        "phoneinfoga"
+      ]
+    },
+    {
+      "id": "db-phorge-light",
+      "name": "phorge light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "phorge-light",
+      "category": "Brand Logos",
+      "tags": [
+        "phorge",
+        "light"
+      ]
+    },
+    {
+      "id": "db-phorge",
+      "name": "phorge",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "phorge",
+      "category": "Brand Logos",
+      "tags": [
+        "phorge"
+      ]
+    },
+    {
+      "id": "db-phoscon-light",
+      "name": "phoscon light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "phoscon-light",
+      "category": "Brand Logos",
+      "tags": [
+        "phoscon",
+        "light"
+      ]
+    },
+    {
+      "id": "db-phoscon",
+      "name": "phoscon",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "phoscon",
+      "category": "Brand Logos",
+      "tags": [
+        "phoscon"
+      ]
+    },
+    {
+      "id": "db-photonix-light",
+      "name": "photonix light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "photonix-light",
+      "category": "Brand Logos",
+      "tags": [
+        "photonix",
+        "light"
+      ]
+    },
+    {
+      "id": "db-photonix",
+      "name": "photonix",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "photonix",
+      "category": "Brand Logos",
+      "tags": [
+        "photonix"
+      ]
+    },
+    {
+      "id": "db-photopea",
+      "name": "photopea",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "photopea",
+      "category": "Brand Logos",
+      "tags": [
+        "photopea"
+      ]
+    },
+    {
+      "id": "db-photoprism-light",
+      "name": "photoprism light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "photoprism-light",
+      "category": "Brand Logos",
+      "tags": [
+        "photoprism",
+        "light"
+      ]
+    },
+    {
+      "id": "db-photoprism",
+      "name": "photoprism",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "photoprism",
+      "category": "Brand Logos",
+      "tags": [
+        "photoprism"
+      ]
+    },
+    {
+      "id": "db-photostructure-dark",
+      "name": "photostructure dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "photostructure-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "photostructure",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-photostructure",
+      "name": "photostructure",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "photostructure",
+      "category": "Brand Logos",
+      "tags": [
+        "photostructure"
+      ]
+    },
+    {
+      "id": "db-photoview",
+      "name": "photoview",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "photoview",
+      "category": "Brand Logos",
+      "tags": [
+        "photoview"
+      ]
+    },
+    {
+      "id": "db-php-light",
+      "name": "php light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "php-light",
+      "category": "Brand Logos",
+      "tags": [
+        "php",
+        "light"
+      ]
+    },
+    {
+      "id": "db-php",
+      "name": "php",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "php",
+      "category": "Brand Logos",
+      "tags": [
+        "php"
+      ]
+    },
+    {
+      "id": "db-phpmyadmin",
+      "name": "phpmyadmin",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "phpmyadmin",
+      "category": "Brand Logos",
+      "tags": [
+        "phpmyadmin"
+      ]
+    },
+    {
+      "id": "db-pi-coding-agent",
+      "name": "pi coding agent",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pi-coding-agent",
+      "category": "Brand Logos",
+      "tags": [
+        "pi",
+        "coding",
+        "agent"
+      ]
+    },
+    {
+      "id": "db-pi-hole",
+      "name": "pi hole",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pi-hole",
+      "category": "Brand Logos",
+      "tags": [
+        "pi",
+        "hole"
+      ]
+    },
+    {
+      "id": "db-pia",
+      "name": "pia",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pia",
+      "category": "Brand Logos",
+      "tags": [
+        "pia"
+      ]
+    },
+    {
+      "id": "db-picsur-light",
+      "name": "picsur light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "picsur-light",
+      "category": "Brand Logos",
+      "tags": [
+        "picsur",
+        "light"
+      ]
+    },
+    {
+      "id": "db-picsur",
+      "name": "picsur",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "picsur",
+      "category": "Brand Logos",
+      "tags": [
+        "picsur"
+      ]
+    },
+    {
+      "id": "db-pigallery2-dark",
+      "name": "pigallery2 dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pigallery2-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pigallery2",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pigallery2",
+      "name": "pigallery2",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pigallery2",
+      "category": "Brand Logos",
+      "tags": [
+        "pigallery2"
+      ]
+    },
+    {
+      "id": "db-pigeonpod",
+      "name": "pigeonpod",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pigeonpod",
+      "category": "Brand Logos",
+      "tags": [
+        "pigeonpod"
+      ]
+    },
+    {
+      "id": "db-pikapods",
+      "name": "pikapods",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pikapods",
+      "category": "Brand Logos",
+      "tags": [
+        "pikapods"
+      ]
+    },
+    {
+      "id": "db-pikvm-light",
+      "name": "pikvm light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pikvm-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pikvm",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pikvm",
+      "name": "pikvm",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pikvm",
+      "category": "Brand Logos",
+      "tags": [
+        "pikvm"
+      ]
+    },
+    {
+      "id": "db-pingdom-light",
+      "name": "pingdom light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pingdom-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pingdom",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pingdom",
+      "name": "pingdom",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pingdom",
+      "category": "Brand Logos",
+      "tags": [
+        "pingdom"
+      ]
+    },
+    {
+      "id": "db-pingvin-dark",
+      "name": "pingvin dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pingvin-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pingvin",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pingvin-share-dark",
+      "name": "pingvin share dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pingvin-share-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pingvin",
+        "share",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pingvin-share",
+      "name": "pingvin share",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pingvin-share",
+      "category": "Brand Logos",
+      "tags": [
+        "pingvin",
+        "share"
+      ]
+    },
+    {
+      "id": "db-pingvin",
+      "name": "pingvin",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pingvin",
+      "category": "Brand Logos",
+      "tags": [
+        "pingvin"
+      ]
+    },
+    {
+      "id": "db-pinia",
+      "name": "pinia",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pinia",
+      "category": "Brand Logos",
+      "tags": [
+        "pinia"
+      ]
+    },
+    {
+      "id": "db-pinkary",
+      "name": "pinkary",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pinkary",
+      "category": "Brand Logos",
+      "tags": [
+        "pinkary"
+      ]
+    },
+    {
+      "id": "db-pinterest",
+      "name": "pinterest",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pinterest",
+      "category": "Brand Logos",
+      "tags": [
+        "pinterest"
+      ]
+    },
+    {
+      "id": "db-pioneer-light",
+      "name": "pioneer light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pioneer-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pioneer",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pioneer",
+      "name": "pioneer",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pioneer",
+      "category": "Brand Logos",
+      "tags": [
+        "pioneer"
+      ]
+    },
+    {
+      "id": "db-piped",
+      "name": "piped",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "piped",
+      "category": "Brand Logos",
+      "tags": [
+        "piped"
+      ]
+    },
+    {
+      "id": "db-pirate-proxy",
+      "name": "pirate proxy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pirate-proxy",
+      "category": "Brand Logos",
+      "tags": [
+        "pirate",
+        "proxy"
+      ]
+    },
+    {
+      "id": "db-piwigo",
+      "name": "piwigo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "piwigo",
+      "category": "Brand Logos",
+      "tags": [
+        "piwigo"
+      ]
+    },
+    {
+      "id": "db-pixelfed",
+      "name": "pixelfed",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pixelfed",
+      "category": "Brand Logos",
+      "tags": [
+        "pixelfed"
+      ]
+    },
+    {
+      "id": "db-plane-finder",
+      "name": "plane finder",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "plane-finder",
+      "category": "Brand Logos",
+      "tags": [
+        "plane",
+        "finder"
+      ]
+    },
+    {
+      "id": "db-plane",
+      "name": "plane",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "plane",
+      "category": "Brand Logos",
+      "tags": [
+        "plane"
+      ]
+    },
+    {
+      "id": "db-planka-dark",
+      "name": "planka dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "planka-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "planka",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-planka",
+      "name": "planka",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "planka",
+      "category": "Brand Logos",
+      "tags": [
+        "planka"
+      ]
+    },
+    {
+      "id": "db-plantuml",
+      "name": "plantuml",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "plantuml",
+      "category": "Brand Logos",
+      "tags": [
+        "plantuml"
+      ]
+    },
+    {
+      "id": "db-platzi",
+      "name": "platzi",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "platzi",
+      "category": "Brand Logos",
+      "tags": [
+        "platzi"
+      ]
+    },
+    {
+      "id": "db-plausible",
+      "name": "plausible",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "plausible",
+      "category": "Brand Logos",
+      "tags": [
+        "plausible"
+      ]
+    },
+    {
+      "id": "db-playstation-plus",
+      "name": "playstation plus",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "playstation-plus",
+      "category": "Brand Logos",
+      "tags": [
+        "playstation",
+        "plus"
+      ]
+    },
+    {
+      "id": "db-playstation",
+      "name": "playstation",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "playstation",
+      "category": "Brand Logos",
+      "tags": [
+        "playstation"
+      ]
+    },
+    {
+      "id": "db-pleroma",
+      "name": "pleroma",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pleroma",
+      "category": "Brand Logos",
+      "tags": [
+        "pleroma"
+      ]
+    },
+    {
+      "id": "db-plesk",
+      "name": "plesk",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "plesk",
+      "category": "Brand Logos",
+      "tags": [
+        "plesk"
+      ]
+    },
+    {
+      "id": "db-plex-alt-light",
+      "name": "plex alt light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "plex-alt-light",
+      "category": "Brand Logos",
+      "tags": [
+        "plex",
+        "alt",
+        "light"
+      ]
+    },
+    {
+      "id": "db-plex-alt",
+      "name": "plex alt",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "plex-alt",
+      "category": "Brand Logos",
+      "tags": [
+        "plex",
+        "alt"
+      ]
+    },
+    {
+      "id": "db-plex-light",
+      "name": "plex light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "plex-light",
+      "category": "Brand Logos",
+      "tags": [
+        "plex",
+        "light"
+      ]
+    },
+    {
+      "id": "db-plex-rewind",
+      "name": "plex rewind",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "plex-rewind",
+      "category": "Brand Logos",
+      "tags": [
+        "plex",
+        "rewind"
+      ]
+    },
+    {
+      "id": "db-plex",
+      "name": "plex",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "plex",
+      "category": "Brand Logos",
+      "tags": [
+        "plex"
+      ]
+    },
+    {
+      "id": "db-plexrequests-light",
+      "name": "plexrequests light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "plexrequests-light",
+      "category": "Brand Logos",
+      "tags": [
+        "plexrequests",
+        "light"
+      ]
+    },
+    {
+      "id": "db-plexrequests",
+      "name": "plexrequests",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "plexrequests",
+      "category": "Brand Logos",
+      "tags": [
+        "plexrequests"
+      ]
+    },
+    {
+      "id": "db-plume",
+      "name": "plume",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "plume",
+      "category": "Brand Logos",
+      "tags": [
+        "plume"
+      ]
+    },
+    {
+      "id": "db-pluralsight",
+      "name": "pluralsight",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pluralsight",
+      "category": "Brand Logos",
+      "tags": [
+        "pluralsight"
+      ]
+    },
+    {
+      "id": "db-pocket-casts-dark",
+      "name": "pocket casts dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pocket-casts-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pocket",
+        "casts",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pocket-casts",
+      "name": "pocket casts",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pocket-casts",
+      "category": "Brand Logos",
+      "tags": [
+        "pocket",
+        "casts"
+      ]
+    },
+    {
+      "id": "db-pocket-id-light",
+      "name": "pocket id light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pocket-id-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pocket",
+        "id",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pocket-id",
+      "name": "pocket id",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pocket-id",
+      "category": "Brand Logos",
+      "tags": [
+        "pocket",
+        "id"
+      ]
+    },
+    {
+      "id": "db-pocketbase-dark",
+      "name": "pocketbase dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pocketbase-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pocketbase",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pocketbase",
+      "name": "pocketbase",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pocketbase",
+      "category": "Brand Logos",
+      "tags": [
+        "pocketbase"
+      ]
+    },
+    {
+      "id": "db-podfetch-light",
+      "name": "podfetch light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "podfetch-light",
+      "category": "Brand Logos",
+      "tags": [
+        "podfetch",
+        "light"
+      ]
+    },
+    {
+      "id": "db-podfetch",
+      "name": "podfetch",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "podfetch",
+      "category": "Brand Logos",
+      "tags": [
+        "podfetch"
+      ]
+    },
+    {
+      "id": "db-podify",
+      "name": "podify",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "podify",
+      "category": "Brand Logos",
+      "tags": [
+        "podify"
+      ]
+    },
+    {
+      "id": "db-podman",
+      "name": "podman",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "podman",
+      "category": "Brand Logos",
+      "tags": [
+        "podman"
+      ]
+    },
+    {
+      "id": "db-policycontroller",
+      "name": "policycontroller",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "policycontroller",
+      "category": "Brand Logos",
+      "tags": [
+        "policycontroller"
+      ]
+    },
+    {
+      "id": "db-poly",
+      "name": "poly",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "poly",
+      "category": "Brand Logos",
+      "tags": [
+        "poly"
+      ]
+    },
+    {
+      "id": "db-polywork",
+      "name": "polywork",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "polywork",
+      "category": "Brand Logos",
+      "tags": [
+        "polywork"
+      ]
+    },
+    {
+      "id": "db-portainer-alt",
+      "name": "portainer alt",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "portainer-alt",
+      "category": "Brand Logos",
+      "tags": [
+        "portainer",
+        "alt"
+      ]
+    },
+    {
+      "id": "db-portainer-be-dark",
+      "name": "portainer be dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "portainer-be-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "portainer",
+        "be",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-portainer-be",
+      "name": "portainer be",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "portainer-be",
+      "category": "Brand Logos",
+      "tags": [
+        "portainer",
+        "be"
+      ]
+    },
+    {
+      "id": "db-portainer-dark",
+      "name": "portainer dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "portainer-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "portainer",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-portainer",
+      "name": "portainer",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "portainer",
+      "category": "Brand Logos",
+      "tags": [
+        "portainer"
+      ]
+    },
+    {
+      "id": "db-portracker-dark",
+      "name": "portracker dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "portracker-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "portracker",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-portracker",
+      "name": "portracker",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "portracker",
+      "category": "Brand Logos",
+      "tags": [
+        "portracker"
+      ]
+    },
+    {
+      "id": "db-portus",
+      "name": "portus",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "portus",
+      "category": "Brand Logos",
+      "tags": [
+        "portus"
+      ]
+    },
+    {
+      "id": "db-postal",
+      "name": "postal",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "postal",
+      "category": "Brand Logos",
+      "tags": [
+        "postal"
+      ]
+    },
+    {
+      "id": "db-poste",
+      "name": "poste",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "poste",
+      "category": "Brand Logos",
+      "tags": [
+        "poste"
+      ]
+    },
+    {
+      "id": "db-posteria",
+      "name": "posteria",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "posteria",
+      "category": "Brand Logos",
+      "tags": [
+        "posteria"
+      ]
+    },
+    {
+      "id": "db-postgres",
+      "name": "postgres",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "postgres",
+      "category": "Brand Logos",
+      "tags": [
+        "postgres"
+      ]
+    },
+    {
+      "id": "db-postgresql",
+      "name": "postgresql",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "postgresql",
+      "category": "Brand Logos",
+      "tags": [
+        "postgresql"
+      ]
+    },
+    {
+      "id": "db-postgresus",
+      "name": "postgresus",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "postgresus",
+      "category": "Brand Logos",
+      "tags": [
+        "postgresus"
+      ]
+    },
+    {
+      "id": "db-posthog-light",
+      "name": "posthog light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "posthog-light",
+      "category": "Brand Logos",
+      "tags": [
+        "posthog",
+        "light"
+      ]
+    },
+    {
+      "id": "db-posthog",
+      "name": "posthog",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "posthog",
+      "category": "Brand Logos",
+      "tags": [
+        "posthog"
+      ]
+    },
+    {
+      "id": "db-postiz-dark",
+      "name": "postiz dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "postiz-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "postiz",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-postiz",
+      "name": "postiz",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "postiz",
+      "category": "Brand Logos",
+      "tags": [
+        "postiz"
+      ]
+    },
+    {
+      "id": "db-powerbi",
+      "name": "powerbi",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "powerbi",
+      "category": "Brand Logos",
+      "tags": [
+        "powerbi"
+      ]
+    },
+    {
+      "id": "db-powerdns",
+      "name": "powerdns",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "powerdns",
+      "category": "Brand Logos",
+      "tags": [
+        "powerdns"
+      ]
+    },
+    {
+      "id": "db-powershell-dark",
+      "name": "powershell dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "powershell-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "powershell",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-powershell",
+      "name": "powershell",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "powershell",
+      "category": "Brand Logos",
+      "tags": [
+        "powershell"
+      ]
+    },
+    {
+      "id": "db-premiumize",
+      "name": "premiumize",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "premiumize",
+      "category": "Brand Logos",
+      "tags": [
+        "premiumize"
+      ]
+    },
+    {
+      "id": "db-pretix",
+      "name": "pretix",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pretix",
+      "category": "Brand Logos",
+      "tags": [
+        "pretix"
+      ]
+    },
+    {
+      "id": "db-price-buddy",
+      "name": "price buddy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "price-buddy",
+      "category": "Brand Logos",
+      "tags": [
+        "price",
+        "buddy"
+      ]
+    },
+    {
+      "id": "db-primal",
+      "name": "primal",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "primal",
+      "category": "Brand Logos",
+      "tags": [
+        "primal"
+      ]
+    },
+    {
+      "id": "db-prime-video-alt-dark",
+      "name": "prime video alt dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "prime-video-alt-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "prime",
+        "video",
+        "alt",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-prime-video-alt",
+      "name": "prime video alt",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "prime-video-alt",
+      "category": "Brand Logos",
+      "tags": [
+        "prime",
+        "video",
+        "alt"
+      ]
+    },
+    {
+      "id": "db-prime-video-light",
+      "name": "prime video light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "prime-video-light",
+      "category": "Brand Logos",
+      "tags": [
+        "prime",
+        "video",
+        "light"
+      ]
+    },
+    {
+      "id": "db-prime-video",
+      "name": "prime video",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "prime-video",
+      "category": "Brand Logos",
+      "tags": [
+        "prime",
+        "video"
+      ]
+    },
+    {
+      "id": "db-printables",
+      "name": "printables",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "printables",
+      "category": "Brand Logos",
+      "tags": [
+        "printables"
+      ]
+    },
+    {
+      "id": "db-printer",
+      "name": "printer",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "printer",
+      "category": "Brand Logos",
+      "tags": [
+        "printer"
+      ]
+    },
+    {
+      "id": "db-pritunl",
+      "name": "pritunl",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pritunl",
+      "category": "Brand Logos",
+      "tags": [
+        "pritunl"
+      ]
+    },
+    {
+      "id": "db-privacyidea",
+      "name": "privacyidea",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "privacyidea",
+      "category": "Brand Logos",
+      "tags": [
+        "privacyidea"
+      ]
+    },
+    {
+      "id": "db-private-internet-access",
+      "name": "private internet access",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "private-internet-access",
+      "category": "Brand Logos",
+      "tags": [
+        "private",
+        "internet",
+        "access"
+      ]
+    },
+    {
+      "id": "db-privatebin",
+      "name": "privatebin",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "privatebin",
+      "category": "Brand Logos",
+      "tags": [
+        "privatebin"
+      ]
+    },
+    {
+      "id": "db-profilarr",
+      "name": "profilarr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "profilarr",
+      "category": "Brand Logos",
+      "tags": [
+        "profilarr"
+      ]
+    },
+    {
+      "id": "db-projectsend",
+      "name": "projectsend",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "projectsend",
+      "category": "Brand Logos",
+      "tags": [
+        "projectsend"
+      ]
+    },
+    {
+      "id": "db-prolific",
+      "name": "prolific",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "prolific",
+      "category": "Brand Logos",
+      "tags": [
+        "prolific"
+      ]
+    },
+    {
+      "id": "db-prometheus",
+      "name": "prometheus",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "prometheus",
+      "category": "Brand Logos",
+      "tags": [
+        "prometheus"
+      ]
+    },
+    {
+      "id": "db-proton-calendar",
+      "name": "proton calendar",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "proton-calendar",
+      "category": "Brand Logos",
+      "tags": [
+        "proton",
+        "calendar"
+      ]
+    },
+    {
+      "id": "db-proton-docs",
+      "name": "proton docs",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "proton-docs",
+      "category": "Brand Logos",
+      "tags": [
+        "proton",
+        "docs"
+      ]
+    },
+    {
+      "id": "db-proton-drive",
+      "name": "proton drive",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "proton-drive",
+      "category": "Brand Logos",
+      "tags": [
+        "proton",
+        "drive"
+      ]
+    },
+    {
+      "id": "db-proton-lumo",
+      "name": "proton lumo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "proton-lumo",
+      "category": "Brand Logos",
+      "tags": [
+        "proton",
+        "lumo"
+      ]
+    },
+    {
+      "id": "db-proton-mail",
+      "name": "proton mail",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "proton-mail",
+      "category": "Brand Logos",
+      "tags": [
+        "proton",
+        "mail"
+      ]
+    },
+    {
+      "id": "db-proton-pass",
+      "name": "proton pass",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "proton-pass",
+      "category": "Brand Logos",
+      "tags": [
+        "proton",
+        "pass"
+      ]
+    },
+    {
+      "id": "db-proton-sheets",
+      "name": "proton sheets",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "proton-sheets",
+      "category": "Brand Logos",
+      "tags": [
+        "proton",
+        "sheets"
+      ]
+    },
+    {
+      "id": "db-proton-vpn",
+      "name": "proton vpn",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "proton-vpn",
+      "category": "Brand Logos",
+      "tags": [
+        "proton",
+        "vpn"
+      ]
+    },
+    {
+      "id": "db-proton-wallet",
+      "name": "proton wallet",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "proton-wallet",
+      "category": "Brand Logos",
+      "tags": [
+        "proton",
+        "wallet"
+      ]
+    },
+    {
+      "id": "db-proton",
+      "name": "proton",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "proton",
+      "category": "Brand Logos",
+      "tags": [
+        "proton"
+      ]
+    },
+    {
+      "id": "db-protondb",
+      "name": "protondb",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "protondb",
+      "category": "Brand Logos",
+      "tags": [
+        "protondb"
+      ]
+    },
+    {
+      "id": "db-prowlarr",
+      "name": "prowlarr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "prowlarr",
+      "category": "Brand Logos",
+      "tags": [
+        "prowlarr"
+      ]
+    },
+    {
+      "id": "db-proxcenter-dark",
+      "name": "proxcenter dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "proxcenter-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "proxcenter",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-proxcenter",
+      "name": "proxcenter",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "proxcenter",
+      "category": "Brand Logos",
+      "tags": [
+        "proxcenter"
+      ]
+    },
+    {
+      "id": "db-proxmenu",
+      "name": "proxmenu",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "proxmenu",
+      "category": "Brand Logos",
+      "tags": [
+        "proxmenu"
+      ]
+    },
+    {
+      "id": "db-proxmox-light",
+      "name": "proxmox light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "proxmox-light",
+      "category": "Brand Logos",
+      "tags": [
+        "proxmox",
+        "light"
+      ]
+    },
+    {
+      "id": "db-proxmox",
+      "name": "proxmox",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "proxmox",
+      "category": "Brand Logos",
+      "tags": [
+        "proxmox"
+      ]
+    },
+    {
+      "id": "db-prtg",
+      "name": "prtg",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "prtg",
+      "category": "Brand Logos",
+      "tags": [
+        "prtg"
+      ]
+    },
+    {
+      "id": "db-prunemate",
+      "name": "prunemate",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "prunemate",
+      "category": "Brand Logos",
+      "tags": [
+        "prunemate"
+      ]
+    },
+    {
+      "id": "db-prusa-research",
+      "name": "prusa research",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "prusa-research",
+      "category": "Brand Logos",
+      "tags": [
+        "prusa",
+        "research"
+      ]
+    },
+    {
+      "id": "db-pterodactyl",
+      "name": "pterodactyl",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pterodactyl",
+      "category": "Brand Logos",
+      "tags": [
+        "pterodactyl"
+      ]
+    },
+    {
+      "id": "db-public-pool",
+      "name": "public pool",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "public-pool",
+      "category": "Brand Logos",
+      "tags": [
+        "public",
+        "pool"
+      ]
+    },
+    {
+      "id": "db-pufferpanel",
+      "name": "pufferpanel",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pufferpanel",
+      "category": "Brand Logos",
+      "tags": [
+        "pufferpanel"
+      ]
+    },
+    {
+      "id": "db-pulsarr",
+      "name": "pulsarr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pulsarr",
+      "category": "Brand Logos",
+      "tags": [
+        "pulsarr"
+      ]
+    },
+    {
+      "id": "db-pulse",
+      "name": "pulse",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pulse",
+      "category": "Brand Logos",
+      "tags": [
+        "pulse"
+      ]
+    },
+    {
+      "id": "db-puppy-linux",
+      "name": "puppy linux",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "puppy-linux",
+      "category": "Brand Logos",
+      "tags": [
+        "puppy",
+        "linux"
+      ]
+    },
+    {
+      "id": "db-pure-storage",
+      "name": "pure storage",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pure-storage",
+      "category": "Brand Logos",
+      "tags": [
+        "pure",
+        "storage"
+      ]
+    },
+    {
+      "id": "db-purelymail",
+      "name": "purelymail",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "purelymail",
+      "category": "Brand Logos",
+      "tags": [
+        "purelymail"
+      ]
+    },
+    {
+      "id": "db-pushfish",
+      "name": "pushfish",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pushfish",
+      "category": "Brand Logos",
+      "tags": [
+        "pushfish"
+      ]
+    },
+    {
+      "id": "db-pushover",
+      "name": "pushover",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pushover",
+      "category": "Brand Logos",
+      "tags": [
+        "pushover"
+      ]
+    },
+    {
+      "id": "db-putty",
+      "name": "putty",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "putty",
+      "category": "Brand Logos",
+      "tags": [
+        "putty"
+      ]
+    },
+    {
+      "id": "db-pvy-ai-dark",
+      "name": "pvy ai dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-ai-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "ai",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-ai-wordmark-dark",
+      "name": "pvy ai wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-ai-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "ai",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-ai-wordmark-light",
+      "name": "pvy ai wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-ai-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "ai",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-ai",
+      "name": "pvy ai",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-ai",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "ai"
+      ]
+    },
+    {
+      "id": "db-pvy-analytics-dark",
+      "name": "pvy analytics dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-analytics-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "analytics",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-analytics-wordmark-dark",
+      "name": "pvy analytics wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-analytics-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "analytics",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-analytics-wordmark-light",
+      "name": "pvy analytics wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-analytics-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "analytics",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-analytics",
+      "name": "pvy analytics",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-analytics",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "analytics"
+      ]
+    },
+    {
+      "id": "db-pvy-applytics-dark",
+      "name": "pvy applytics dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-applytics-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "applytics",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-applytics-wordmark-dark",
+      "name": "pvy applytics wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-applytics-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "applytics",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-applytics-wordmark-light",
+      "name": "pvy applytics wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-applytics-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "applytics",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-applytics",
+      "name": "pvy applytics",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-applytics",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "applytics"
+      ]
+    },
+    {
+      "id": "db-pvy-appstore-dark",
+      "name": "pvy appstore dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-appstore-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "appstore",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-appstore-wordmark-dark",
+      "name": "pvy appstore wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-appstore-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "appstore",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-appstore-wordmark-light",
+      "name": "pvy appstore wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-appstore-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "appstore",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-appstore",
+      "name": "pvy appstore",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-appstore",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "appstore"
+      ]
+    },
+    {
+      "id": "db-pvy-archiver-dark",
+      "name": "pvy archiver dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-archiver-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "archiver",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-archiver-wordmark-dark",
+      "name": "pvy archiver wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-archiver-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "archiver",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-archiver-wordmark-light",
+      "name": "pvy archiver wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-archiver-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "archiver",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-archiver",
+      "name": "pvy archiver",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-archiver",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "archiver"
+      ]
+    },
+    {
+      "id": "db-pvy-assets-dark",
+      "name": "pvy assets dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-assets-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "assets",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-assets-wordmark-dark",
+      "name": "pvy assets wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-assets-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "assets",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-assets-wordmark-light",
+      "name": "pvy assets wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-assets-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "assets",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-assets",
+      "name": "pvy assets",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-assets",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "assets"
+      ]
+    },
+    {
+      "id": "db-pvy-automat-dark",
+      "name": "pvy automat dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-automat-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "automat",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-automat-wordmark-dark",
+      "name": "pvy automat wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-automat-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "automat",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-automat-wordmark-light",
+      "name": "pvy automat wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-automat-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "automat",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-automat",
+      "name": "pvy automat",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-automat",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "automat"
+      ]
+    },
+    {
+      "id": "db-pvy-backup-dark",
+      "name": "pvy backup dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-backup-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "backup",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-backup-wordmark-dark",
+      "name": "pvy backup wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-backup-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "backup",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-backup-wordmark-light",
+      "name": "pvy backup wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-backup-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "backup",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-backup",
+      "name": "pvy backup",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-backup",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "backup"
+      ]
+    },
+    {
+      "id": "db-pvy-base-dark",
+      "name": "pvy base dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-base-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "base",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-base-wordmark-dark",
+      "name": "pvy base wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-base-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "base",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-base-wordmark-light",
+      "name": "pvy base wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-base-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "base",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-base",
+      "name": "pvy base",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-base",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "base"
+      ]
+    },
+    {
+      "id": "db-pvy-bookmarks-dark",
+      "name": "pvy bookmarks dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-bookmarks-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "bookmarks",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-bookmarks-wordmark-dark",
+      "name": "pvy bookmarks wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-bookmarks-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "bookmarks",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-bookmarks-wordmark-light",
+      "name": "pvy bookmarks wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-bookmarks-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "bookmarks",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-bookmarks",
+      "name": "pvy bookmarks",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-bookmarks",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "bookmarks"
+      ]
+    },
+    {
+      "id": "db-pvy-bot-dark",
+      "name": "pvy bot dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-bot-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "bot",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-bot-wordmark-dark",
+      "name": "pvy bot wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-bot-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "bot",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-bot-wordmark-light",
+      "name": "pvy bot wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-bot-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "bot",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-bot",
+      "name": "pvy bot",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-bot",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "bot"
+      ]
+    },
+    {
+      "id": "db-pvy-buddy-dark",
+      "name": "pvy buddy dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-buddy-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "buddy",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-buddy-wordmark-dark",
+      "name": "pvy buddy wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-buddy-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "buddy",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-buddy-wordmark-light",
+      "name": "pvy buddy wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-buddy-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "buddy",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-buddy",
+      "name": "pvy buddy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-buddy",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "buddy"
+      ]
+    },
+    {
+      "id": "db-pvy-bugtracker-dark",
+      "name": "pvy bugtracker dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-bugtracker-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "bugtracker",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-bugtracker-wordmark-dark",
+      "name": "pvy bugtracker wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-bugtracker-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "bugtracker",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-bugtracker-wordmark-light",
+      "name": "pvy bugtracker wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-bugtracker-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "bugtracker",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-bugtracker",
+      "name": "pvy bugtracker",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-bugtracker",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "bugtracker"
+      ]
+    },
+    {
+      "id": "db-pvy-businessos-dark",
+      "name": "pvy businessos dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-businessos-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "businessos",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-businessos-wordmark-dark",
+      "name": "pvy businessos wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-businessos-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "businessos",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-businessos-wordmark-light",
+      "name": "pvy businessos wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-businessos-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "businessos",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-businessos",
+      "name": "pvy businessos",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-businessos",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "businessos"
+      ]
+    },
+    {
+      "id": "db-pvy-buttler-dark",
+      "name": "pvy buttler dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-buttler-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "buttler",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-buttler-wordmark-dark",
+      "name": "pvy buttler wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-buttler-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "buttler",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-buttler-wordmark-light",
+      "name": "pvy buttler wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-buttler-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "buttler",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-buttler",
+      "name": "pvy buttler",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-buttler",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "buttler"
+      ]
+    },
+    {
+      "id": "db-pvy-cal-dark",
+      "name": "pvy cal dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-cal-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "cal",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-cal-wordmark-dark",
+      "name": "pvy cal wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-cal-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "cal",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-cal-wordmark-light",
+      "name": "pvy cal wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-cal-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "cal",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-cal",
+      "name": "pvy cal",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-cal",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "cal"
+      ]
+    },
+    {
+      "id": "db-pvy-captcha-dark",
+      "name": "pvy captcha dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-captcha-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "captcha",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-captcha-wordmark-dark",
+      "name": "pvy captcha wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-captcha-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "captcha",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-captcha-wordmark-light",
+      "name": "pvy captcha wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-captcha-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "captcha",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-captcha",
+      "name": "pvy captcha",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-captcha",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "captcha"
+      ]
+    },
+    {
+      "id": "db-pvy-central-dark",
+      "name": "pvy central dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-central-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "central",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-central-wordmark-dark",
+      "name": "pvy central wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-central-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "central",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-central-wordmark-light",
+      "name": "pvy central wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-central-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "central",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-central",
+      "name": "pvy central",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-central",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "central"
+      ]
+    },
+    {
+      "id": "db-pvy-code-dark",
+      "name": "pvy code dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-code-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "code",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-code-wordmark-dark",
+      "name": "pvy code wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-code-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "code",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-code-wordmark-light",
+      "name": "pvy code wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-code-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "code",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-code",
+      "name": "pvy code",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-code",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "code"
+      ]
+    },
+    {
+      "id": "db-pvy-community-dark",
+      "name": "pvy community dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-community-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "community",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-community-wordmark-dark",
+      "name": "pvy community wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-community-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "community",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-community-wordmark-light",
+      "name": "pvy community wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-community-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "community",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-community",
+      "name": "pvy community",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-community",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "community"
+      ]
+    },
+    {
+      "id": "db-pvy-devices-dark",
+      "name": "pvy devices dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-devices-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "devices",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-devices-wordmark-dark",
+      "name": "pvy devices wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-devices-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "devices",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-devices-wordmark-light",
+      "name": "pvy devices wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-devices-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "devices",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-devices",
+      "name": "pvy devices",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-devices",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "devices"
+      ]
+    },
+    {
+      "id": "db-pvy-files-dark",
+      "name": "pvy files dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-files-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "files",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-files-wordmark-dark",
+      "name": "pvy files wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-files-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "files",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-files-wordmark-light",
+      "name": "pvy files wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-files-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "files",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-files",
+      "name": "pvy files",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-files",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "files"
+      ]
+    },
+    {
+      "id": "db-pvy-forms-dark",
+      "name": "pvy forms dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-forms-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "forms",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-forms-wordmark-dark",
+      "name": "pvy forms wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-forms-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "forms",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-forms-wordmark-light",
+      "name": "pvy forms wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-forms-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "forms",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-forms",
+      "name": "pvy forms",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-forms",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "forms"
+      ]
+    },
+    {
+      "id": "db-pvy-groupware-dark",
+      "name": "pvy groupware dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-groupware-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "groupware",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-groupware-wordmark-dark",
+      "name": "pvy groupware wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-groupware-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "groupware",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-groupware-wordmark-light",
+      "name": "pvy groupware wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-groupware-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "groupware",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-groupware",
+      "name": "pvy groupware",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-groupware",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "groupware"
+      ]
+    },
+    {
+      "id": "db-pvy-gtd-dark",
+      "name": "pvy gtd dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-gtd-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "gtd",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-gtd-wordmark-dark",
+      "name": "pvy gtd wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-gtd-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "gtd",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-gtd-wordmark-light",
+      "name": "pvy gtd wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-gtd-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "gtd",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-gtd",
+      "name": "pvy gtd",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-gtd",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "gtd"
+      ]
+    },
+    {
+      "id": "db-pvy-homeassistant-dark",
+      "name": "pvy homeassistant dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-homeassistant-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "homeassistant",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-homeassistant-wordmark-dark",
+      "name": "pvy homeassistant wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-homeassistant-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "homeassistant",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-homeassistant-wordmark-light",
+      "name": "pvy homeassistant wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-homeassistant-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "homeassistant",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-homeassistant",
+      "name": "pvy homeassistant",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-homeassistant",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "homeassistant"
+      ]
+    },
+    {
+      "id": "db-pvy-id-dark",
+      "name": "pvy id dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-id-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "id",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-id-wordmark-dark",
+      "name": "pvy id wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-id-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "id",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-id-wordmark-light",
+      "name": "pvy id wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-id-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "id",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-id",
+      "name": "pvy id",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-id",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "id"
+      ]
+    },
+    {
+      "id": "db-pvy-lnkr-dark",
+      "name": "pvy lnkr dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-lnkr-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "lnkr",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-lnkr-wordmark-dark",
+      "name": "pvy lnkr wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-lnkr-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "lnkr",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-lnkr-wordmark-light",
+      "name": "pvy lnkr wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-lnkr-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "lnkr",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-lnkr",
+      "name": "pvy lnkr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-lnkr",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "lnkr"
+      ]
+    },
+    {
+      "id": "db-pvy-local-dark",
+      "name": "pvy local dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-local-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "local",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-local-wordmark-dark",
+      "name": "pvy local wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-local-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "local",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-local-wordmark-light",
+      "name": "pvy local wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-local-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "local",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-local",
+      "name": "pvy local",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-local",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "local"
+      ]
+    },
+    {
+      "id": "db-pvy-localize-dark",
+      "name": "pvy localize dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-localize-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "localize",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-localize-wordmark-dark",
+      "name": "pvy localize wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-localize-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "localize",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-localize-wordmark-light",
+      "name": "pvy localize wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-localize-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "localize",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-localize",
+      "name": "pvy localize",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-localize",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "localize"
+      ]
+    },
+    {
+      "id": "db-pvy-mailarchiver-dark",
+      "name": "pvy mailarchiver dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-mailarchiver-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "mailarchiver",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-mailarchiver-wordmark-dark",
+      "name": "pvy mailarchiver wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-mailarchiver-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "mailarchiver",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-mailarchiver-wordmark-light",
+      "name": "pvy mailarchiver wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-mailarchiver-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "mailarchiver",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-mailarchiver",
+      "name": "pvy mailarchiver",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-mailarchiver",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "mailarchiver"
+      ]
+    },
+    {
+      "id": "db-pvy-mailr-dark",
+      "name": "pvy mailr dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-mailr-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "mailr",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-mailr-wordmark-dark",
+      "name": "pvy mailr wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-mailr-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "mailr",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-mailr-wordmark-light",
+      "name": "pvy mailr wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-mailr-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "mailr",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-mailr",
+      "name": "pvy mailr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-mailr",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "mailr"
+      ]
+    },
+    {
+      "id": "db-pvy-maps-dark",
+      "name": "pvy maps dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-maps-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "maps",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-maps-wordmark-dark",
+      "name": "pvy maps wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-maps-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "maps",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-maps-wordmark-light",
+      "name": "pvy maps wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-maps-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "maps",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-maps",
+      "name": "pvy maps",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-maps",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "maps"
+      ]
+    },
+    {
+      "id": "db-pvy-mdm-dark",
+      "name": "pvy mdm dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-mdm-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "mdm",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-mdm-wordmark-dark",
+      "name": "pvy mdm wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-mdm-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "mdm",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-mdm-wordmark-light",
+      "name": "pvy mdm wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-mdm-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "mdm",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-mdm",
+      "name": "pvy mdm",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-mdm",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "mdm"
+      ]
+    },
+    {
+      "id": "db-pvy-media-dark",
+      "name": "pvy media dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-media-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "media",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-media-wordmark-dark",
+      "name": "pvy media wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-media-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "media",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-media-wordmark-light",
+      "name": "pvy media wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-media-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "media",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-media",
+      "name": "pvy media",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-media",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "media"
+      ]
+    },
+    {
+      "id": "db-pvy-mediahub-dark",
+      "name": "pvy mediahub dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-mediahub-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "mediahub",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-mediahub-wordmark-dark",
+      "name": "pvy mediahub wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-mediahub-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "mediahub",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-mediahub-wordmark-light",
+      "name": "pvy mediahub wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-mediahub-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "mediahub",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-mediahub",
+      "name": "pvy mediahub",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-mediahub",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "mediahub"
+      ]
+    },
+    {
+      "id": "db-pvy-meeting-dark",
+      "name": "pvy meeting dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-meeting-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "meeting",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-meeting-wordmark-dark",
+      "name": "pvy meeting wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-meeting-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "meeting",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-meeting-wordmark-light",
+      "name": "pvy meeting wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-meeting-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "meeting",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-meeting",
+      "name": "pvy meeting",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-meeting",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "meeting"
+      ]
+    },
+    {
+      "id": "db-pvy-mesh-dark",
+      "name": "pvy mesh dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-mesh-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "mesh",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-mesh-wordmark-dark",
+      "name": "pvy mesh wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-mesh-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "mesh",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-mesh-wordmark-light",
+      "name": "pvy mesh wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-mesh-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "mesh",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-mesh",
+      "name": "pvy mesh",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-mesh",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "mesh"
+      ]
+    },
+    {
+      "id": "db-pvy-messenger-dark",
+      "name": "pvy messenger dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-messenger-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "messenger",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-messenger-wordmark-dark",
+      "name": "pvy messenger wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-messenger-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "messenger",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-messenger-wordmark-light",
+      "name": "pvy messenger wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-messenger-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "messenger",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-messenger",
+      "name": "pvy messenger",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-messenger",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "messenger"
+      ]
+    },
+    {
+      "id": "db-pvy-news-dark",
+      "name": "pvy news dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-news-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "news",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-news-wordmark-dark",
+      "name": "pvy news wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-news-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "news",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-news-wordmark-light",
+      "name": "pvy news wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-news-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "news",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-news",
+      "name": "pvy news",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-news",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "news"
+      ]
+    },
+    {
+      "id": "db-pvy-notes-dark",
+      "name": "pvy notes dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-notes-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "notes",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-notes-wordmark-dark",
+      "name": "pvy notes wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-notes-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "notes",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-notes-wordmark-light",
+      "name": "pvy notes wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-notes-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "notes",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-notes",
+      "name": "pvy notes",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-notes",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "notes"
+      ]
+    },
+    {
+      "id": "db-pvy-office-dark",
+      "name": "pvy office dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-office-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "office",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-office-wordmark-dark",
+      "name": "pvy office wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-office-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "office",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-office-wordmark-light",
+      "name": "pvy office wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-office-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "office",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-office",
+      "name": "pvy office",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-office",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "office"
+      ]
+    },
+    {
+      "id": "db-pvy-pad-dark",
+      "name": "pvy pad dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-pad-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "pad",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-pad-wordmark-dark",
+      "name": "pvy pad wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-pad-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "pad",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-pad-wordmark-light",
+      "name": "pvy pad wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-pad-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "pad",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-pad",
+      "name": "pvy pad",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-pad",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "pad"
+      ]
+    },
+    {
+      "id": "db-pvy-pbx-dark",
+      "name": "pvy pbx dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-pbx-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "pbx",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-pbx-wordmark-dark",
+      "name": "pvy pbx wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-pbx-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "pbx",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-pbx-wordmark-light",
+      "name": "pvy pbx wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-pbx-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "pbx",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-pbx",
+      "name": "pvy pbx",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-pbx",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "pbx"
+      ]
+    },
+    {
+      "id": "db-pvy-photo-dark",
+      "name": "pvy photo dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-photo-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "photo",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-photo-wordmark-dark",
+      "name": "pvy photo wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-photo-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "photo",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-photo-wordmark-light",
+      "name": "pvy photo wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-photo-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "photo",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-photo",
+      "name": "pvy photo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-photo",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "photo"
+      ]
+    },
+    {
+      "id": "db-pvy-remote-dark",
+      "name": "pvy remote dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-remote-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "remote",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-remote-wordmark-dark",
+      "name": "pvy remote wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-remote-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "remote",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-remote-wordmark-light",
+      "name": "pvy remote wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-remote-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "remote",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-remote",
+      "name": "pvy remote",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-remote",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "remote"
+      ]
+    },
+    {
+      "id": "db-pvy-safe-dark",
+      "name": "pvy safe dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-safe-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "safe",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-safe-wordmark-dark",
+      "name": "pvy safe wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-safe-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "safe",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-safe-wordmark-light",
+      "name": "pvy safe wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-safe-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "safe",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-safe",
+      "name": "pvy safe",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-safe",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "safe"
+      ]
+    },
+    {
+      "id": "db-pvy-search-dark",
+      "name": "pvy search dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-search-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "search",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-search-wordmark-dark",
+      "name": "pvy search wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-search-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "search",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-search-wordmark-light",
+      "name": "pvy search wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-search-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "search",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-search",
+      "name": "pvy search",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-search",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "search"
+      ]
+    },
+    {
+      "id": "db-pvy-servicedesk-dark",
+      "name": "pvy servicedesk dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-servicedesk-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "servicedesk",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-servicedesk-wordmark-dark",
+      "name": "pvy servicedesk wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-servicedesk-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "servicedesk",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-servicedesk-wordmark-light",
+      "name": "pvy servicedesk wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-servicedesk-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "servicedesk",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-servicedesk",
+      "name": "pvy servicedesk",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-servicedesk",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "servicedesk"
+      ]
+    },
+    {
+      "id": "db-pvy-sign-dark",
+      "name": "pvy sign dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-sign-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "sign",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-sign-wordmark-dark",
+      "name": "pvy sign wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-sign-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "sign",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-sign-wordmark-light",
+      "name": "pvy sign wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-sign-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "sign",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-sign",
+      "name": "pvy sign",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-sign",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "sign"
+      ]
+    },
+    {
+      "id": "db-pvy-snippets-dark",
+      "name": "pvy snippets dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-snippets-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "snippets",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-snippets-wordmark-dark",
+      "name": "pvy snippets wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-snippets-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "snippets",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-snippets-wordmark-light",
+      "name": "pvy snippets wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-snippets-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "snippets",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-snippets",
+      "name": "pvy snippets",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-snippets",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "snippets"
+      ]
+    },
+    {
+      "id": "db-pvy-spreadsheet-dark",
+      "name": "pvy spreadsheet dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-spreadsheet-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "spreadsheet",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-spreadsheet-wordmark-dark",
+      "name": "pvy spreadsheet wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-spreadsheet-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "spreadsheet",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-spreadsheet-wordmark-light",
+      "name": "pvy spreadsheet wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-spreadsheet-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "spreadsheet",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-spreadsheet",
+      "name": "pvy spreadsheet",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-spreadsheet",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "spreadsheet"
+      ]
+    },
+    {
+      "id": "db-pvy-start-dark",
+      "name": "pvy start dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-start-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "start",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-start-wordmark-dark",
+      "name": "pvy start wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-start-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "start",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-start-wordmark-light",
+      "name": "pvy start wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-start-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "start",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-start",
+      "name": "pvy start",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-start",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "start"
+      ]
+    },
+    {
+      "id": "db-pvy-timer-dark",
+      "name": "pvy timer dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-timer-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "timer",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-timer-wordmark-dark",
+      "name": "pvy timer wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-timer-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "timer",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-timer-wordmark-light",
+      "name": "pvy timer wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-timer-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "timer",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-timer",
+      "name": "pvy timer",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-timer",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "timer"
+      ]
+    },
+    {
+      "id": "db-pvy-ux-dark",
+      "name": "pvy ux dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-ux-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "ux",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-ux-wordmark-dark",
+      "name": "pvy ux wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-ux-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "ux",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-ux-wordmark-light",
+      "name": "pvy ux wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-ux-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "ux",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-ux",
+      "name": "pvy ux",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-ux",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "ux"
+      ]
+    },
+    {
+      "id": "db-pvy-vault-dark",
+      "name": "pvy vault dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-vault-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "vault",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-vault-wordmark-dark",
+      "name": "pvy vault wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-vault-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "vault",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-vault-wordmark-light",
+      "name": "pvy vault wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-vault-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "vault",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-vault",
+      "name": "pvy vault",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-vault",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "vault"
+      ]
+    },
+    {
+      "id": "db-pvy-vpn-dark",
+      "name": "pvy vpn dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-vpn-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "vpn",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-vpn-wordmark-dark",
+      "name": "pvy vpn wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-vpn-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "vpn",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-vpn-wordmark-light",
+      "name": "pvy vpn wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-vpn-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "vpn",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-vpn",
+      "name": "pvy vpn",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-vpn",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "vpn"
+      ]
+    },
+    {
+      "id": "db-pvy-webcall-dark",
+      "name": "pvy webcall dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-webcall-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "webcall",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-webcall-wordmark-dark",
+      "name": "pvy webcall wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-webcall-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "webcall",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-webcall-wordmark-light",
+      "name": "pvy webcall wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-webcall-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "webcall",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-webcall",
+      "name": "pvy webcall",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-webcall",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "webcall"
+      ]
+    },
+    {
+      "id": "db-pvy-wiki-dark",
+      "name": "pvy wiki dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-wiki-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "wiki",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-wiki-wordmark-dark",
+      "name": "pvy wiki wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-wiki-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "wiki",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvy-wiki-wordmark-light",
+      "name": "pvy wiki wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-wiki-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "wiki",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvy-wiki",
+      "name": "pvy wiki",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvy-wiki",
+      "category": "Brand Logos",
+      "tags": [
+        "pvy",
+        "wiki"
+      ]
+    },
+    {
+      "id": "db-pvyaffiliate-dark",
+      "name": "pvyaffiliate dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvyaffiliate-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvyaffiliate",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvyaffiliate-wordmark-dark",
+      "name": "pvyaffiliate wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvyaffiliate-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "pvyaffiliate",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-pvyaffiliate-wordmark-light",
+      "name": "pvyaffiliate wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvyaffiliate-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pvyaffiliate",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pvyaffiliate",
+      "name": "pvyaffiliate",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pvyaffiliate",
+      "category": "Brand Logos",
+      "tags": [
+        "pvyaffiliate"
+      ]
+    },
+    {
+      "id": "db-pydio",
+      "name": "pydio",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pydio",
+      "category": "Brand Logos",
+      "tags": [
+        "pydio"
+      ]
+    },
+    {
+      "id": "db-pyload",
+      "name": "pyload",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pyload",
+      "category": "Brand Logos",
+      "tags": [
+        "pyload"
+      ]
+    },
+    {
+      "id": "db-pypi-wordmark-light",
+      "name": "pypi wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pypi-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pypi",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pypi",
+      "name": "pypi",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pypi",
+      "category": "Brand Logos",
+      "tags": [
+        "pypi"
+      ]
+    },
+    {
+      "id": "db-python",
+      "name": "python",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "python",
+      "category": "Brand Logos",
+      "tags": [
+        "python"
+      ]
+    },
+    {
+      "id": "db-pytorch-light",
+      "name": "pytorch light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pytorch-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pytorch",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pytorch-wordmark-light",
+      "name": "pytorch wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pytorch-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "pytorch",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-pytorch",
+      "name": "pytorch",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "pytorch",
+      "category": "Brand Logos",
+      "tags": [
+        "pytorch"
+      ]
+    }
+  ]
+}

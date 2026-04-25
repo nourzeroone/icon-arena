@@ -1,0 +1,1303 @@
+{
+  "key": "e",
+  "version": "20260414_001",
+  "records": [
+    {
+      "id": "db-easy-gate-light",
+      "name": "easy gate light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "easy-gate-light",
+      "category": "Brand Logos",
+      "tags": [
+        "easy",
+        "gate",
+        "light"
+      ]
+    },
+    {
+      "id": "db-easy-gate",
+      "name": "easy gate",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "easy-gate",
+      "category": "Brand Logos",
+      "tags": [
+        "easy",
+        "gate"
+      ]
+    },
+    {
+      "id": "db-ebay",
+      "name": "ebay",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ebay",
+      "category": "Brand Logos",
+      "tags": [
+        "ebay"
+      ]
+    },
+    {
+      "id": "db-eblocker",
+      "name": "eblocker",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "eblocker",
+      "category": "Brand Logos",
+      "tags": [
+        "eblocker"
+      ]
+    },
+    {
+      "id": "db-edge-dev",
+      "name": "edge dev",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "edge-dev",
+      "category": "Brand Logos",
+      "tags": [
+        "edge",
+        "dev"
+      ]
+    },
+    {
+      "id": "db-edge",
+      "name": "edge",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "edge",
+      "category": "Brand Logos",
+      "tags": [
+        "edge"
+      ]
+    },
+    {
+      "id": "db-eisfair",
+      "name": "eisfair",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "eisfair",
+      "category": "Brand Logos",
+      "tags": [
+        "eisfair"
+      ]
+    },
+    {
+      "id": "db-eitaa",
+      "name": "eitaa",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "eitaa",
+      "category": "Brand Logos",
+      "tags": [
+        "eitaa"
+      ]
+    },
+    {
+      "id": "db-elabftw",
+      "name": "elabftw",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "elabftw",
+      "category": "Brand Logos",
+      "tags": [
+        "elabftw"
+      ]
+    },
+    {
+      "id": "db-elastic-beats",
+      "name": "elastic beats",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "elastic-beats",
+      "category": "Brand Logos",
+      "tags": [
+        "elastic",
+        "beats"
+      ]
+    },
+    {
+      "id": "db-elastic-kibana",
+      "name": "elastic kibana",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "elastic-kibana",
+      "category": "Brand Logos",
+      "tags": [
+        "elastic",
+        "kibana"
+      ]
+    },
+    {
+      "id": "db-elastic-logstash",
+      "name": "elastic logstash",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "elastic-logstash",
+      "category": "Brand Logos",
+      "tags": [
+        "elastic",
+        "logstash"
+      ]
+    },
+    {
+      "id": "db-elastic",
+      "name": "elastic",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "elastic",
+      "category": "Brand Logos",
+      "tags": [
+        "elastic"
+      ]
+    },
+    {
+      "id": "db-elasticsearch",
+      "name": "elasticsearch",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "elasticsearch",
+      "category": "Brand Logos",
+      "tags": [
+        "elasticsearch"
+      ]
+    },
+    {
+      "id": "db-electron",
+      "name": "electron",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "electron",
+      "category": "Brand Logos",
+      "tags": [
+        "electron"
+      ]
+    },
+    {
+      "id": "db-electronic-arts",
+      "name": "electronic arts",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "electronic-arts",
+      "category": "Brand Logos",
+      "tags": [
+        "electronic",
+        "arts"
+      ]
+    },
+    {
+      "id": "db-electrum",
+      "name": "electrum",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "electrum",
+      "category": "Brand Logos",
+      "tags": [
+        "electrum"
+      ]
+    },
+    {
+      "id": "db-element",
+      "name": "element",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "element",
+      "category": "Brand Logos",
+      "tags": [
+        "element"
+      ]
+    },
+    {
+      "id": "db-eleven-labs-dark",
+      "name": "eleven labs dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "eleven-labs-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "eleven",
+        "labs",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-eleven-labs-light",
+      "name": "eleven labs light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": false,
+        "xml": false
+      },
+      "routeKey": "eleven-labs-light",
+      "category": "Brand Logos",
+      "tags": [
+        "eleven",
+        "labs",
+        "light"
+      ]
+    },
+    {
+      "id": "db-eleven-labs",
+      "name": "eleven labs",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "eleven-labs",
+      "category": "Brand Logos",
+      "tags": [
+        "eleven",
+        "labs"
+      ]
+    },
+    {
+      "id": "db-eleventy-light",
+      "name": "eleventy light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "eleventy-light",
+      "category": "Brand Logos",
+      "tags": [
+        "eleventy",
+        "light"
+      ]
+    },
+    {
+      "id": "db-eleventy",
+      "name": "eleventy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "eleventy",
+      "category": "Brand Logos",
+      "tags": [
+        "eleventy"
+      ]
+    },
+    {
+      "id": "db-elgato-wave-link",
+      "name": "elgato wave link",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "elgato-wave-link",
+      "category": "Brand Logos",
+      "tags": [
+        "elgato",
+        "wave",
+        "link"
+      ]
+    },
+    {
+      "id": "db-eliza-os",
+      "name": "eliza os",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "eliza-os",
+      "category": "Brand Logos",
+      "tags": [
+        "eliza",
+        "os"
+      ]
+    },
+    {
+      "id": "db-elysian",
+      "name": "elysian",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "elysian",
+      "category": "Brand Logos",
+      "tags": [
+        "elysian"
+      ]
+    },
+    {
+      "id": "db-emacs",
+      "name": "emacs",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "emacs",
+      "category": "Brand Logos",
+      "tags": [
+        "emacs"
+      ]
+    },
+    {
+      "id": "db-embraer",
+      "name": "embraer",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "embraer",
+      "category": "Brand Logos",
+      "tags": [
+        "embraer"
+      ]
+    },
+    {
+      "id": "db-emby",
+      "name": "emby",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "emby",
+      "category": "Brand Logos",
+      "tags": [
+        "emby"
+      ]
+    },
+    {
+      "id": "db-emq-light",
+      "name": "emq light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "emq-light",
+      "category": "Brand Logos",
+      "tags": [
+        "emq",
+        "light"
+      ]
+    },
+    {
+      "id": "db-emq",
+      "name": "emq",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "emq",
+      "category": "Brand Logos",
+      "tags": [
+        "emq"
+      ]
+    },
+    {
+      "id": "db-emqx",
+      "name": "emqx",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "emqx",
+      "category": "Brand Logos",
+      "tags": [
+        "emqx"
+      ]
+    },
+    {
+      "id": "db-emsesp",
+      "name": "emsesp",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "emsesp",
+      "category": "Brand Logos",
+      "tags": [
+        "emsesp"
+      ]
+    },
+    {
+      "id": "db-emulatorjs",
+      "name": "emulatorjs",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "emulatorjs",
+      "category": "Brand Logos",
+      "tags": [
+        "emulatorjs"
+      ]
+    },
+    {
+      "id": "db-enbizcard",
+      "name": "enbizcard",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "enbizcard",
+      "category": "Brand Logos",
+      "tags": [
+        "enbizcard"
+      ]
+    },
+    {
+      "id": "db-enclosed-light",
+      "name": "enclosed light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "enclosed-light",
+      "category": "Brand Logos",
+      "tags": [
+        "enclosed",
+        "light"
+      ]
+    },
+    {
+      "id": "db-enclosed",
+      "name": "enclosed",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "enclosed",
+      "category": "Brand Logos",
+      "tags": [
+        "enclosed"
+      ]
+    },
+    {
+      "id": "db-endeavouros-linux",
+      "name": "endeavouros linux",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "endeavouros-linux",
+      "category": "Brand Logos",
+      "tags": [
+        "endeavouros",
+        "linux"
+      ]
+    },
+    {
+      "id": "db-endel-dark",
+      "name": "endel dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "endel-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "endel",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-endel",
+      "name": "endel",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "endel",
+      "category": "Brand Logos",
+      "tags": [
+        "endel"
+      ]
+    },
+    {
+      "id": "db-endless-light",
+      "name": "endless light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "endless-light",
+      "category": "Brand Logos",
+      "tags": [
+        "endless",
+        "light"
+      ]
+    },
+    {
+      "id": "db-endless",
+      "name": "endless",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "endless",
+      "category": "Brand Logos",
+      "tags": [
+        "endless"
+      ]
+    },
+    {
+      "id": "db-endurain",
+      "name": "endurain",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "endurain",
+      "category": "Brand Logos",
+      "tags": [
+        "endurain"
+      ]
+    },
+    {
+      "id": "db-enhance",
+      "name": "enhance",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "enhance",
+      "category": "Brand Logos",
+      "tags": [
+        "enhance"
+      ]
+    },
+    {
+      "id": "db-ente-auth",
+      "name": "ente auth",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ente-auth",
+      "category": "Brand Logos",
+      "tags": [
+        "ente",
+        "auth"
+      ]
+    },
+    {
+      "id": "db-entergy",
+      "name": "entergy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "entergy",
+      "category": "Brand Logos",
+      "tags": [
+        "entergy"
+      ]
+    },
+    {
+      "id": "db-epic-games-light",
+      "name": "epic games light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "epic-games-light",
+      "category": "Brand Logos",
+      "tags": [
+        "epic",
+        "games",
+        "light"
+      ]
+    },
+    {
+      "id": "db-epic-games",
+      "name": "epic games",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "epic-games",
+      "category": "Brand Logos",
+      "tags": [
+        "epic",
+        "games"
+      ]
+    },
+    {
+      "id": "db-erste-george",
+      "name": "erste george",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "erste-george",
+      "category": "Brand Logos",
+      "tags": [
+        "erste",
+        "george"
+      ]
+    },
+    {
+      "id": "db-erste",
+      "name": "erste",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "erste",
+      "category": "Brand Logos",
+      "tags": [
+        "erste"
+      ]
+    },
+    {
+      "id": "db-erugo",
+      "name": "erugo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "erugo",
+      "category": "Brand Logos",
+      "tags": [
+        "erugo"
+      ]
+    },
+    {
+      "id": "db-esphome-alt-light",
+      "name": "esphome alt light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "esphome-alt-light",
+      "category": "Brand Logos",
+      "tags": [
+        "esphome",
+        "alt",
+        "light"
+      ]
+    },
+    {
+      "id": "db-esphome-alt",
+      "name": "esphome alt",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "esphome-alt",
+      "category": "Brand Logos",
+      "tags": [
+        "esphome",
+        "alt"
+      ]
+    },
+    {
+      "id": "db-esphome-light",
+      "name": "esphome light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "esphome-light",
+      "category": "Brand Logos",
+      "tags": [
+        "esphome",
+        "light"
+      ]
+    },
+    {
+      "id": "db-esphome",
+      "name": "esphome",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "esphome",
+      "category": "Brand Logos",
+      "tags": [
+        "esphome"
+      ]
+    },
+    {
+      "id": "db-espocrm",
+      "name": "espocrm",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "espocrm",
+      "category": "Brand Logos",
+      "tags": [
+        "espocrm"
+      ]
+    },
+    {
+      "id": "db-espressif",
+      "name": "espressif",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "espressif",
+      "category": "Brand Logos",
+      "tags": [
+        "espressif"
+      ]
+    },
+    {
+      "id": "db-etcd",
+      "name": "etcd",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "etcd",
+      "category": "Brand Logos",
+      "tags": [
+        "etcd"
+      ]
+    },
+    {
+      "id": "db-etesync",
+      "name": "etesync",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "etesync",
+      "category": "Brand Logos",
+      "tags": [
+        "etesync"
+      ]
+    },
+    {
+      "id": "db-ethereum",
+      "name": "ethereum",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ethereum",
+      "category": "Brand Logos",
+      "tags": [
+        "ethereum"
+      ]
+    },
+    {
+      "id": "db-etherpad",
+      "name": "etherpad",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "etherpad",
+      "category": "Brand Logos",
+      "tags": [
+        "etherpad"
+      ]
+    },
+    {
+      "id": "db-eu-calendar",
+      "name": "eu calendar",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "eu-calendar",
+      "category": "Brand Logos",
+      "tags": [
+        "eu",
+        "calendar"
+      ]
+    },
+    {
+      "id": "db-eu-docs",
+      "name": "eu docs",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "eu-docs",
+      "category": "Brand Logos",
+      "tags": [
+        "eu",
+        "docs"
+      ]
+    },
+    {
+      "id": "db-eu-drive",
+      "name": "eu drive",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "eu-drive",
+      "category": "Brand Logos",
+      "tags": [
+        "eu",
+        "drive"
+      ]
+    },
+    {
+      "id": "db-eu-mail",
+      "name": "eu mail",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "eu-mail",
+      "category": "Brand Logos",
+      "tags": [
+        "eu",
+        "mail"
+      ]
+    },
+    {
+      "id": "db-eu-presentation",
+      "name": "eu presentation",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "eu-presentation",
+      "category": "Brand Logos",
+      "tags": [
+        "eu",
+        "presentation"
+      ]
+    },
+    {
+      "id": "db-eu-spreadsheet",
+      "name": "eu spreadsheet",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "eu-spreadsheet",
+      "category": "Brand Logos",
+      "tags": [
+        "eu",
+        "spreadsheet"
+      ]
+    },
+    {
+      "id": "db-eu-talk",
+      "name": "eu talk",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "eu-talk",
+      "category": "Brand Logos",
+      "tags": [
+        "eu",
+        "talk"
+      ]
+    },
+    {
+      "id": "db-evcc",
+      "name": "evcc",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "evcc",
+      "category": "Brand Logos",
+      "tags": [
+        "evcc"
+      ]
+    },
+    {
+      "id": "db-everhour",
+      "name": "everhour",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "everhour",
+      "category": "Brand Logos",
+      "tags": [
+        "everhour"
+      ]
+    },
+    {
+      "id": "db-evernote",
+      "name": "evernote",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "evernote",
+      "category": "Brand Logos",
+      "tags": [
+        "evernote"
+      ]
+    },
+    {
+      "id": "db-excalidraw",
+      "name": "excalidraw",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "excalidraw",
+      "category": "Brand Logos",
+      "tags": [
+        "excalidraw"
+      ]
+    },
+    {
+      "id": "db-exercism-dark",
+      "name": "exercism dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "exercism-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "exercism",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-exercism",
+      "name": "exercism",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "exercism",
+      "category": "Brand Logos",
+      "tags": [
+        "exercism"
+      ]
+    }
+  ]
+}

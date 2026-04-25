@@ -1,0 +1,2090 @@
+{
+  "key": "d",
+  "version": "20260414_001",
+  "records": [
+    {
+      "id": "db-d-link",
+      "name": "d link",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "d-link",
+      "category": "Brand Logos",
+      "tags": [
+        "d",
+        "link"
+      ]
+    },
+    {
+      "id": "db-dagster-dark",
+      "name": "dagster dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dagster-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "dagster",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-dagster-light",
+      "name": "dagster light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dagster-light",
+      "category": "Brand Logos",
+      "tags": [
+        "dagster",
+        "light"
+      ]
+    },
+    {
+      "id": "db-dalibo",
+      "name": "dalibo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dalibo",
+      "category": "Brand Logos",
+      "tags": [
+        "dalibo"
+      ]
+    },
+    {
+      "id": "db-dall-e-dark",
+      "name": "dall e dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dall-e-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "dall",
+        "e",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-dall-e",
+      "name": "dall e",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dall-e",
+      "category": "Brand Logos",
+      "tags": [
+        "dall",
+        "e"
+      ]
+    },
+    {
+      "id": "db-dart",
+      "name": "dart",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dart",
+      "category": "Brand Logos",
+      "tags": [
+        "dart"
+      ]
+    },
+    {
+      "id": "db-dashboard-icons-dark",
+      "name": "dashboard icons dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dashboard-icons-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "dashboard",
+        "icons",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-dashboard-icons",
+      "name": "dashboard icons",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dashboard-icons",
+      "category": "Brand Logos",
+      "tags": [
+        "dashboard",
+        "icons"
+      ]
+    },
+    {
+      "id": "db-dashwise",
+      "name": "dashwise",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dashwise",
+      "category": "Brand Logos",
+      "tags": [
+        "dashwise"
+      ]
+    },
+    {
+      "id": "db-databasus",
+      "name": "databasus",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "databasus",
+      "category": "Brand Logos",
+      "tags": [
+        "databasus"
+      ]
+    },
+    {
+      "id": "db-databricks",
+      "name": "databricks",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "databricks",
+      "category": "Brand Logos",
+      "tags": [
+        "databricks"
+      ]
+    },
+    {
+      "id": "db-datadog",
+      "name": "datadog",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "datadog",
+      "category": "Brand Logos",
+      "tags": [
+        "datadog"
+      ]
+    },
+    {
+      "id": "db-davical",
+      "name": "davical",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "davical",
+      "category": "Brand Logos",
+      "tags": [
+        "davical"
+      ]
+    },
+    {
+      "id": "db-dawarich",
+      "name": "dawarich",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dawarich",
+      "category": "Brand Logos",
+      "tags": [
+        "dawarich"
+      ]
+    },
+    {
+      "id": "db-dc-os",
+      "name": "dc os",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dc-os",
+      "category": "Brand Logos",
+      "tags": [
+        "dc",
+        "os"
+      ]
+    },
+    {
+      "id": "db-ddclient",
+      "name": "ddclient",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ddclient",
+      "category": "Brand Logos",
+      "tags": [
+        "ddclient"
+      ]
+    },
+    {
+      "id": "db-ddev-dark",
+      "name": "ddev dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ddev-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "ddev",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-ddev",
+      "name": "ddev",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ddev",
+      "category": "Brand Logos",
+      "tags": [
+        "ddev"
+      ]
+    },
+    {
+      "id": "db-ddns-updater",
+      "name": "ddns updater",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ddns-updater",
+      "category": "Brand Logos",
+      "tags": [
+        "ddns",
+        "updater"
+      ]
+    },
+    {
+      "id": "db-debian-linux",
+      "name": "debian linux",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "debian-linux",
+      "category": "Brand Logos",
+      "tags": [
+        "debian",
+        "linux"
+      ]
+    },
+    {
+      "id": "db-deepl-dark",
+      "name": "deepl dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "deepl-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "deepl",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-deepl",
+      "name": "deepl",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "deepl",
+      "category": "Brand Logos",
+      "tags": [
+        "deepl"
+      ]
+    },
+    {
+      "id": "db-deepseek",
+      "name": "deepseek",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "deepseek",
+      "category": "Brand Logos",
+      "tags": [
+        "deepseek"
+      ]
+    },
+    {
+      "id": "db-deezer",
+      "name": "deezer",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "deezer",
+      "category": "Brand Logos",
+      "tags": [
+        "deezer"
+      ]
+    },
+    {
+      "id": "db-defguard",
+      "name": "defguard",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "defguard",
+      "category": "Brand Logos",
+      "tags": [
+        "defguard"
+      ]
+    },
+    {
+      "id": "db-dell-light",
+      "name": "dell light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dell-light",
+      "category": "Brand Logos",
+      "tags": [
+        "dell",
+        "light"
+      ]
+    },
+    {
+      "id": "db-dell",
+      "name": "dell",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dell",
+      "category": "Brand Logos",
+      "tags": [
+        "dell"
+      ]
+    },
+    {
+      "id": "db-deluge",
+      "name": "deluge",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "deluge",
+      "category": "Brand Logos",
+      "tags": [
+        "deluge"
+      ]
+    },
+    {
+      "id": "db-deno-light",
+      "name": "deno light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "deno-light",
+      "category": "Brand Logos",
+      "tags": [
+        "deno",
+        "light"
+      ]
+    },
+    {
+      "id": "db-deno",
+      "name": "deno",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "deno",
+      "category": "Brand Logos",
+      "tags": [
+        "deno"
+      ]
+    },
+    {
+      "id": "db-denodo",
+      "name": "denodo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "denodo",
+      "category": "Brand Logos",
+      "tags": [
+        "denodo"
+      ]
+    },
+    {
+      "id": "db-denon-light",
+      "name": "denon light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "denon-light",
+      "category": "Brand Logos",
+      "tags": [
+        "denon",
+        "light"
+      ]
+    },
+    {
+      "id": "db-denon",
+      "name": "denon",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "denon",
+      "category": "Brand Logos",
+      "tags": [
+        "denon"
+      ]
+    },
+    {
+      "id": "db-dependency-track-wordmark-dark",
+      "name": "dependency track wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dependency-track-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "dependency",
+        "track",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-dependency-track-wordmark-light",
+      "name": "dependency track wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dependency-track-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "dependency",
+        "track",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-dependency-track",
+      "name": "dependency track",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dependency-track",
+      "category": "Brand Logos",
+      "tags": [
+        "dependency",
+        "track"
+      ]
+    },
+    {
+      "id": "db-deployarr",
+      "name": "deployarr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "deployarr",
+      "category": "Brand Logos",
+      "tags": [
+        "deployarr"
+      ]
+    },
+    {
+      "id": "db-deq",
+      "name": "deq",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "deq",
+      "category": "Brand Logos",
+      "tags": [
+        "deq"
+      ]
+    },
+    {
+      "id": "db-devuan-dark",
+      "name": "devuan dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "devuan-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "devuan",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-devuan",
+      "name": "devuan",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "devuan",
+      "category": "Brand Logos",
+      "tags": [
+        "devuan"
+      ]
+    },
+    {
+      "id": "db-dia",
+      "name": "dia",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dia",
+      "category": "Brand Logos",
+      "tags": [
+        "dia"
+      ]
+    },
+    {
+      "id": "db-diagrams-net",
+      "name": "diagrams net",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "diagrams-net",
+      "category": "Brand Logos",
+      "tags": [
+        "diagrams",
+        "net"
+      ]
+    },
+    {
+      "id": "db-diamond-aircraft",
+      "name": "diamond aircraft",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "diamond-aircraft",
+      "category": "Brand Logos",
+      "tags": [
+        "diamond",
+        "aircraft"
+      ]
+    },
+    {
+      "id": "db-digi-kam",
+      "name": "digi kam",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "digi-kam",
+      "category": "Brand Logos",
+      "tags": [
+        "digi",
+        "kam"
+      ]
+    },
+    {
+      "id": "db-digikey",
+      "name": "digikey",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "digikey",
+      "category": "Brand Logos",
+      "tags": [
+        "digikey"
+      ]
+    },
+    {
+      "id": "db-digital-ocean",
+      "name": "digital ocean",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "digital-ocean",
+      "category": "Brand Logos",
+      "tags": [
+        "digital",
+        "ocean"
+      ]
+    },
+    {
+      "id": "db-dilg",
+      "name": "dilg",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dilg",
+      "category": "Brand Logos",
+      "tags": [
+        "dilg"
+      ]
+    },
+    {
+      "id": "db-dillinger-light",
+      "name": "dillinger light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dillinger-light",
+      "category": "Brand Logos",
+      "tags": [
+        "dillinger",
+        "light"
+      ]
+    },
+    {
+      "id": "db-dillinger",
+      "name": "dillinger",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dillinger",
+      "category": "Brand Logos",
+      "tags": [
+        "dillinger"
+      ]
+    },
+    {
+      "id": "db-diners-club",
+      "name": "diners club",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "diners-club",
+      "category": "Brand Logos",
+      "tags": [
+        "diners",
+        "club"
+      ]
+    },
+    {
+      "id": "db-directadmin",
+      "name": "directadmin",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "directadmin",
+      "category": "Brand Logos",
+      "tags": [
+        "directadmin"
+      ]
+    },
+    {
+      "id": "db-directus",
+      "name": "directus",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "directus",
+      "category": "Brand Logos",
+      "tags": [
+        "directus"
+      ]
+    },
+    {
+      "id": "db-discord",
+      "name": "discord",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "discord",
+      "category": "Brand Logos",
+      "tags": [
+        "discord"
+      ]
+    },
+    {
+      "id": "db-discourse-light",
+      "name": "discourse light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "discourse-light",
+      "category": "Brand Logos",
+      "tags": [
+        "discourse",
+        "light"
+      ]
+    },
+    {
+      "id": "db-discourse",
+      "name": "discourse",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "discourse",
+      "category": "Brand Logos",
+      "tags": [
+        "discourse"
+      ]
+    },
+    {
+      "id": "db-disney-plus",
+      "name": "disney plus",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "disney-plus",
+      "category": "Brand Logos",
+      "tags": [
+        "disney",
+        "plus"
+      ]
+    },
+    {
+      "id": "db-dispatcharr",
+      "name": "dispatcharr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dispatcharr",
+      "category": "Brand Logos",
+      "tags": [
+        "dispatcharr"
+      ]
+    },
+    {
+      "id": "db-distribution",
+      "name": "distribution",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "distribution",
+      "category": "Brand Logos",
+      "tags": [
+        "distribution"
+      ]
+    },
+    {
+      "id": "db-dixa",
+      "name": "dixa",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dixa",
+      "category": "Brand Logos",
+      "tags": [
+        "dixa"
+      ]
+    },
+    {
+      "id": "db-dkb",
+      "name": "dkb",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dkb",
+      "category": "Brand Logos",
+      "tags": [
+        "dkb"
+      ]
+    },
+    {
+      "id": "db-dlna",
+      "name": "dlna",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dlna",
+      "category": "Brand Logos",
+      "tags": [
+        "dlna"
+      ]
+    },
+    {
+      "id": "db-dns-private-resolver",
+      "name": "dns private resolver",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dns-private-resolver",
+      "category": "Brand Logos",
+      "tags": [
+        "dns",
+        "private",
+        "resolver"
+      ]
+    },
+    {
+      "id": "db-dns-zone",
+      "name": "dns zone",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dns-zone",
+      "category": "Brand Logos",
+      "tags": [
+        "dns",
+        "zone"
+      ]
+    },
+    {
+      "id": "db-dnsimple",
+      "name": "dnsimple",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dnsimple",
+      "category": "Brand Logos",
+      "tags": [
+        "dnsimple"
+      ]
+    },
+    {
+      "id": "db-docassemble-light",
+      "name": "docassemble light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "docassemble-light",
+      "category": "Brand Logos",
+      "tags": [
+        "docassemble",
+        "light"
+      ]
+    },
+    {
+      "id": "db-docassemble",
+      "name": "docassemble",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "docassemble",
+      "category": "Brand Logos",
+      "tags": [
+        "docassemble"
+      ]
+    },
+    {
+      "id": "db-docker-engine",
+      "name": "docker engine",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "docker-engine",
+      "category": "Brand Logos",
+      "tags": [
+        "docker",
+        "engine"
+      ]
+    },
+    {
+      "id": "db-docker-mailserver-light",
+      "name": "docker mailserver light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "docker-mailserver-light",
+      "category": "Brand Logos",
+      "tags": [
+        "docker",
+        "mailserver",
+        "light"
+      ]
+    },
+    {
+      "id": "db-docker-mailserver",
+      "name": "docker mailserver",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "docker-mailserver",
+      "category": "Brand Logos",
+      "tags": [
+        "docker",
+        "mailserver"
+      ]
+    },
+    {
+      "id": "db-docker-moby",
+      "name": "docker moby",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "docker-moby",
+      "category": "Brand Logos",
+      "tags": [
+        "docker",
+        "moby"
+      ]
+    },
+    {
+      "id": "db-docker-volume-backup",
+      "name": "docker volume backup",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "docker-volume-backup",
+      "category": "Brand Logos",
+      "tags": [
+        "docker",
+        "volume",
+        "backup"
+      ]
+    },
+    {
+      "id": "db-docker",
+      "name": "docker",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "docker",
+      "category": "Brand Logos",
+      "tags": [
+        "docker"
+      ]
+    },
+    {
+      "id": "db-dockge",
+      "name": "dockge",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dockge",
+      "category": "Brand Logos",
+      "tags": [
+        "dockge"
+      ]
+    },
+    {
+      "id": "db-docking-station",
+      "name": "docking station",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "docking-station",
+      "category": "Brand Logos",
+      "tags": [
+        "docking",
+        "station"
+      ]
+    },
+    {
+      "id": "db-dockpeek-dark",
+      "name": "dockpeek dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dockpeek-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "dockpeek",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-dockpeek",
+      "name": "dockpeek",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dockpeek",
+      "category": "Brand Logos",
+      "tags": [
+        "dockpeek"
+      ]
+    },
+    {
+      "id": "db-docling",
+      "name": "docling",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "docling",
+      "category": "Brand Logos",
+      "tags": [
+        "docling"
+      ]
+    },
+    {
+      "id": "db-docsify",
+      "name": "docsify",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "docsify",
+      "category": "Brand Logos",
+      "tags": [
+        "docsify"
+      ]
+    },
+    {
+      "id": "db-docspell",
+      "name": "docspell",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "docspell",
+      "category": "Brand Logos",
+      "tags": [
+        "docspell"
+      ]
+    },
+    {
+      "id": "db-documenso",
+      "name": "documenso",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "documenso",
+      "category": "Brand Logos",
+      "tags": [
+        "documenso"
+      ]
+    },
+    {
+      "id": "db-docusaurus",
+      "name": "docusaurus",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "docusaurus",
+      "category": "Brand Logos",
+      "tags": [
+        "docusaurus"
+      ]
+    },
+    {
+      "id": "db-docuseal",
+      "name": "docuseal",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "docuseal",
+      "category": "Brand Logos",
+      "tags": [
+        "docuseal"
+      ]
+    },
+    {
+      "id": "db-dokemon",
+      "name": "dokemon",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dokemon",
+      "category": "Brand Logos",
+      "tags": [
+        "dokemon"
+      ]
+    },
+    {
+      "id": "db-dokploy-dark",
+      "name": "dokploy dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dokploy-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "dokploy",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-dokploy",
+      "name": "dokploy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dokploy",
+      "category": "Brand Logos",
+      "tags": [
+        "dokploy"
+      ]
+    },
+    {
+      "id": "db-dokuwiki",
+      "name": "dokuwiki",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dokuwiki",
+      "category": "Brand Logos",
+      "tags": [
+        "dokuwiki"
+      ]
+    },
+    {
+      "id": "db-donetick",
+      "name": "donetick",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "donetick",
+      "category": "Brand Logos",
+      "tags": [
+        "donetick"
+      ]
+    },
+    {
+      "id": "db-doplarr",
+      "name": "doplarr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "doplarr",
+      "category": "Brand Logos",
+      "tags": [
+        "doplarr"
+      ]
+    },
+    {
+      "id": "db-doppler",
+      "name": "doppler",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "doppler",
+      "category": "Brand Logos",
+      "tags": [
+        "doppler"
+      ]
+    },
+    {
+      "id": "db-double-commander",
+      "name": "double commander",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "double-commander",
+      "category": "Brand Logos",
+      "tags": [
+        "double",
+        "commander"
+      ]
+    },
+    {
+      "id": "db-double-take-dark",
+      "name": "double take dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "double-take-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "double",
+        "take",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-double-take",
+      "name": "double take",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "double-take",
+      "category": "Brand Logos",
+      "tags": [
+        "double",
+        "take"
+      ]
+    },
+    {
+      "id": "db-dovecot",
+      "name": "dovecot",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dovecot",
+      "category": "Brand Logos",
+      "tags": [
+        "dovecot"
+      ]
+    },
+    {
+      "id": "db-dozzle",
+      "name": "dozzle",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dozzle",
+      "category": "Brand Logos",
+      "tags": [
+        "dozzle"
+      ]
+    },
+    {
+      "id": "db-draw-io",
+      "name": "draw io",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "draw-io",
+      "category": "Brand Logos",
+      "tags": [
+        "draw",
+        "io"
+      ]
+    },
+    {
+      "id": "db-draytek",
+      "name": "draytek",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "draytek",
+      "category": "Brand Logos",
+      "tags": [
+        "draytek"
+      ]
+    },
+    {
+      "id": "db-dream-host-dark",
+      "name": "dream host dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dream-host-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "dream",
+        "host",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-dream-host",
+      "name": "dream host",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dream-host",
+      "category": "Brand Logos",
+      "tags": [
+        "dream",
+        "host"
+      ]
+    },
+    {
+      "id": "db-drop",
+      "name": "drop",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "drop",
+      "category": "Brand Logos",
+      "tags": [
+        "drop"
+      ]
+    },
+    {
+      "id": "db-dropbox",
+      "name": "dropbox",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dropbox",
+      "category": "Brand Logos",
+      "tags": [
+        "dropbox"
+      ]
+    },
+    {
+      "id": "db-dropout-light",
+      "name": "dropout light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dropout-light",
+      "category": "Brand Logos",
+      "tags": [
+        "dropout",
+        "light"
+      ]
+    },
+    {
+      "id": "db-dropout",
+      "name": "dropout",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dropout",
+      "category": "Brand Logos",
+      "tags": [
+        "dropout"
+      ]
+    },
+    {
+      "id": "db-droppy-dark",
+      "name": "droppy dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "droppy-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "droppy",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-droppy",
+      "name": "droppy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "droppy",
+      "category": "Brand Logos",
+      "tags": [
+        "droppy"
+      ]
+    },
+    {
+      "id": "db-dub-light",
+      "name": "dub light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dub-light",
+      "category": "Brand Logos",
+      "tags": [
+        "dub",
+        "light"
+      ]
+    },
+    {
+      "id": "db-dub",
+      "name": "dub",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dub",
+      "category": "Brand Logos",
+      "tags": [
+        "dub"
+      ]
+    },
+    {
+      "id": "db-duckdns-light",
+      "name": "duckdns light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "duckdns-light",
+      "category": "Brand Logos",
+      "tags": [
+        "duckdns",
+        "light"
+      ]
+    },
+    {
+      "id": "db-duckdns",
+      "name": "duckdns",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "duckdns",
+      "category": "Brand Logos",
+      "tags": [
+        "duckdns"
+      ]
+    },
+    {
+      "id": "db-duckduckgo",
+      "name": "duckduckgo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "duckduckgo",
+      "category": "Brand Logos",
+      "tags": [
+        "duckduckgo"
+      ]
+    },
+    {
+      "id": "db-dufs",
+      "name": "dufs",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dufs",
+      "category": "Brand Logos",
+      "tags": [
+        "dufs"
+      ]
+    },
+    {
+      "id": "db-dumbassets",
+      "name": "dumbassets",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dumbassets",
+      "category": "Brand Logos",
+      "tags": [
+        "dumbassets"
+      ]
+    },
+    {
+      "id": "db-dumbpad",
+      "name": "dumbpad",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dumbpad",
+      "category": "Brand Logos",
+      "tags": [
+        "dumbpad"
+      ]
+    },
+    {
+      "id": "db-duo",
+      "name": "duo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "duo",
+      "category": "Brand Logos",
+      "tags": [
+        "duo"
+      ]
+    },
+    {
+      "id": "db-duolingo",
+      "name": "duolingo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "duolingo",
+      "category": "Brand Logos",
+      "tags": [
+        "duolingo"
+      ]
+    },
+    {
+      "id": "db-duplicati",
+      "name": "duplicati",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "duplicati",
+      "category": "Brand Logos",
+      "tags": [
+        "duplicati"
+      ]
+    },
+    {
+      "id": "db-dvd-dark",
+      "name": "dvd dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dvd-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "dvd",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-dvd-light",
+      "name": "dvd light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dvd-light",
+      "category": "Brand Logos",
+      "tags": [
+        "dvd",
+        "light"
+      ]
+    },
+    {
+      "id": "db-dvd",
+      "name": "dvd",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "dvd",
+      "category": "Brand Logos",
+      "tags": [
+        "dvd"
+      ]
+    }
+  ]
+}

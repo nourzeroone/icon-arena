@@ -1,0 +1,3203 @@
+{
+  "key": "a",
+  "version": "20260414_001",
+  "records": [
+    {
+      "id": "db-a-mule",
+      "name": "a mule",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "a-mule",
+      "category": "Brand Logos",
+      "tags": [
+        "a",
+        "mule"
+      ]
+    },
+    {
+      "id": "db-aboard",
+      "name": "aboard",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "aboard",
+      "category": "Brand Logos",
+      "tags": [
+        "aboard"
+      ]
+    },
+    {
+      "id": "db-act",
+      "name": "act",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "act",
+      "category": "Brand Logos",
+      "tags": [
+        "act"
+      ]
+    },
+    {
+      "id": "db-action1",
+      "name": "action1",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "action1",
+      "category": "Brand Logos",
+      "tags": [
+        "action1"
+      ]
+    },
+    {
+      "id": "db-activepieces",
+      "name": "activepieces",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "activepieces",
+      "category": "Brand Logos",
+      "tags": [
+        "activepieces"
+      ]
+    },
+    {
+      "id": "db-actual-budget",
+      "name": "actual budget",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "actual-budget",
+      "category": "Brand Logos",
+      "tags": [
+        "actual",
+        "budget"
+      ]
+    },
+    {
+      "id": "db-adguard-home-sync",
+      "name": "adguard home sync",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "adguard-home-sync",
+      "category": "Brand Logos",
+      "tags": [
+        "adguard",
+        "home",
+        "sync"
+      ]
+    },
+    {
+      "id": "db-adguard-home",
+      "name": "adguard home",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "adguard-home",
+      "category": "Brand Logos",
+      "tags": [
+        "adguard",
+        "home"
+      ]
+    },
+    {
+      "id": "db-adminer",
+      "name": "adminer",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "adminer",
+      "category": "Brand Logos",
+      "tags": [
+        "adminer"
+      ]
+    },
+    {
+      "id": "db-adobe",
+      "name": "adobe",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "adobe",
+      "category": "Brand Logos",
+      "tags": [
+        "adobe"
+      ]
+    },
+    {
+      "id": "db-advanzia",
+      "name": "advanzia",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "advanzia",
+      "category": "Brand Logos",
+      "tags": [
+        "advanzia"
+      ]
+    },
+    {
+      "id": "db-adventure-log",
+      "name": "adventure log",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "adventure-log",
+      "category": "Brand Logos",
+      "tags": [
+        "adventure",
+        "log"
+      ]
+    },
+    {
+      "id": "db-affine-light",
+      "name": "affine light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "affine-light",
+      "category": "Brand Logos",
+      "tags": [
+        "affine",
+        "light"
+      ]
+    },
+    {
+      "id": "db-affine",
+      "name": "affine",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "affine",
+      "category": "Brand Logos",
+      "tags": [
+        "affine"
+      ]
+    },
+    {
+      "id": "db-agregarr",
+      "name": "agregarr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "agregarr",
+      "category": "Brand Logos",
+      "tags": [
+        "agregarr"
+      ]
+    },
+    {
+      "id": "db-ai-on-the-edge-device",
+      "name": "ai on the edge device",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ai-on-the-edge-device",
+      "category": "Brand Logos",
+      "tags": [
+        "ai",
+        "on",
+        "the",
+        "edge",
+        "device"
+      ]
+    },
+    {
+      "id": "db-air-trail",
+      "name": "air trail",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "air-trail",
+      "category": "Brand Logos",
+      "tags": [
+        "air",
+        "trail"
+      ]
+    },
+    {
+      "id": "db-airsonic",
+      "name": "airsonic",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "airsonic",
+      "category": "Brand Logos",
+      "tags": [
+        "airsonic"
+      ]
+    },
+    {
+      "id": "db-airtable",
+      "name": "airtable",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "airtable",
+      "category": "Brand Logos",
+      "tags": [
+        "airtable"
+      ]
+    },
+    {
+      "id": "db-airtel",
+      "name": "airtel",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "airtel",
+      "category": "Brand Logos",
+      "tags": [
+        "airtel"
+      ]
+    },
+    {
+      "id": "db-airvpn",
+      "name": "airvpn",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "airvpn",
+      "category": "Brand Logos",
+      "tags": [
+        "airvpn"
+      ]
+    },
+    {
+      "id": "db-akamai",
+      "name": "akamai",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "akamai",
+      "category": "Brand Logos",
+      "tags": [
+        "akamai"
+      ]
+    },
+    {
+      "id": "db-akaunting",
+      "name": "akaunting",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "akaunting",
+      "category": "Brand Logos",
+      "tags": [
+        "akaunting"
+      ]
+    },
+    {
+      "id": "db-akkoma-light",
+      "name": "akkoma light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "akkoma-light",
+      "category": "Brand Logos",
+      "tags": [
+        "akkoma",
+        "light"
+      ]
+    },
+    {
+      "id": "db-akkoma",
+      "name": "akkoma",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "akkoma",
+      "category": "Brand Logos",
+      "tags": [
+        "akkoma"
+      ]
+    },
+    {
+      "id": "db-albert-heijn",
+      "name": "albert heijn",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "albert-heijn",
+      "category": "Brand Logos",
+      "tags": [
+        "albert",
+        "heijn"
+      ]
+    },
+    {
+      "id": "db-alertmanager-dark",
+      "name": "alertmanager dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "alertmanager-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "alertmanager",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-alertmanager",
+      "name": "alertmanager",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "alertmanager",
+      "category": "Brand Logos",
+      "tags": [
+        "alertmanager"
+      ]
+    },
+    {
+      "id": "db-alexa",
+      "name": "alexa",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "alexa",
+      "category": "Brand Logos",
+      "tags": [
+        "alexa"
+      ]
+    },
+    {
+      "id": "db-alexandrie-dark",
+      "name": "alexandrie dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "alexandrie-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "alexandrie",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-alexandrie",
+      "name": "alexandrie",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "alexandrie",
+      "category": "Brand Logos",
+      "tags": [
+        "alexandrie"
+      ]
+    },
+    {
+      "id": "db-aliasvault",
+      "name": "aliasvault",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "aliasvault",
+      "category": "Brand Logos",
+      "tags": [
+        "aliasvault"
+      ]
+    },
+    {
+      "id": "db-aliexpress",
+      "name": "aliexpress",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "aliexpress",
+      "category": "Brand Logos",
+      "tags": [
+        "aliexpress"
+      ]
+    },
+    {
+      "id": "db-alist",
+      "name": "alist",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "alist",
+      "category": "Brand Logos",
+      "tags": [
+        "alist"
+      ]
+    },
+    {
+      "id": "db-aliyun",
+      "name": "aliyun",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "aliyun",
+      "category": "Brand Logos",
+      "tags": [
+        "aliyun"
+      ]
+    },
+    {
+      "id": "db-alloy",
+      "name": "alloy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "alloy",
+      "category": "Brand Logos",
+      "tags": [
+        "alloy"
+      ]
+    },
+    {
+      "id": "db-alma-linux",
+      "name": "alma linux",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "alma-linux",
+      "category": "Brand Logos",
+      "tags": [
+        "alma",
+        "linux"
+      ]
+    },
+    {
+      "id": "db-alpine-linux",
+      "name": "alpine linux",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "alpine-linux",
+      "category": "Brand Logos",
+      "tags": [
+        "alpine",
+        "linux"
+      ]
+    },
+    {
+      "id": "db-amazon-light",
+      "name": "amazon light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "amazon-light",
+      "category": "Brand Logos",
+      "tags": [
+        "amazon",
+        "light"
+      ]
+    },
+    {
+      "id": "db-amazon-luna",
+      "name": "amazon luna",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "amazon-luna",
+      "category": "Brand Logos",
+      "tags": [
+        "amazon",
+        "luna"
+      ]
+    },
+    {
+      "id": "db-amazon-prime",
+      "name": "amazon prime",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "amazon-prime",
+      "category": "Brand Logos",
+      "tags": [
+        "amazon",
+        "prime"
+      ]
+    },
+    {
+      "id": "db-amazon-web-services-light",
+      "name": "amazon web services light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "amazon-web-services-light",
+      "category": "Brand Logos",
+      "tags": [
+        "amazon",
+        "web",
+        "services",
+        "light"
+      ]
+    },
+    {
+      "id": "db-amazon-web-services",
+      "name": "amazon web services",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "amazon-web-services",
+      "category": "Brand Logos",
+      "tags": [
+        "amazon",
+        "web",
+        "services"
+      ]
+    },
+    {
+      "id": "db-amazon",
+      "name": "amazon",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "amazon",
+      "category": "Brand Logos",
+      "tags": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "db-amd-light",
+      "name": "amd light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "amd-light",
+      "category": "Brand Logos",
+      "tags": [
+        "amd",
+        "light"
+      ]
+    },
+    {
+      "id": "db-amd",
+      "name": "amd",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "amd",
+      "category": "Brand Logos",
+      "tags": [
+        "amd"
+      ]
+    },
+    {
+      "id": "db-anchor",
+      "name": "anchor",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "anchor",
+      "category": "Brand Logos",
+      "tags": [
+        "anchor"
+      ]
+    },
+    {
+      "id": "db-android-auto-dark",
+      "name": "android auto dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "android-auto-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "android",
+        "auto",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-android-auto",
+      "name": "android auto",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "android-auto",
+      "category": "Brand Logos",
+      "tags": [
+        "android",
+        "auto"
+      ]
+    },
+    {
+      "id": "db-android-robot",
+      "name": "android robot",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "android-robot",
+      "category": "Brand Logos",
+      "tags": [
+        "android",
+        "robot"
+      ]
+    },
+    {
+      "id": "db-android",
+      "name": "android",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "android",
+      "category": "Brand Logos",
+      "tags": [
+        "android"
+      ]
+    },
+    {
+      "id": "db-angular",
+      "name": "angular",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "angular",
+      "category": "Brand Logos",
+      "tags": [
+        "angular"
+      ]
+    },
+    {
+      "id": "db-anime-kai",
+      "name": "anime kai",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "anime-kai",
+      "category": "Brand Logos",
+      "tags": [
+        "anime",
+        "kai"
+      ]
+    },
+    {
+      "id": "db-anonaddy",
+      "name": "anonaddy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "anonaddy",
+      "category": "Brand Logos",
+      "tags": [
+        "anonaddy"
+      ]
+    },
+    {
+      "id": "db-ansible-light",
+      "name": "ansible light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ansible-light",
+      "category": "Brand Logos",
+      "tags": [
+        "ansible",
+        "light"
+      ]
+    },
+    {
+      "id": "db-ansible",
+      "name": "ansible",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ansible",
+      "category": "Brand Logos",
+      "tags": [
+        "ansible"
+      ]
+    },
+    {
+      "id": "db-any-listen",
+      "name": "any listen",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "any-listen",
+      "category": "Brand Logos",
+      "tags": [
+        "any",
+        "listen"
+      ]
+    },
+    {
+      "id": "db-anydesk",
+      "name": "anydesk",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "anydesk",
+      "category": "Brand Logos",
+      "tags": [
+        "anydesk"
+      ]
+    },
+    {
+      "id": "db-anything-llm-light",
+      "name": "anything llm light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "anything-llm-light",
+      "category": "Brand Logos",
+      "tags": [
+        "anything",
+        "llm",
+        "light"
+      ]
+    },
+    {
+      "id": "db-anything-llm",
+      "name": "anything llm",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "anything-llm",
+      "category": "Brand Logos",
+      "tags": [
+        "anything",
+        "llm"
+      ]
+    },
+    {
+      "id": "db-anytype",
+      "name": "anytype",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "anytype",
+      "category": "Brand Logos",
+      "tags": [
+        "anytype"
+      ]
+    },
+    {
+      "id": "db-apache-airflow",
+      "name": "apache airflow",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "apache-airflow",
+      "category": "Brand Logos",
+      "tags": [
+        "apache",
+        "airflow"
+      ]
+    },
+    {
+      "id": "db-apache-answer",
+      "name": "apache answer",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "apache-answer",
+      "category": "Brand Logos",
+      "tags": [
+        "apache",
+        "answer"
+      ]
+    },
+    {
+      "id": "db-apache-cassandra",
+      "name": "apache cassandra",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "apache-cassandra",
+      "category": "Brand Logos",
+      "tags": [
+        "apache",
+        "cassandra"
+      ]
+    },
+    {
+      "id": "db-apache-cloudstack",
+      "name": "apache cloudstack",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "apache-cloudstack",
+      "category": "Brand Logos",
+      "tags": [
+        "apache",
+        "cloudstack"
+      ]
+    },
+    {
+      "id": "db-apache-druid",
+      "name": "apache druid",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "apache-druid",
+      "category": "Brand Logos",
+      "tags": [
+        "apache",
+        "druid"
+      ]
+    },
+    {
+      "id": "db-apache-iceberg",
+      "name": "apache iceberg",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "apache-iceberg",
+      "category": "Brand Logos",
+      "tags": [
+        "apache",
+        "iceberg"
+      ]
+    },
+    {
+      "id": "db-apache-openoffice",
+      "name": "apache openoffice",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "apache-openoffice",
+      "category": "Brand Logos",
+      "tags": [
+        "apache",
+        "openoffice"
+      ]
+    },
+    {
+      "id": "db-apache-solr",
+      "name": "apache solr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "apache-solr",
+      "category": "Brand Logos",
+      "tags": [
+        "apache",
+        "solr"
+      ]
+    },
+    {
+      "id": "db-apache-subversion",
+      "name": "apache subversion",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "apache-subversion",
+      "category": "Brand Logos",
+      "tags": [
+        "apache",
+        "subversion"
+      ]
+    },
+    {
+      "id": "db-apache-tomcat-light",
+      "name": "apache tomcat light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "apache-tomcat-light",
+      "category": "Brand Logos",
+      "tags": [
+        "apache",
+        "tomcat",
+        "light"
+      ]
+    },
+    {
+      "id": "db-apache-tomcat",
+      "name": "apache tomcat",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "apache-tomcat",
+      "category": "Brand Logos",
+      "tags": [
+        "apache",
+        "tomcat"
+      ]
+    },
+    {
+      "id": "db-apache",
+      "name": "apache",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "apache",
+      "category": "Brand Logos",
+      "tags": [
+        "apache"
+      ]
+    },
+    {
+      "id": "db-apc",
+      "name": "apc",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "apc",
+      "category": "Brand Logos",
+      "tags": [
+        "apc"
+      ]
+    },
+    {
+      "id": "db-apiscp",
+      "name": "apiscp",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "apiscp",
+      "category": "Brand Logos",
+      "tags": [
+        "apiscp"
+      ]
+    },
+    {
+      "id": "db-app-service",
+      "name": "app service",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "app-service",
+      "category": "Brand Logos",
+      "tags": [
+        "app",
+        "service"
+      ]
+    },
+    {
+      "id": "db-app-store",
+      "name": "app store",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "app-store",
+      "category": "Brand Logos",
+      "tags": [
+        "app",
+        "store"
+      ]
+    },
+    {
+      "id": "db-appflowy",
+      "name": "appflowy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "appflowy",
+      "category": "Brand Logos",
+      "tags": [
+        "appflowy"
+      ]
+    },
+    {
+      "id": "db-apple-alt",
+      "name": "apple alt",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "apple-alt",
+      "category": "Brand Logos",
+      "tags": [
+        "apple",
+        "alt"
+      ]
+    },
+    {
+      "id": "db-apple-light",
+      "name": "apple light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "apple-light",
+      "category": "Brand Logos",
+      "tags": [
+        "apple",
+        "light"
+      ]
+    },
+    {
+      "id": "db-apple-maps",
+      "name": "apple maps",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "apple-maps",
+      "category": "Brand Logos",
+      "tags": [
+        "apple",
+        "maps"
+      ]
+    },
+    {
+      "id": "db-apple-music",
+      "name": "apple music",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "apple-music",
+      "category": "Brand Logos",
+      "tags": [
+        "apple",
+        "music"
+      ]
+    },
+    {
+      "id": "db-apple-podcasts",
+      "name": "apple podcasts",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "apple-podcasts",
+      "category": "Brand Logos",
+      "tags": [
+        "apple",
+        "podcasts"
+      ]
+    },
+    {
+      "id": "db-apple-tv-plus-light",
+      "name": "apple tv plus light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "apple-tv-plus-light",
+      "category": "Brand Logos",
+      "tags": [
+        "apple",
+        "tv",
+        "plus",
+        "light"
+      ]
+    },
+    {
+      "id": "db-apple-tv-plus",
+      "name": "apple tv plus",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "apple-tv-plus",
+      "category": "Brand Logos",
+      "tags": [
+        "apple",
+        "tv",
+        "plus"
+      ]
+    },
+    {
+      "id": "db-apple",
+      "name": "apple",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "apple",
+      "category": "Brand Logos",
+      "tags": [
+        "apple"
+      ]
+    },
+    {
+      "id": "db-application-gateway-container",
+      "name": "application gateway container",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "application-gateway-container",
+      "category": "Brand Logos",
+      "tags": [
+        "application",
+        "gateway",
+        "container"
+      ]
+    },
+    {
+      "id": "db-application-gateways",
+      "name": "application gateways",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "application-gateways",
+      "category": "Brand Logos",
+      "tags": [
+        "application",
+        "gateways"
+      ]
+    },
+    {
+      "id": "db-appwrite",
+      "name": "appwrite",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "appwrite",
+      "category": "Brand Logos",
+      "tags": [
+        "appwrite"
+      ]
+    },
+    {
+      "id": "db-ara-records-ansible",
+      "name": "ara records ansible",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ara-records-ansible",
+      "category": "Brand Logos",
+      "tags": [
+        "ara",
+        "records",
+        "ansible"
+      ]
+    },
+    {
+      "id": "db-arcane",
+      "name": "arcane",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "arcane",
+      "category": "Brand Logos",
+      "tags": [
+        "arcane"
+      ]
+    },
+    {
+      "id": "db-arch-linux",
+      "name": "arch linux",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "arch-linux",
+      "category": "Brand Logos",
+      "tags": [
+        "arch",
+        "linux"
+      ]
+    },
+    {
+      "id": "db-archidekt",
+      "name": "archidekt",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "archidekt",
+      "category": "Brand Logos",
+      "tags": [
+        "archidekt"
+      ]
+    },
+    {
+      "id": "db-archivebox",
+      "name": "archivebox",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "archivebox",
+      "category": "Brand Logos",
+      "tags": [
+        "archivebox"
+      ]
+    },
+    {
+      "id": "db-archivedotorg",
+      "name": "archivedotorg",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "archivedotorg",
+      "category": "Brand Logos",
+      "tags": [
+        "archivedotorg"
+      ]
+    },
+    {
+      "id": "db-arduino",
+      "name": "arduino",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "arduino",
+      "category": "Brand Logos",
+      "tags": [
+        "arduino"
+      ]
+    },
+    {
+      "id": "db-argo-cd",
+      "name": "argo cd",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "argo-cd",
+      "category": "Brand Logos",
+      "tags": [
+        "argo",
+        "cd"
+      ]
+    },
+    {
+      "id": "db-arm",
+      "name": "arm",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "arm",
+      "category": "Brand Logos",
+      "tags": [
+        "arm"
+      ]
+    },
+    {
+      "id": "db-armbian",
+      "name": "armbian",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "armbian",
+      "category": "Brand Logos",
+      "tags": [
+        "armbian"
+      ]
+    },
+    {
+      "id": "db-artifacthub",
+      "name": "artifacthub",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "artifacthub",
+      "category": "Brand Logos",
+      "tags": [
+        "artifacthub"
+      ]
+    },
+    {
+      "id": "db-artifactory",
+      "name": "artifactory",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "artifactory",
+      "category": "Brand Logos",
+      "tags": [
+        "artifactory"
+      ]
+    },
+    {
+      "id": "db-aruba",
+      "name": "aruba",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "aruba",
+      "category": "Brand Logos",
+      "tags": [
+        "aruba"
+      ]
+    },
+    {
+      "id": "db-asana",
+      "name": "asana",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "asana",
+      "category": "Brand Logos",
+      "tags": [
+        "asana"
+      ]
+    },
+    {
+      "id": "db-asciinema",
+      "name": "asciinema",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "asciinema",
+      "category": "Brand Logos",
+      "tags": [
+        "asciinema"
+      ]
+    },
+    {
+      "id": "db-asrock-rack-ipmi",
+      "name": "asrock rack ipmi",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "asrock-rack-ipmi",
+      "category": "Brand Logos",
+      "tags": [
+        "asrock",
+        "rack",
+        "ipmi"
+      ]
+    },
+    {
+      "id": "db-asrock-rack",
+      "name": "asrock rack",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "asrock-rack",
+      "category": "Brand Logos",
+      "tags": [
+        "asrock",
+        "rack"
+      ]
+    },
+    {
+      "id": "db-astral",
+      "name": "astral",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "astral",
+      "category": "Brand Logos",
+      "tags": [
+        "astral"
+      ]
+    },
+    {
+      "id": "db-astrbot",
+      "name": "astrbot",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "astrbot",
+      "category": "Brand Logos",
+      "tags": [
+        "astrbot"
+      ]
+    },
+    {
+      "id": "db-astuto-light",
+      "name": "astuto light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "astuto-light",
+      "category": "Brand Logos",
+      "tags": [
+        "astuto",
+        "light"
+      ]
+    },
+    {
+      "id": "db-astuto",
+      "name": "astuto",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "astuto",
+      "category": "Brand Logos",
+      "tags": [
+        "astuto"
+      ]
+    },
+    {
+      "id": "db-asus-full",
+      "name": "asus full",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "asus-full",
+      "category": "Brand Logos",
+      "tags": [
+        "asus",
+        "full"
+      ]
+    },
+    {
+      "id": "db-asus-rog",
+      "name": "asus rog",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "asus-rog",
+      "category": "Brand Logos",
+      "tags": [
+        "asus",
+        "rog"
+      ]
+    },
+    {
+      "id": "db-asus-router",
+      "name": "asus router",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "asus-router",
+      "category": "Brand Logos",
+      "tags": [
+        "asus",
+        "router"
+      ]
+    },
+    {
+      "id": "db-asus",
+      "name": "asus",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "asus",
+      "category": "Brand Logos",
+      "tags": [
+        "asus"
+      ]
+    },
+    {
+      "id": "db-asustor",
+      "name": "asustor",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "asustor",
+      "category": "Brand Logos",
+      "tags": [
+        "asustor"
+      ]
+    },
+    {
+      "id": "db-at-t",
+      "name": "at t",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "at-t",
+      "category": "Brand Logos",
+      "tags": [
+        "at",
+        "t"
+      ]
+    },
+    {
+      "id": "db-atlassian-bamboo",
+      "name": "atlassian bamboo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "atlassian-bamboo",
+      "category": "Brand Logos",
+      "tags": [
+        "atlassian",
+        "bamboo"
+      ]
+    },
+    {
+      "id": "db-atlassian-bitbucket",
+      "name": "atlassian bitbucket",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "atlassian-bitbucket",
+      "category": "Brand Logos",
+      "tags": [
+        "atlassian",
+        "bitbucket"
+      ]
+    },
+    {
+      "id": "db-atlassian-confluence",
+      "name": "atlassian confluence",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "atlassian-confluence",
+      "category": "Brand Logos",
+      "tags": [
+        "atlassian",
+        "confluence"
+      ]
+    },
+    {
+      "id": "db-atlassian-jira",
+      "name": "atlassian jira",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "atlassian-jira",
+      "category": "Brand Logos",
+      "tags": [
+        "atlassian",
+        "jira"
+      ]
+    },
+    {
+      "id": "db-atlassian-opsgenie",
+      "name": "atlassian opsgenie",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "atlassian-opsgenie",
+      "category": "Brand Logos",
+      "tags": [
+        "atlassian",
+        "opsgenie"
+      ]
+    },
+    {
+      "id": "db-atlassian-trello",
+      "name": "atlassian trello",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "atlassian-trello",
+      "category": "Brand Logos",
+      "tags": [
+        "atlassian",
+        "trello"
+      ]
+    },
+    {
+      "id": "db-atlassian",
+      "name": "atlassian",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "atlassian",
+      "category": "Brand Logos",
+      "tags": [
+        "atlassian"
+      ]
+    },
+    {
+      "id": "db-atuin-light",
+      "name": "atuin light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "atuin-light",
+      "category": "Brand Logos",
+      "tags": [
+        "atuin",
+        "light"
+      ]
+    },
+    {
+      "id": "db-atuin",
+      "name": "atuin",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "atuin",
+      "category": "Brand Logos",
+      "tags": [
+        "atuin"
+      ]
+    },
+    {
+      "id": "db-audacity",
+      "name": "audacity",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "audacity",
+      "category": "Brand Logos",
+      "tags": [
+        "audacity"
+      ]
+    },
+    {
+      "id": "db-audiobookshelf",
+      "name": "audiobookshelf",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "audiobookshelf",
+      "category": "Brand Logos",
+      "tags": [
+        "audiobookshelf"
+      ]
+    },
+    {
+      "id": "db-audora",
+      "name": "audora",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "audora",
+      "category": "Brand Logos",
+      "tags": [
+        "audora"
+      ]
+    },
+    {
+      "id": "db-aura",
+      "name": "aura",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "aura",
+      "category": "Brand Logos",
+      "tags": [
+        "aura"
+      ]
+    },
+    {
+      "id": "db-auracast",
+      "name": "auracast",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "auracast",
+      "category": "Brand Logos",
+      "tags": [
+        "auracast"
+      ]
+    },
+    {
+      "id": "db-aurral",
+      "name": "aurral",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "aurral",
+      "category": "Brand Logos",
+      "tags": [
+        "aurral"
+      ]
+    },
+    {
+      "id": "db-authelia",
+      "name": "authelia",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "authelia",
+      "category": "Brand Logos",
+      "tags": [
+        "authelia"
+      ]
+    },
+    {
+      "id": "db-authentik",
+      "name": "authentik",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "authentik",
+      "category": "Brand Logos",
+      "tags": [
+        "authentik"
+      ]
+    },
+    {
+      "id": "db-authman",
+      "name": "authman",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "authman",
+      "category": "Brand Logos",
+      "tags": [
+        "authman"
+      ]
+    },
+    {
+      "id": "db-auto-cad",
+      "name": "auto cad",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "auto-cad",
+      "category": "Brand Logos",
+      "tags": [
+        "auto",
+        "cad"
+      ]
+    },
+    {
+      "id": "db-autobangumi-dark",
+      "name": "autobangumi dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "autobangumi-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "autobangumi",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-autobangumi",
+      "name": "autobangumi",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "autobangumi",
+      "category": "Brand Logos",
+      "tags": [
+        "autobangumi"
+      ]
+    },
+    {
+      "id": "db-autobrr",
+      "name": "autobrr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "autobrr",
+      "category": "Brand Logos",
+      "tags": [
+        "autobrr"
+      ]
+    },
+    {
+      "id": "db-automad-light",
+      "name": "automad light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "automad-light",
+      "category": "Brand Logos",
+      "tags": [
+        "automad",
+        "light"
+      ]
+    },
+    {
+      "id": "db-automad",
+      "name": "automad",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "automad",
+      "category": "Brand Logos",
+      "tags": [
+        "automad"
+      ]
+    },
+    {
+      "id": "db-av1-dark",
+      "name": "av1 dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "av1-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "av1",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-av1-light",
+      "name": "av1 light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "av1-light",
+      "category": "Brand Logos",
+      "tags": [
+        "av1",
+        "light"
+      ]
+    },
+    {
+      "id": "db-av1",
+      "name": "av1",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "av1",
+      "category": "Brand Logos",
+      "tags": [
+        "av1"
+      ]
+    },
+    {
+      "id": "db-avg",
+      "name": "avg",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "avg",
+      "category": "Brand Logos",
+      "tags": [
+        "avg"
+      ]
+    },
+    {
+      "id": "db-avigilon",
+      "name": "avigilon",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "avigilon",
+      "category": "Brand Logos",
+      "tags": [
+        "avigilon"
+      ]
+    },
+    {
+      "id": "db-avm-fritzbox-light",
+      "name": "avm fritzbox light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "avm-fritzbox-light",
+      "category": "Brand Logos",
+      "tags": [
+        "avm",
+        "fritzbox",
+        "light"
+      ]
+    },
+    {
+      "id": "db-avm-fritzbox",
+      "name": "avm fritzbox",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "avm-fritzbox",
+      "category": "Brand Logos",
+      "tags": [
+        "avm",
+        "fritzbox"
+      ]
+    },
+    {
+      "id": "db-aws-ecs",
+      "name": "aws ecs",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "aws-ecs",
+      "category": "Brand Logos",
+      "tags": [
+        "aws",
+        "ecs"
+      ]
+    },
+    {
+      "id": "db-aws-light",
+      "name": "aws light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "aws-light",
+      "category": "Brand Logos",
+      "tags": [
+        "aws",
+        "light"
+      ]
+    },
+    {
+      "id": "db-aws",
+      "name": "aws",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "aws",
+      "category": "Brand Logos",
+      "tags": [
+        "aws"
+      ]
+    },
+    {
+      "id": "db-awwesome",
+      "name": "awwesome",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "awwesome",
+      "category": "Brand Logos",
+      "tags": [
+        "awwesome"
+      ]
+    },
+    {
+      "id": "db-awx",
+      "name": "awx",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "awx",
+      "category": "Brand Logos",
+      "tags": [
+        "awx"
+      ]
+    },
+    {
+      "id": "db-axis",
+      "name": "axis",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "axis",
+      "category": "Brand Logos",
+      "tags": [
+        "axis"
+      ]
+    },
+    {
+      "id": "db-azuracast",
+      "name": "azuracast",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azuracast",
+      "category": "Brand Logos",
+      "tags": [
+        "azuracast"
+      ]
+    },
+    {
+      "id": "db-azure-application-insights",
+      "name": "azure application insights",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azure-application-insights",
+      "category": "Brand Logos",
+      "tags": [
+        "azure",
+        "application",
+        "insights"
+      ]
+    },
+    {
+      "id": "db-azure-bicep",
+      "name": "azure bicep",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azure-bicep",
+      "category": "Brand Logos",
+      "tags": [
+        "azure",
+        "bicep"
+      ]
+    },
+    {
+      "id": "db-azure-container-apps",
+      "name": "azure container apps",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azure-container-apps",
+      "category": "Brand Logos",
+      "tags": [
+        "azure",
+        "container",
+        "apps"
+      ]
+    },
+    {
+      "id": "db-azure-container-instances",
+      "name": "azure container instances",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azure-container-instances",
+      "category": "Brand Logos",
+      "tags": [
+        "azure",
+        "container",
+        "instances"
+      ]
+    },
+    {
+      "id": "db-azure-container-registry",
+      "name": "azure container registry",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azure-container-registry",
+      "category": "Brand Logos",
+      "tags": [
+        "azure",
+        "container",
+        "registry"
+      ]
+    },
+    {
+      "id": "db-azure-container-service",
+      "name": "azure container service",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azure-container-service",
+      "category": "Brand Logos",
+      "tags": [
+        "azure",
+        "container",
+        "service"
+      ]
+    },
+    {
+      "id": "db-azure-cosmos-db",
+      "name": "azure cosmos db",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azure-cosmos-db",
+      "category": "Brand Logos",
+      "tags": [
+        "azure",
+        "cosmos",
+        "db"
+      ]
+    },
+    {
+      "id": "db-azure-data-factory",
+      "name": "azure data factory",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azure-data-factory",
+      "category": "Brand Logos",
+      "tags": [
+        "azure",
+        "data",
+        "factory"
+      ]
+    },
+    {
+      "id": "db-azure-devops",
+      "name": "azure devops",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azure-devops",
+      "category": "Brand Logos",
+      "tags": [
+        "azure",
+        "devops"
+      ]
+    },
+    {
+      "id": "db-azure-dns",
+      "name": "azure dns",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azure-dns",
+      "category": "Brand Logos",
+      "tags": [
+        "azure",
+        "dns"
+      ]
+    },
+    {
+      "id": "db-azure-expressroute-cirtcuits",
+      "name": "azure expressroute cirtcuits",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azure-expressroute-cirtcuits",
+      "category": "Brand Logos",
+      "tags": [
+        "azure",
+        "expressroute",
+        "cirtcuits"
+      ]
+    },
+    {
+      "id": "db-azure-firewall",
+      "name": "azure firewall",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azure-firewall",
+      "category": "Brand Logos",
+      "tags": [
+        "azure",
+        "firewall"
+      ]
+    },
+    {
+      "id": "db-azure-front-door",
+      "name": "azure front door",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azure-front-door",
+      "category": "Brand Logos",
+      "tags": [
+        "azure",
+        "front",
+        "door"
+      ]
+    },
+    {
+      "id": "db-azure-keyvault",
+      "name": "azure keyvault",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azure-keyvault",
+      "category": "Brand Logos",
+      "tags": [
+        "azure",
+        "keyvault"
+      ]
+    },
+    {
+      "id": "db-azure-kubernetes-services",
+      "name": "azure kubernetes services",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azure-kubernetes-services",
+      "category": "Brand Logos",
+      "tags": [
+        "azure",
+        "kubernetes",
+        "services"
+      ]
+    },
+    {
+      "id": "db-azure-log-analytics-workspaces",
+      "name": "azure log analytics workspaces",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azure-log-analytics-workspaces",
+      "category": "Brand Logos",
+      "tags": [
+        "azure",
+        "log",
+        "analytics",
+        "workspaces"
+      ]
+    },
+    {
+      "id": "db-azure-monitor",
+      "name": "azure monitor",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azure-monitor",
+      "category": "Brand Logos",
+      "tags": [
+        "azure",
+        "monitor"
+      ]
+    },
+    {
+      "id": "db-azure-postgres-server",
+      "name": "azure postgres server",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azure-postgres-server",
+      "category": "Brand Logos",
+      "tags": [
+        "azure",
+        "postgres",
+        "server"
+      ]
+    },
+    {
+      "id": "db-azure-sql-db",
+      "name": "azure sql db",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azure-sql-db",
+      "category": "Brand Logos",
+      "tags": [
+        "azure",
+        "sql",
+        "db"
+      ]
+    },
+    {
+      "id": "db-azure-sql-server",
+      "name": "azure sql server",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azure-sql-server",
+      "category": "Brand Logos",
+      "tags": [
+        "azure",
+        "sql",
+        "server"
+      ]
+    },
+    {
+      "id": "db-azure-storage-accounts",
+      "name": "azure storage accounts",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azure-storage-accounts",
+      "category": "Brand Logos",
+      "tags": [
+        "azure",
+        "storage",
+        "accounts"
+      ]
+    },
+    {
+      "id": "db-azure-virtual-desktop",
+      "name": "azure virtual desktop",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azure-virtual-desktop",
+      "category": "Brand Logos",
+      "tags": [
+        "azure",
+        "virtual",
+        "desktop"
+      ]
+    },
+    {
+      "id": "db-azure-virtual-network-gateways",
+      "name": "azure virtual network gateways",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azure-virtual-network-gateways",
+      "category": "Brand Logos",
+      "tags": [
+        "azure",
+        "virtual",
+        "network",
+        "gateways"
+      ]
+    },
+    {
+      "id": "db-azure-vm",
+      "name": "azure vm",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azure-vm",
+      "category": "Brand Logos",
+      "tags": [
+        "azure",
+        "vm"
+      ]
+    },
+    {
+      "id": "db-azure-vnet",
+      "name": "azure vnet",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azure-vnet",
+      "category": "Brand Logos",
+      "tags": [
+        "azure",
+        "vnet"
+      ]
+    },
+    {
+      "id": "db-azure",
+      "name": "azure",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "azure",
+      "category": "Brand Logos",
+      "tags": [
+        "azure"
+      ]
+    }
+  ]
+}

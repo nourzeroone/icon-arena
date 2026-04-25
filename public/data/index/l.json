@@ -1,0 +1,1657 @@
+{
+  "key": "l",
+  "version": "20260414_001",
+  "records": [
+    {
+      "id": "db-lact",
+      "name": "lact",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lact",
+      "category": "Brand Logos",
+      "tags": [
+        "lact"
+      ]
+    },
+    {
+      "id": "db-lancommander-light",
+      "name": "lancommander light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lancommander-light",
+      "category": "Brand Logos",
+      "tags": [
+        "lancommander",
+        "light"
+      ]
+    },
+    {
+      "id": "db-lancommander",
+      "name": "lancommander",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lancommander",
+      "category": "Brand Logos",
+      "tags": [
+        "lancommander"
+      ]
+    },
+    {
+      "id": "db-laracasts-dark",
+      "name": "laracasts dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "laracasts-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "laracasts",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-laracasts",
+      "name": "laracasts",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "laracasts",
+      "category": "Brand Logos",
+      "tags": [
+        "laracasts"
+      ]
+    },
+    {
+      "id": "db-laravel",
+      "name": "laravel",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "laravel",
+      "category": "Brand Logos",
+      "tags": [
+        "laravel"
+      ]
+    },
+    {
+      "id": "db-lark",
+      "name": "lark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lark",
+      "category": "Brand Logos",
+      "tags": [
+        "lark"
+      ]
+    },
+    {
+      "id": "db-lastpass",
+      "name": "lastpass",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lastpass",
+      "category": "Brand Logos",
+      "tags": [
+        "lastpass"
+      ]
+    },
+    {
+      "id": "db-latitudesh",
+      "name": "latitudesh",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "latitudesh",
+      "category": "Brand Logos",
+      "tags": [
+        "latitudesh"
+      ]
+    },
+    {
+      "id": "db-leanote",
+      "name": "leanote",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "leanote",
+      "category": "Brand Logos",
+      "tags": [
+        "leanote"
+      ]
+    },
+    {
+      "id": "db-leantime",
+      "name": "leantime",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "leantime",
+      "category": "Brand Logos",
+      "tags": [
+        "leantime"
+      ]
+    },
+    {
+      "id": "db-leetcode-dark",
+      "name": "leetcode dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "leetcode-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "leetcode",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-leetcode",
+      "name": "leetcode",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "leetcode",
+      "category": "Brand Logos",
+      "tags": [
+        "leetcode"
+      ]
+    },
+    {
+      "id": "db-lemmy-light",
+      "name": "lemmy light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lemmy-light",
+      "category": "Brand Logos",
+      "tags": [
+        "lemmy",
+        "light"
+      ]
+    },
+    {
+      "id": "db-lemmy",
+      "name": "lemmy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lemmy",
+      "category": "Brand Logos",
+      "tags": [
+        "lemmy"
+      ]
+    },
+    {
+      "id": "db-lenovo-light",
+      "name": "lenovo light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lenovo-light",
+      "category": "Brand Logos",
+      "tags": [
+        "lenovo",
+        "light"
+      ]
+    },
+    {
+      "id": "db-lenovo",
+      "name": "lenovo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lenovo",
+      "category": "Brand Logos",
+      "tags": [
+        "lenovo"
+      ]
+    },
+    {
+      "id": "db-lets-encrypt",
+      "name": "lets encrypt",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lets-encrypt",
+      "category": "Brand Logos",
+      "tags": [
+        "lets",
+        "encrypt"
+      ]
+    },
+    {
+      "id": "db-lexmark",
+      "name": "lexmark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lexmark",
+      "category": "Brand Logos",
+      "tags": [
+        "lexmark"
+      ]
+    },
+    {
+      "id": "db-libation",
+      "name": "libation",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "libation",
+      "category": "Brand Logos",
+      "tags": [
+        "libation"
+      ]
+    },
+    {
+      "id": "db-librechat",
+      "name": "librechat",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "librechat",
+      "category": "Brand Logos",
+      "tags": [
+        "librechat"
+      ]
+    },
+    {
+      "id": "db-libreddit-light",
+      "name": "libreddit light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "libreddit-light",
+      "category": "Brand Logos",
+      "tags": [
+        "libreddit",
+        "light"
+      ]
+    },
+    {
+      "id": "db-libreddit",
+      "name": "libreddit",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "libreddit",
+      "category": "Brand Logos",
+      "tags": [
+        "libreddit"
+      ]
+    },
+    {
+      "id": "db-librenms",
+      "name": "librenms",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "librenms",
+      "category": "Brand Logos",
+      "tags": [
+        "librenms"
+      ]
+    },
+    {
+      "id": "db-libreoffice-light",
+      "name": "libreoffice light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "libreoffice-light",
+      "category": "Brand Logos",
+      "tags": [
+        "libreoffice",
+        "light"
+      ]
+    },
+    {
+      "id": "db-libreoffice",
+      "name": "libreoffice",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "libreoffice",
+      "category": "Brand Logos",
+      "tags": [
+        "libreoffice"
+      ]
+    },
+    {
+      "id": "db-librespeed-light",
+      "name": "librespeed light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "librespeed-light",
+      "category": "Brand Logos",
+      "tags": [
+        "librespeed",
+        "light"
+      ]
+    },
+    {
+      "id": "db-librespeed",
+      "name": "librespeed",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "librespeed",
+      "category": "Brand Logos",
+      "tags": [
+        "librespeed"
+      ]
+    },
+    {
+      "id": "db-libretranslate-dark",
+      "name": "libretranslate dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "libretranslate-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "libretranslate",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-libretranslate",
+      "name": "libretranslate",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "libretranslate",
+      "category": "Brand Logos",
+      "tags": [
+        "libretranslate"
+      ]
+    },
+    {
+      "id": "db-librewolf",
+      "name": "librewolf",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "librewolf",
+      "category": "Brand Logos",
+      "tags": [
+        "librewolf"
+      ]
+    },
+    {
+      "id": "db-librum",
+      "name": "librum",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "librum",
+      "category": "Brand Logos",
+      "tags": [
+        "librum"
+      ]
+    },
+    {
+      "id": "db-lichess-dark",
+      "name": "lichess dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lichess-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "lichess",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-lichess",
+      "name": "lichess",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lichess",
+      "category": "Brand Logos",
+      "tags": [
+        "lichess"
+      ]
+    },
+    {
+      "id": "db-lidarr",
+      "name": "lidarr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lidarr",
+      "category": "Brand Logos",
+      "tags": [
+        "lidarr"
+      ]
+    },
+    {
+      "id": "db-lidl",
+      "name": "lidl",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lidl",
+      "category": "Brand Logos",
+      "tags": [
+        "lidl"
+      ]
+    },
+    {
+      "id": "db-lighttpd",
+      "name": "lighttpd",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lighttpd",
+      "category": "Brand Logos",
+      "tags": [
+        "lighttpd"
+      ]
+    },
+    {
+      "id": "db-limesurvey",
+      "name": "limesurvey",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "limesurvey",
+      "category": "Brand Logos",
+      "tags": [
+        "limesurvey"
+      ]
+    },
+    {
+      "id": "db-linear-dark",
+      "name": "linear dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "linear-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "linear",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-linear",
+      "name": "linear",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "linear",
+      "category": "Brand Logos",
+      "tags": [
+        "linear"
+      ]
+    },
+    {
+      "id": "db-linguacafe",
+      "name": "linguacafe",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "linguacafe",
+      "category": "Brand Logos",
+      "tags": [
+        "linguacafe"
+      ]
+    },
+    {
+      "id": "db-linkace",
+      "name": "linkace",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "linkace",
+      "category": "Brand Logos",
+      "tags": [
+        "linkace"
+      ]
+    },
+    {
+      "id": "db-linkding",
+      "name": "linkding",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "linkding",
+      "category": "Brand Logos",
+      "tags": [
+        "linkding"
+      ]
+    },
+    {
+      "id": "db-linkedin",
+      "name": "linkedin",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "linkedin",
+      "category": "Brand Logos",
+      "tags": [
+        "linkedin"
+      ]
+    },
+    {
+      "id": "db-linkstack",
+      "name": "linkstack",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "linkstack",
+      "category": "Brand Logos",
+      "tags": [
+        "linkstack"
+      ]
+    },
+    {
+      "id": "db-linode",
+      "name": "linode",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "linode",
+      "category": "Brand Logos",
+      "tags": [
+        "linode"
+      ]
+    },
+    {
+      "id": "db-linux-mint",
+      "name": "linux mint",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "linux-mint",
+      "category": "Brand Logos",
+      "tags": [
+        "linux",
+        "mint"
+      ]
+    },
+    {
+      "id": "db-linux",
+      "name": "linux",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "linux",
+      "category": "Brand Logos",
+      "tags": [
+        "linux"
+      ]
+    },
+    {
+      "id": "db-linuxdo",
+      "name": "linuxdo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "linuxdo",
+      "category": "Brand Logos",
+      "tags": [
+        "linuxdo"
+      ]
+    },
+    {
+      "id": "db-linuxgsm",
+      "name": "linuxgsm",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "linuxgsm",
+      "category": "Brand Logos",
+      "tags": [
+        "linuxgsm"
+      ]
+    },
+    {
+      "id": "db-linuxserver-io",
+      "name": "linuxserver io",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "linuxserver-io",
+      "category": "Brand Logos",
+      "tags": [
+        "linuxserver",
+        "io"
+      ]
+    },
+    {
+      "id": "db-liremdb",
+      "name": "liremdb",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "liremdb",
+      "category": "Brand Logos",
+      "tags": [
+        "liremdb"
+      ]
+    },
+    {
+      "id": "db-listenbrainz",
+      "name": "listenbrainz",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "listenbrainz",
+      "category": "Brand Logos",
+      "tags": [
+        "listenbrainz"
+      ]
+    },
+    {
+      "id": "db-listmonk",
+      "name": "listmonk",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "listmonk",
+      "category": "Brand Logos",
+      "tags": [
+        "listmonk"
+      ]
+    },
+    {
+      "id": "db-lite-speed",
+      "name": "lite speed",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lite-speed",
+      "category": "Brand Logos",
+      "tags": [
+        "lite",
+        "speed"
+      ]
+    },
+    {
+      "id": "db-litlellm",
+      "name": "litlellm",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "litlellm",
+      "category": "Brand Logos",
+      "tags": [
+        "litlellm"
+      ]
+    },
+    {
+      "id": "db-littlelink-custom",
+      "name": "littlelink custom",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "littlelink-custom",
+      "category": "Brand Logos",
+      "tags": [
+        "littlelink",
+        "custom"
+      ]
+    },
+    {
+      "id": "db-livebook",
+      "name": "livebook",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "livebook",
+      "category": "Brand Logos",
+      "tags": [
+        "livebook"
+      ]
+    },
+    {
+      "id": "db-lldap-dark",
+      "name": "lldap dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lldap-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "lldap",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-lldap",
+      "name": "lldap",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lldap",
+      "category": "Brand Logos",
+      "tags": [
+        "lldap"
+      ]
+    },
+    {
+      "id": "db-lms-mixtape",
+      "name": "lms mixtape",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lms-mixtape",
+      "category": "Brand Logos",
+      "tags": [
+        "lms",
+        "mixtape"
+      ]
+    },
+    {
+      "id": "db-lnbits",
+      "name": "lnbits",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lnbits",
+      "category": "Brand Logos",
+      "tags": [
+        "lnbits"
+      ]
+    },
+    {
+      "id": "db-lobe-chat",
+      "name": "lobe chat",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lobe-chat",
+      "category": "Brand Logos",
+      "tags": [
+        "lobe",
+        "chat"
+      ]
+    },
+    {
+      "id": "db-local-content-share",
+      "name": "local content share",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "local-content-share",
+      "category": "Brand Logos",
+      "tags": [
+        "local",
+        "content",
+        "share"
+      ]
+    },
+    {
+      "id": "db-local-xpose",
+      "name": "local xpose",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "local-xpose",
+      "category": "Brand Logos",
+      "tags": [
+        "local",
+        "xpose"
+      ]
+    },
+    {
+      "id": "db-locals-light",
+      "name": "locals light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "locals-light",
+      "category": "Brand Logos",
+      "tags": [
+        "locals",
+        "light"
+      ]
+    },
+    {
+      "id": "db-locals",
+      "name": "locals",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "locals",
+      "category": "Brand Logos",
+      "tags": [
+        "locals"
+      ]
+    },
+    {
+      "id": "db-lockheed-martin",
+      "name": "lockheed martin",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lockheed-martin",
+      "category": "Brand Logos",
+      "tags": [
+        "lockheed",
+        "martin"
+      ]
+    },
+    {
+      "id": "db-lodestone",
+      "name": "lodestone",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lodestone",
+      "category": "Brand Logos",
+      "tags": [
+        "lodestone"
+      ]
+    },
+    {
+      "id": "db-logitech-gaming",
+      "name": "logitech gaming",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "logitech-gaming",
+      "category": "Brand Logos",
+      "tags": [
+        "logitech",
+        "gaming"
+      ]
+    },
+    {
+      "id": "db-logitech-legacy",
+      "name": "logitech legacy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "logitech-legacy",
+      "category": "Brand Logos",
+      "tags": [
+        "logitech",
+        "legacy"
+      ]
+    },
+    {
+      "id": "db-logitech-light",
+      "name": "logitech light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "logitech-light",
+      "category": "Brand Logos",
+      "tags": [
+        "logitech",
+        "light"
+      ]
+    },
+    {
+      "id": "db-logitech",
+      "name": "logitech",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "logitech",
+      "category": "Brand Logos",
+      "tags": [
+        "logitech"
+      ]
+    },
+    {
+      "id": "db-logseq",
+      "name": "logseq",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "logseq",
+      "category": "Brand Logos",
+      "tags": [
+        "logseq"
+      ]
+    },
+    {
+      "id": "db-logstash",
+      "name": "logstash",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "logstash",
+      "category": "Brand Logos",
+      "tags": [
+        "logstash"
+      ]
+    },
+    {
+      "id": "db-logto",
+      "name": "logto",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "logto",
+      "category": "Brand Logos",
+      "tags": [
+        "logto"
+      ]
+    },
+    {
+      "id": "db-loki",
+      "name": "loki",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "loki",
+      "category": "Brand Logos",
+      "tags": [
+        "loki"
+      ]
+    },
+    {
+      "id": "db-longhorn",
+      "name": "longhorn",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "longhorn",
+      "category": "Brand Logos",
+      "tags": [
+        "longhorn"
+      ]
+    },
+    {
+      "id": "db-lostack",
+      "name": "lostack",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lostack",
+      "category": "Brand Logos",
+      "tags": [
+        "lostack"
+      ]
+    },
+    {
+      "id": "db-lovable-wordmark-dark",
+      "name": "lovable wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lovable-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "lovable",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-lovable-wordmark-light",
+      "name": "lovable wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lovable-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "lovable",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-lovable",
+      "name": "lovable",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lovable",
+      "category": "Brand Logos",
+      "tags": [
+        "lovable"
+      ]
+    },
+    {
+      "id": "db-loxone-full",
+      "name": "loxone full",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "loxone-full",
+      "category": "Brand Logos",
+      "tags": [
+        "loxone",
+        "full"
+      ]
+    },
+    {
+      "id": "db-loxone",
+      "name": "loxone",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "loxone",
+      "category": "Brand Logos",
+      "tags": [
+        "loxone"
+      ]
+    },
+    {
+      "id": "db-lua",
+      "name": "lua",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lua",
+      "category": "Brand Logos",
+      "tags": [
+        "lua"
+      ]
+    },
+    {
+      "id": "db-lubuntu-linux",
+      "name": "lubuntu linux",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lubuntu-linux",
+      "category": "Brand Logos",
+      "tags": [
+        "lubuntu",
+        "linux"
+      ]
+    },
+    {
+      "id": "db-ludus-dark",
+      "name": "ludus dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ludus-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "ludus",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-ludus",
+      "name": "ludus",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ludus",
+      "category": "Brand Logos",
+      "tags": [
+        "ludus"
+      ]
+    },
+    {
+      "id": "db-lunalytics",
+      "name": "lunalytics",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lunalytics",
+      "category": "Brand Logos",
+      "tags": [
+        "lunalytics"
+      ]
+    },
+    {
+      "id": "db-lunasea",
+      "name": "lunasea",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lunasea",
+      "category": "Brand Logos",
+      "tags": [
+        "lunasea"
+      ]
+    },
+    {
+      "id": "db-luxriot",
+      "name": "luxriot",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "luxriot",
+      "category": "Brand Logos",
+      "tags": [
+        "luxriot"
+      ]
+    },
+    {
+      "id": "db-lynx-light",
+      "name": "lynx light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lynx-light",
+      "category": "Brand Logos",
+      "tags": [
+        "lynx",
+        "light"
+      ]
+    },
+    {
+      "id": "db-lynx",
+      "name": "lynx",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lynx",
+      "category": "Brand Logos",
+      "tags": [
+        "lynx"
+      ]
+    },
+    {
+      "id": "db-lyrion-dark",
+      "name": "lyrion dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lyrion-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "lyrion",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-lyrion",
+      "name": "lyrion",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "lyrion",
+      "category": "Brand Logos",
+      "tags": [
+        "lyrion"
+      ]
+    }
+  ]
+}

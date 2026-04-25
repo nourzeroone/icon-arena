@@ -1,0 +1,92 @@
+{
+  "key": "1",
+  "version": "20260414_001",
+  "records": [
+    {
+      "id": "db-1337x",
+      "name": "1337x",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "1337x",
+      "category": "Brand Logos",
+      "tags": [
+        "1337x"
+      ]
+    },
+    {
+      "id": "db-13ft",
+      "name": "13ft",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "13ft",
+      "category": "Brand Logos",
+      "tags": [
+        "13ft"
+      ]
+    },
+    {
+      "id": "db-1panel",
+      "name": "1panel",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "1panel",
+      "category": "Brand Logos",
+      "tags": [
+        "1panel"
+      ]
+    },
+    {
+      "id": "db-1password-dark",
+      "name": "1password dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "1password-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "1password",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-1password",
+      "name": "1password",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "1password",
+      "category": "Brand Logos",
+      "tags": [
+        "1password"
+      ]
+    }
+  ]
+}

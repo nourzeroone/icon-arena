@@ -1,0 +1,647 @@
+{
+  "key": "j",
+  "version": "20260414_001",
+  "records": [
+    {
+      "id": "db-jackett-light",
+      "name": "jackett light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jackett-light",
+      "category": "Brand Logos",
+      "tags": [
+        "jackett",
+        "light"
+      ]
+    },
+    {
+      "id": "db-jackett",
+      "name": "jackett",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jackett",
+      "category": "Brand Logos",
+      "tags": [
+        "jackett"
+      ]
+    },
+    {
+      "id": "db-jaeger",
+      "name": "jaeger",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jaeger",
+      "category": "Brand Logos",
+      "tags": [
+        "jaeger"
+      ]
+    },
+    {
+      "id": "db-jamf",
+      "name": "jamf",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jamf",
+      "category": "Brand Logos",
+      "tags": [
+        "jamf"
+      ]
+    },
+    {
+      "id": "db-jamstack",
+      "name": "jamstack",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jamstack",
+      "category": "Brand Logos",
+      "tags": [
+        "jamstack"
+      ]
+    },
+    {
+      "id": "db-java",
+      "name": "java",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "java",
+      "category": "Brand Logos",
+      "tags": [
+        "java"
+      ]
+    },
+    {
+      "id": "db-javascript-light",
+      "name": "javascript light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "javascript-light",
+      "category": "Brand Logos",
+      "tags": [
+        "javascript",
+        "light"
+      ]
+    },
+    {
+      "id": "db-javascript",
+      "name": "javascript",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "javascript",
+      "category": "Brand Logos",
+      "tags": [
+        "javascript"
+      ]
+    },
+    {
+      "id": "db-jeedom",
+      "name": "jeedom",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jeedom",
+      "category": "Brand Logos",
+      "tags": [
+        "jeedom"
+      ]
+    },
+    {
+      "id": "db-jekyll",
+      "name": "jekyll",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jekyll",
+      "category": "Brand Logos",
+      "tags": [
+        "jekyll"
+      ]
+    },
+    {
+      "id": "db-jellyfin-vue",
+      "name": "jellyfin vue",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jellyfin-vue",
+      "category": "Brand Logos",
+      "tags": [
+        "jellyfin",
+        "vue"
+      ]
+    },
+    {
+      "id": "db-jellyfin",
+      "name": "jellyfin",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jellyfin",
+      "category": "Brand Logos",
+      "tags": [
+        "jellyfin"
+      ]
+    },
+    {
+      "id": "db-jellyseerr",
+      "name": "jellyseerr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jellyseerr",
+      "category": "Brand Logos",
+      "tags": [
+        "jellyseerr"
+      ]
+    },
+    {
+      "id": "db-jellystat-dark",
+      "name": "jellystat dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jellystat-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "jellystat",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-jellystat",
+      "name": "jellystat",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jellystat",
+      "category": "Brand Logos",
+      "tags": [
+        "jellystat"
+      ]
+    },
+    {
+      "id": "db-jellywatch",
+      "name": "jellywatch",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jellywatch",
+      "category": "Brand Logos",
+      "tags": [
+        "jellywatch"
+      ]
+    },
+    {
+      "id": "db-jelu",
+      "name": "jelu",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jelu",
+      "category": "Brand Logos",
+      "tags": [
+        "jelu"
+      ]
+    },
+    {
+      "id": "db-jenkins",
+      "name": "jenkins",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jenkins",
+      "category": "Brand Logos",
+      "tags": [
+        "jenkins"
+      ]
+    },
+    {
+      "id": "db-jetbrains-toolbox",
+      "name": "jetbrains toolbox",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jetbrains-toolbox",
+      "category": "Brand Logos",
+      "tags": [
+        "jetbrains",
+        "toolbox"
+      ]
+    },
+    {
+      "id": "db-jetbrains-youtrack",
+      "name": "jetbrains youtrack",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jetbrains-youtrack",
+      "category": "Brand Logos",
+      "tags": [
+        "jetbrains",
+        "youtrack"
+      ]
+    },
+    {
+      "id": "db-jetkvm-full",
+      "name": "jetkvm full",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jetkvm-full",
+      "category": "Brand Logos",
+      "tags": [
+        "jetkvm",
+        "full"
+      ]
+    },
+    {
+      "id": "db-jetkvm",
+      "name": "jetkvm",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jetkvm",
+      "category": "Brand Logos",
+      "tags": [
+        "jetkvm"
+      ]
+    },
+    {
+      "id": "db-jfrog",
+      "name": "jfrog",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jfrog",
+      "category": "Brand Logos",
+      "tags": [
+        "jfrog"
+      ]
+    },
+    {
+      "id": "db-jio",
+      "name": "jio",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jio",
+      "category": "Brand Logos",
+      "tags": [
+        "jio"
+      ]
+    },
+    {
+      "id": "db-jira",
+      "name": "jira",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jira",
+      "category": "Brand Logos",
+      "tags": [
+        "jira"
+      ]
+    },
+    {
+      "id": "db-jitsi-meet",
+      "name": "jitsi meet",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jitsi-meet",
+      "category": "Brand Logos",
+      "tags": [
+        "jitsi",
+        "meet"
+      ]
+    },
+    {
+      "id": "db-jitsi",
+      "name": "jitsi",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jitsi",
+      "category": "Brand Logos",
+      "tags": [
+        "jitsi"
+      ]
+    },
+    {
+      "id": "db-joomla",
+      "name": "joomla",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "joomla",
+      "category": "Brand Logos",
+      "tags": [
+        "joomla"
+      ]
+    },
+    {
+      "id": "db-joplin",
+      "name": "joplin",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "joplin",
+      "category": "Brand Logos",
+      "tags": [
+        "joplin"
+      ]
+    },
+    {
+      "id": "db-jotty",
+      "name": "jotty",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jotty",
+      "category": "Brand Logos",
+      "tags": [
+        "jotty"
+      ]
+    },
+    {
+      "id": "db-json",
+      "name": "json",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "json",
+      "category": "Brand Logos",
+      "tags": [
+        "json"
+      ]
+    },
+    {
+      "id": "db-jujutsu-vcs",
+      "name": "jujutsu vcs",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jujutsu-vcs",
+      "category": "Brand Logos",
+      "tags": [
+        "jujutsu",
+        "vcs"
+      ]
+    },
+    {
+      "id": "db-julia",
+      "name": "julia",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "julia",
+      "category": "Brand Logos",
+      "tags": [
+        "julia"
+      ]
+    },
+    {
+      "id": "db-jumpserver",
+      "name": "jumpserver",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jumpserver",
+      "category": "Brand Logos",
+      "tags": [
+        "jumpserver"
+      ]
+    },
+    {
+      "id": "db-jupyter",
+      "name": "jupyter",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jupyter",
+      "category": "Brand Logos",
+      "tags": [
+        "jupyter"
+      ]
+    },
+    {
+      "id": "db-jwt-io-light",
+      "name": "jwt io light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jwt-io-light",
+      "category": "Brand Logos",
+      "tags": [
+        "jwt",
+        "io",
+        "light"
+      ]
+    },
+    {
+      "id": "db-jwt-io",
+      "name": "jwt io",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "jwt-io",
+      "category": "Brand Logos",
+      "tags": [
+        "jwt",
+        "io"
+      ]
+    }
+  ]
+}

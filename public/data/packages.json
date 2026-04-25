@@ -1,0 +1,82 @@
+{
+  "version": "20260414_001",
+  "packages": [
+    {
+      "key": "dashboard-icons-main",
+      "name": "Dashboard Icons",
+      "provider": "db",
+      "repository": "https://github.com/homarr-labs/dashboard-icons",
+      "licenseKey": "apache-2.0",
+      "resolverKey": "dashboard-icons-gh-main",
+      "status": "active",
+      "branch": "889a2dba916c8b9c46472dc9aa55d32100f6a69a",
+      "notes": "Canonical upstream provider for Icon Arena. Data is generated from homarr-labs/dashboard-icons only."
+    },
+    {
+      "key": "feather-main",
+      "name": "Feather",
+      "provider": "feather",
+      "repository": "https://github.com/feathericons/feather",
+      "licenseKey": "mit",
+      "resolverKey": "feather-gh-main",
+      "status": "active",
+      "branch": "3dc050d97405062eba78aa57115c0a15c63abdaa",
+      "notes": "Canonical upstream UI Actions provider for Icon Arena. Data is generated from feathericons/feather only."
+    },
+    {
+      "key": "flag-icons-main",
+      "name": "Flag Icons",
+      "provider": "flags",
+      "repository": "https://github.com/lipis/flag-icons",
+      "licenseKey": "mit",
+      "resolverKey": "flag-icons-gh-main",
+      "status": "active",
+      "branch": "086f7e97d657358203916dbe84f61c2bccaa81eb",
+      "notes": "Canonical upstream flags provider for Icon Arena. Data is generated from lipis/flag-icons with the approved denylist policy."
+    },
+    {
+      "key": "bootstrap-icons-main",
+      "name": "Bootstrap Icons",
+      "provider": "bootstrap-icons",
+      "repository": "https://github.com/twbs/icons",
+      "licenseKey": "mit",
+      "resolverKey": "bootstrap-icons-gh-main",
+      "status": "active",
+      "branch": "dd5f3c432090aba63b0833eba37a6c2e523bb435",
+      "notes": "Canonical upstream UI Actions provider for Icon Arena. Data is generated from twbs/icons SVG assets only. Font assets are intentionally excluded."
+    },
+    {
+      "key": "tabler-icons-main",
+      "name": "Tabler Icons",
+      "provider": "tabler-icons",
+      "repository": "https://github.com/tabler/tabler-icons",
+      "licenseKey": "mit",
+      "resolverKey": "tabler-icons-gh-main",
+      "status": "active",
+      "branch": "9b27b65e3d2e72ff4fd219b2dc21da81ea9cbab8",
+      "notes": "Canonical upstream UI Actions provider for Icon Arena. Data is generated from tabler/tabler-icons SVG assets only, with the approved exclusion list applied."
+    },
+    {
+      "key": "material-design-svg-main",
+      "name": "Material Design SVG",
+      "provider": "mdi",
+      "repository": "https://github.com/Templarian/MaterialDesign-SVG",
+      "licenseKey": "apache-2.0",
+      "resolverKey": "material-design-svg-gh-master",
+      "status": "active",
+      "branch": "9e04201d4557e729822fb57f62a316c3dea1d4a8",
+      "notes": "Canonical upstream UI Actions provider for Icon Arena. Data is generated from Templarian/MaterialDesign-SVG SVG assets and meta.json only."
+    },
+    {
+      "key": "google-material-icons",
+      "name": "Google Material Icons",
+      "provider": "google-material-icons",
+      "repository": "https://github.com/google/material-design-icons",
+      "licenseKey": "apache-2.0",
+      "resolverKey": "google-material-icons-gh-4.0.0",
+      "status": "active",
+      "branch": "8ab99f274d31dbbca8539f21d06cf4f41b6d3525",
+      "notes": "Canonical upstream UI Actions provider for Icon Arena. Data is generated from google/material-design-icons src assets only, pinned to commit 8ab99f274d31dbbca8539f21d06cf4f41b6d3525 and restricted to 24px SVG files."
+    }
+  ]
+}

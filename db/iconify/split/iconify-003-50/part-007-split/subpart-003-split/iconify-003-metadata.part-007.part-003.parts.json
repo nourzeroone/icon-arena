@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-04-19T13:13:34.307Z",
+  "source": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\part-007-split\\iconify-003-metadata.part-007.part-003.sql",
+  "statementsPerPart": 5,
+  "totalStatements": 12,
+  "partCount": 3,
+  "parts": [
+    {
+      "partIndex": 1,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\part-007-split\\subpart-003-split\\iconify-003-metadata.part-007.part-003.part-001.sql",
+      "statements": 5
+    },
+    {
+      "partIndex": 2,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\part-007-split\\subpart-003-split\\iconify-003-metadata.part-007.part-003.part-002.sql",
+      "statements": 5
+    },
+    {
+      "partIndex": 3,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\part-007-split\\subpart-003-split\\iconify-003-metadata.part-007.part-003.part-003.sql",
+      "statements": 2
+    }
+  ]
+}

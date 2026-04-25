@@ -1,0 +1,21 @@
+{
+  "version": "20260414_001",
+  "licenses": [
+    {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "source": "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/LICENSE",
+      "spdx": "Apache-2.0",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "notes": "Verified from the canonical upstream repository homarr-labs/dashboard-icons."
+    },
+    {
+      "key": "mit",
+      "name": "MIT License",
+      "source": "https://raw.githubusercontent.com/feathericons/feather/master/LICENSE",
+      "spdx": "MIT",
+      "url": "https://opensource.org/licenses/MIT",
+      "notes": "Verified from the canonical upstream repository feathericons/feather."
+    }
+  ]
+}

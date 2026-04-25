@@ -1,0 +1,13 @@
+{
+  "icons": 211392,
+  "packages": 13,
+  "facetDefinitions": 11,
+  "iconFacetRows": 2769389,
+  "packageFacetRows": 26,
+  "batchSizes": {
+    "facet_definitions": 100,
+    "icon_facets": 1000,
+    "package_facets": 250
+  },
+  "outputSqlPath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\facets\\facet-import.sql"
+}

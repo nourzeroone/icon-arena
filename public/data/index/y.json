@@ -1,0 +1,445 @@
+{
+  "key": "y",
+  "version": "20260414_001",
+  "records": [
+    {
+      "id": "db-yac-reader",
+      "name": "yac reader",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "yac-reader",
+      "category": "Brand Logos",
+      "tags": [
+        "yac",
+        "reader"
+      ]
+    },
+    {
+      "id": "db-yacd-blue",
+      "name": "yacd blue",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "yacd-blue",
+      "category": "Brand Logos",
+      "tags": [
+        "yacd",
+        "blue"
+      ]
+    },
+    {
+      "id": "db-yacht",
+      "name": "yacht",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "yacht",
+      "category": "Brand Logos",
+      "tags": [
+        "yacht"
+      ]
+    },
+    {
+      "id": "db-yahoo",
+      "name": "yahoo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "yahoo",
+      "category": "Brand Logos",
+      "tags": [
+        "yahoo"
+      ]
+    },
+    {
+      "id": "db-yamtrack-light",
+      "name": "yamtrack light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "yamtrack-light",
+      "category": "Brand Logos",
+      "tags": [
+        "yamtrack",
+        "light"
+      ]
+    },
+    {
+      "id": "db-yamtrack",
+      "name": "yamtrack",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "yamtrack",
+      "category": "Brand Logos",
+      "tags": [
+        "yamtrack"
+      ]
+    },
+    {
+      "id": "db-yandex",
+      "name": "yandex",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "yandex",
+      "category": "Brand Logos",
+      "tags": [
+        "yandex"
+      ]
+    },
+    {
+      "id": "db-yarr-light",
+      "name": "yarr light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "yarr-light",
+      "category": "Brand Logos",
+      "tags": [
+        "yarr",
+        "light"
+      ]
+    },
+    {
+      "id": "db-yarr",
+      "name": "yarr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "yarr",
+      "category": "Brand Logos",
+      "tags": [
+        "yarr"
+      ]
+    },
+    {
+      "id": "db-ycombinator-dark",
+      "name": "ycombinator dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ycombinator-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "ycombinator",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-ycombinator",
+      "name": "ycombinator",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ycombinator",
+      "category": "Brand Logos",
+      "tags": [
+        "ycombinator"
+      ]
+    },
+    {
+      "id": "db-ynab",
+      "name": "ynab",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ynab",
+      "category": "Brand Logos",
+      "tags": [
+        "ynab"
+      ]
+    },
+    {
+      "id": "db-yopass",
+      "name": "yopass",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "yopass",
+      "category": "Brand Logos",
+      "tags": [
+        "yopass"
+      ]
+    },
+    {
+      "id": "db-your-spotify",
+      "name": "your spotify",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "your-spotify",
+      "category": "Brand Logos",
+      "tags": [
+        "your",
+        "spotify"
+      ]
+    },
+    {
+      "id": "db-yourls",
+      "name": "yourls",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "yourls",
+      "category": "Brand Logos",
+      "tags": [
+        "yourls"
+      ]
+    },
+    {
+      "id": "db-youtube-dl",
+      "name": "youtube dl",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "youtube-dl",
+      "category": "Brand Logos",
+      "tags": [
+        "youtube",
+        "dl"
+      ]
+    },
+    {
+      "id": "db-youtube-kids",
+      "name": "youtube kids",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "youtube-kids",
+      "category": "Brand Logos",
+      "tags": [
+        "youtube",
+        "kids"
+      ]
+    },
+    {
+      "id": "db-youtube-music",
+      "name": "youtube music",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "youtube-music",
+      "category": "Brand Logos",
+      "tags": [
+        "youtube",
+        "music"
+      ]
+    },
+    {
+      "id": "db-youtube-studio",
+      "name": "youtube studio",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "youtube-studio",
+      "category": "Brand Logos",
+      "tags": [
+        "youtube",
+        "studio"
+      ]
+    },
+    {
+      "id": "db-youtube-tv",
+      "name": "youtube tv",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "youtube-tv",
+      "category": "Brand Logos",
+      "tags": [
+        "youtube",
+        "tv"
+      ]
+    },
+    {
+      "id": "db-youtube",
+      "name": "youtube",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "youtube",
+      "category": "Brand Logos",
+      "tags": [
+        "youtube"
+      ]
+    },
+    {
+      "id": "db-yt-dlp",
+      "name": "yt dlp",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "yt-dlp",
+      "category": "Brand Logos",
+      "tags": [
+        "yt",
+        "dlp"
+      ]
+    },
+    {
+      "id": "db-yts",
+      "name": "yts",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "yts",
+      "category": "Brand Logos",
+      "tags": [
+        "yts"
+      ]
+    },
+    {
+      "id": "db-yuno-host-light",
+      "name": "yuno host light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "yuno-host-light",
+      "category": "Brand Logos",
+      "tags": [
+        "yuno",
+        "host",
+        "light"
+      ]
+    },
+    {
+      "id": "db-yunohost",
+      "name": "yunohost",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "yunohost",
+      "category": "Brand Logos",
+      "tags": [
+        "yunohost"
+      ]
+    }
+  ]
+}

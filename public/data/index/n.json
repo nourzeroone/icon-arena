@@ -1,0 +1,1933 @@
+{
+  "key": "n",
+  "version": "20260414_001",
+  "records": [
+    {
+      "id": "db-n8n",
+      "name": "n8n",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "n8n",
+      "category": "Brand Logos",
+      "tags": [
+        "n8n"
+      ]
+    },
+    {
+      "id": "db-nagios",
+      "name": "nagios",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nagios",
+      "category": "Brand Logos",
+      "tags": [
+        "nagios"
+      ]
+    },
+    {
+      "id": "db-name-silo",
+      "name": "name silo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "name-silo",
+      "category": "Brand Logos",
+      "tags": [
+        "name",
+        "silo"
+      ]
+    },
+    {
+      "id": "db-namecheap",
+      "name": "namecheap",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "namecheap",
+      "category": "Brand Logos",
+      "tags": [
+        "namecheap"
+      ]
+    },
+    {
+      "id": "db-nasa",
+      "name": "nasa",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nasa",
+      "category": "Brand Logos",
+      "tags": [
+        "nasa"
+      ]
+    },
+    {
+      "id": "db-natwest",
+      "name": "natwest",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "natwest",
+      "category": "Brand Logos",
+      "tags": [
+        "natwest"
+      ]
+    },
+    {
+      "id": "db-navidrome-light",
+      "name": "navidrome light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "navidrome-light",
+      "category": "Brand Logos",
+      "tags": [
+        "navidrome",
+        "light"
+      ]
+    },
+    {
+      "id": "db-navidrome",
+      "name": "navidrome",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "navidrome",
+      "category": "Brand Logos",
+      "tags": [
+        "navidrome"
+      ]
+    },
+    {
+      "id": "db-neko-light",
+      "name": "neko light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "neko-light",
+      "category": "Brand Logos",
+      "tags": [
+        "neko",
+        "light"
+      ]
+    },
+    {
+      "id": "db-neko",
+      "name": "neko",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "neko",
+      "category": "Brand Logos",
+      "tags": [
+        "neko"
+      ]
+    },
+    {
+      "id": "db-neo4j",
+      "name": "neo4j",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "neo4j",
+      "category": "Brand Logos",
+      "tags": [
+        "neo4j"
+      ]
+    },
+    {
+      "id": "db-neocities",
+      "name": "neocities",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "neocities",
+      "category": "Brand Logos",
+      "tags": [
+        "neocities"
+      ]
+    },
+    {
+      "id": "db-neodb",
+      "name": "neodb",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "neodb",
+      "category": "Brand Logos",
+      "tags": [
+        "neodb"
+      ]
+    },
+    {
+      "id": "db-neon-tech",
+      "name": "neon tech",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "neon-tech",
+      "category": "Brand Logos",
+      "tags": [
+        "neon",
+        "tech"
+      ]
+    },
+    {
+      "id": "db-neonlink",
+      "name": "neonlink",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "neonlink",
+      "category": "Brand Logos",
+      "tags": [
+        "neonlink"
+      ]
+    },
+    {
+      "id": "db-netalertx-light",
+      "name": "netalertx light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "netalertx-light",
+      "category": "Brand Logos",
+      "tags": [
+        "netalertx",
+        "light"
+      ]
+    },
+    {
+      "id": "db-netalertx",
+      "name": "netalertx",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "netalertx",
+      "category": "Brand Logos",
+      "tags": [
+        "netalertx"
+      ]
+    },
+    {
+      "id": "db-netapp-light",
+      "name": "netapp light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "netapp-light",
+      "category": "Brand Logos",
+      "tags": [
+        "netapp",
+        "light"
+      ]
+    },
+    {
+      "id": "db-netapp",
+      "name": "netapp",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "netapp",
+      "category": "Brand Logos",
+      "tags": [
+        "netapp"
+      ]
+    },
+    {
+      "id": "db-netatmo",
+      "name": "netatmo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "netatmo",
+      "category": "Brand Logos",
+      "tags": [
+        "netatmo"
+      ]
+    },
+    {
+      "id": "db-netbird",
+      "name": "netbird",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "netbird",
+      "category": "Brand Logos",
+      "tags": [
+        "netbird"
+      ]
+    },
+    {
+      "id": "db-netboot",
+      "name": "netboot",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "netboot",
+      "category": "Brand Logos",
+      "tags": [
+        "netboot"
+      ]
+    },
+    {
+      "id": "db-netbootxyz",
+      "name": "netbootxyz",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "netbootxyz",
+      "category": "Brand Logos",
+      "tags": [
+        "netbootxyz"
+      ]
+    },
+    {
+      "id": "db-netbox-dark",
+      "name": "netbox dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "netbox-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "netbox",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-netbox-full-dark",
+      "name": "netbox full dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "netbox-full-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "netbox",
+        "full",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-netbox-full",
+      "name": "netbox full",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "netbox-full",
+      "category": "Brand Logos",
+      "tags": [
+        "netbox",
+        "full"
+      ]
+    },
+    {
+      "id": "db-netbox",
+      "name": "netbox",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "netbox",
+      "category": "Brand Logos",
+      "tags": [
+        "netbox"
+      ]
+    },
+    {
+      "id": "db-netdata",
+      "name": "netdata",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "netdata",
+      "category": "Brand Logos",
+      "tags": [
+        "netdata"
+      ]
+    },
+    {
+      "id": "db-netflix",
+      "name": "netflix",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "netflix",
+      "category": "Brand Logos",
+      "tags": [
+        "netflix"
+      ]
+    },
+    {
+      "id": "db-netgear-light",
+      "name": "netgear light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "netgear-light",
+      "category": "Brand Logos",
+      "tags": [
+        "netgear",
+        "light"
+      ]
+    },
+    {
+      "id": "db-netgear",
+      "name": "netgear",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "netgear",
+      "category": "Brand Logos",
+      "tags": [
+        "netgear"
+      ]
+    },
+    {
+      "id": "db-netlify",
+      "name": "netlify",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "netlify",
+      "category": "Brand Logos",
+      "tags": [
+        "netlify"
+      ]
+    },
+    {
+      "id": "db-netsurf-light",
+      "name": "netsurf light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "netsurf-light",
+      "category": "Brand Logos",
+      "tags": [
+        "netsurf",
+        "light"
+      ]
+    },
+    {
+      "id": "db-netsurf",
+      "name": "netsurf",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "netsurf",
+      "category": "Brand Logos",
+      "tags": [
+        "netsurf"
+      ]
+    },
+    {
+      "id": "db-network-ups-tools",
+      "name": "network ups tools",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "network-ups-tools",
+      "category": "Brand Logos",
+      "tags": [
+        "network",
+        "ups",
+        "tools"
+      ]
+    },
+    {
+      "id": "db-networking-toolbox-dark",
+      "name": "networking toolbox dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "networking-toolbox-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "networking",
+        "toolbox",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-networking-toolbox",
+      "name": "networking toolbox",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "networking-toolbox",
+      "category": "Brand Logos",
+      "tags": [
+        "networking",
+        "toolbox"
+      ]
+    },
+    {
+      "id": "db-newegg",
+      "name": "newegg",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "newegg",
+      "category": "Brand Logos",
+      "tags": [
+        "newegg"
+      ]
+    },
+    {
+      "id": "db-newsblur",
+      "name": "newsblur",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "newsblur",
+      "category": "Brand Logos",
+      "tags": [
+        "newsblur"
+      ]
+    },
+    {
+      "id": "db-newshosting-dark",
+      "name": "newshosting dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "newshosting-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "newshosting",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-newshosting",
+      "name": "newshosting",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "newshosting",
+      "category": "Brand Logos",
+      "tags": [
+        "newshosting"
+      ]
+    },
+    {
+      "id": "db-nextcloud-blue",
+      "name": "nextcloud blue",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nextcloud-blue",
+      "category": "Brand Logos",
+      "tags": [
+        "nextcloud",
+        "blue"
+      ]
+    },
+    {
+      "id": "db-nextcloud-calendar",
+      "name": "nextcloud calendar",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nextcloud-calendar",
+      "category": "Brand Logos",
+      "tags": [
+        "nextcloud",
+        "calendar"
+      ]
+    },
+    {
+      "id": "db-nextcloud-contacts",
+      "name": "nextcloud contacts",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nextcloud-contacts",
+      "category": "Brand Logos",
+      "tags": [
+        "nextcloud",
+        "contacts"
+      ]
+    },
+    {
+      "id": "db-nextcloud-cookbook",
+      "name": "nextcloud cookbook",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nextcloud-cookbook",
+      "category": "Brand Logos",
+      "tags": [
+        "nextcloud",
+        "cookbook"
+      ]
+    },
+    {
+      "id": "db-nextcloud-cospend",
+      "name": "nextcloud cospend",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nextcloud-cospend",
+      "category": "Brand Logos",
+      "tags": [
+        "nextcloud",
+        "cospend"
+      ]
+    },
+    {
+      "id": "db-nextcloud-deck",
+      "name": "nextcloud deck",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nextcloud-deck",
+      "category": "Brand Logos",
+      "tags": [
+        "nextcloud",
+        "deck"
+      ]
+    },
+    {
+      "id": "db-nextcloud-files",
+      "name": "nextcloud files",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nextcloud-files",
+      "category": "Brand Logos",
+      "tags": [
+        "nextcloud",
+        "files"
+      ]
+    },
+    {
+      "id": "db-nextcloud-ncdownloader",
+      "name": "nextcloud ncdownloader",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nextcloud-ncdownloader",
+      "category": "Brand Logos",
+      "tags": [
+        "nextcloud",
+        "ncdownloader"
+      ]
+    },
+    {
+      "id": "db-nextcloud-news",
+      "name": "nextcloud news",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nextcloud-news",
+      "category": "Brand Logos",
+      "tags": [
+        "nextcloud",
+        "news"
+      ]
+    },
+    {
+      "id": "db-nextcloud-notes",
+      "name": "nextcloud notes",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nextcloud-notes",
+      "category": "Brand Logos",
+      "tags": [
+        "nextcloud",
+        "notes"
+      ]
+    },
+    {
+      "id": "db-nextcloud-photos",
+      "name": "nextcloud photos",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nextcloud-photos",
+      "category": "Brand Logos",
+      "tags": [
+        "nextcloud",
+        "photos"
+      ]
+    },
+    {
+      "id": "db-nextcloud-social",
+      "name": "nextcloud social",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nextcloud-social",
+      "category": "Brand Logos",
+      "tags": [
+        "nextcloud",
+        "social"
+      ]
+    },
+    {
+      "id": "db-nextcloud-tables",
+      "name": "nextcloud tables",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nextcloud-tables",
+      "category": "Brand Logos",
+      "tags": [
+        "nextcloud",
+        "tables"
+      ]
+    },
+    {
+      "id": "db-nextcloud-tasks",
+      "name": "nextcloud tasks",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nextcloud-tasks",
+      "category": "Brand Logos",
+      "tags": [
+        "nextcloud",
+        "tasks"
+      ]
+    },
+    {
+      "id": "db-nextcloud-timemanager",
+      "name": "nextcloud timemanager",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nextcloud-timemanager",
+      "category": "Brand Logos",
+      "tags": [
+        "nextcloud",
+        "timemanager"
+      ]
+    },
+    {
+      "id": "db-nextcloud-white",
+      "name": "nextcloud white",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nextcloud-white",
+      "category": "Brand Logos",
+      "tags": [
+        "nextcloud",
+        "white"
+      ]
+    },
+    {
+      "id": "db-nextcloud",
+      "name": "nextcloud",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nextcloud",
+      "category": "Brand Logos",
+      "tags": [
+        "nextcloud"
+      ]
+    },
+    {
+      "id": "db-nextcloudpi",
+      "name": "nextcloudpi",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nextcloudpi",
+      "category": "Brand Logos",
+      "tags": [
+        "nextcloudpi"
+      ]
+    },
+    {
+      "id": "db-nextdns",
+      "name": "nextdns",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nextdns",
+      "category": "Brand Logos",
+      "tags": [
+        "nextdns"
+      ]
+    },
+    {
+      "id": "db-nexterm",
+      "name": "nexterm",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nexterm",
+      "category": "Brand Logos",
+      "tags": [
+        "nexterm"
+      ]
+    },
+    {
+      "id": "db-nextjs-light",
+      "name": "nextjs light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nextjs-light",
+      "category": "Brand Logos",
+      "tags": [
+        "nextjs",
+        "light"
+      ]
+    },
+    {
+      "id": "db-nextjs",
+      "name": "nextjs",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nextjs",
+      "category": "Brand Logos",
+      "tags": [
+        "nextjs"
+      ]
+    },
+    {
+      "id": "db-nexus-dark",
+      "name": "nexus dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nexus-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "nexus",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-nexus",
+      "name": "nexus",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nexus",
+      "category": "Brand Logos",
+      "tags": [
+        "nexus"
+      ]
+    },
+    {
+      "id": "db-nginx-proxy-manager",
+      "name": "nginx proxy manager",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nginx-proxy-manager",
+      "category": "Brand Logos",
+      "tags": [
+        "nginx",
+        "proxy",
+        "manager"
+      ]
+    },
+    {
+      "id": "db-nginx",
+      "name": "nginx",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nginx",
+      "category": "Brand Logos",
+      "tags": [
+        "nginx"
+      ]
+    },
+    {
+      "id": "db-nicotine-plus",
+      "name": "nicotine plus",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nicotine-plus",
+      "category": "Brand Logos",
+      "tags": [
+        "nicotine",
+        "plus"
+      ]
+    },
+    {
+      "id": "db-nightscout-light",
+      "name": "nightscout light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nightscout-light",
+      "category": "Brand Logos",
+      "tags": [
+        "nightscout",
+        "light"
+      ]
+    },
+    {
+      "id": "db-nightscout",
+      "name": "nightscout",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nightscout",
+      "category": "Brand Logos",
+      "tags": [
+        "nightscout"
+      ]
+    },
+    {
+      "id": "db-nikku",
+      "name": "nikku",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nikku",
+      "category": "Brand Logos",
+      "tags": [
+        "nikku"
+      ]
+    },
+    {
+      "id": "db-nintendo-switch",
+      "name": "nintendo switch",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nintendo-switch",
+      "category": "Brand Logos",
+      "tags": [
+        "nintendo",
+        "switch"
+      ]
+    },
+    {
+      "id": "db-niri-wordmark-light",
+      "name": "niri wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "niri-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "niri",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-niri",
+      "name": "niri",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "niri",
+      "category": "Brand Logos",
+      "tags": [
+        "niri"
+      ]
+    },
+    {
+      "id": "db-nitter",
+      "name": "nitter",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nitter",
+      "category": "Brand Logos",
+      "tags": [
+        "nitter"
+      ]
+    },
+    {
+      "id": "db-nixos",
+      "name": "nixos",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nixos",
+      "category": "Brand Logos",
+      "tags": [
+        "nixos"
+      ]
+    },
+    {
+      "id": "db-nocodb",
+      "name": "nocodb",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nocodb",
+      "category": "Brand Logos",
+      "tags": [
+        "nocodb"
+      ]
+    },
+    {
+      "id": "db-node-red",
+      "name": "node red",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "node-red",
+      "category": "Brand Logos",
+      "tags": [
+        "node",
+        "red"
+      ]
+    },
+    {
+      "id": "db-nodebb",
+      "name": "nodebb",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nodebb",
+      "category": "Brand Logos",
+      "tags": [
+        "nodebb"
+      ]
+    },
+    {
+      "id": "db-nodecast-tv",
+      "name": "nodecast tv",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nodecast-tv",
+      "category": "Brand Logos",
+      "tags": [
+        "nodecast",
+        "tv"
+      ]
+    },
+    {
+      "id": "db-nodejs-alt",
+      "name": "nodejs alt",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nodejs-alt",
+      "category": "Brand Logos",
+      "tags": [
+        "nodejs",
+        "alt"
+      ]
+    },
+    {
+      "id": "db-nodejs",
+      "name": "nodejs",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nodejs",
+      "category": "Brand Logos",
+      "tags": [
+        "nodejs"
+      ]
+    },
+    {
+      "id": "db-noisedash",
+      "name": "noisedash",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "noisedash",
+      "category": "Brand Logos",
+      "tags": [
+        "noisedash"
+      ]
+    },
+    {
+      "id": "db-nomad",
+      "name": "nomad",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nomad",
+      "category": "Brand Logos",
+      "tags": [
+        "nomad"
+      ]
+    },
+    {
+      "id": "db-nomie",
+      "name": "nomie",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nomie",
+      "category": "Brand Logos",
+      "tags": [
+        "nomie"
+      ]
+    },
+    {
+      "id": "db-nordvpn",
+      "name": "nordvpn",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nordvpn",
+      "category": "Brand Logos",
+      "tags": [
+        "nordvpn"
+      ]
+    },
+    {
+      "id": "db-note-mark",
+      "name": "note mark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "note-mark",
+      "category": "Brand Logos",
+      "tags": [
+        "note",
+        "mark"
+      ]
+    },
+    {
+      "id": "db-notebook-lm-dark",
+      "name": "notebook lm dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "notebook-lm-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "notebook",
+        "lm",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-notebook-lm",
+      "name": "notebook lm",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "notebook-lm",
+      "category": "Brand Logos",
+      "tags": [
+        "notebook",
+        "lm"
+      ]
+    },
+    {
+      "id": "db-notediscovery",
+      "name": "notediscovery",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "notediscovery",
+      "category": "Brand Logos",
+      "tags": [
+        "notediscovery"
+      ]
+    },
+    {
+      "id": "db-notesnook-light",
+      "name": "notesnook light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "notesnook-light",
+      "category": "Brand Logos",
+      "tags": [
+        "notesnook",
+        "light"
+      ]
+    },
+    {
+      "id": "db-notesnook",
+      "name": "notesnook",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "notesnook",
+      "category": "Brand Logos",
+      "tags": [
+        "notesnook"
+      ]
+    },
+    {
+      "id": "db-notifiarr",
+      "name": "notifiarr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "notifiarr",
+      "category": "Brand Logos",
+      "tags": [
+        "notifiarr"
+      ]
+    },
+    {
+      "id": "db-notion-calendar",
+      "name": "notion calendar",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "notion-calendar",
+      "category": "Brand Logos",
+      "tags": [
+        "notion",
+        "calendar"
+      ]
+    },
+    {
+      "id": "db-notion-light",
+      "name": "notion light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "notion-light",
+      "category": "Brand Logos",
+      "tags": [
+        "notion",
+        "light"
+      ]
+    },
+    {
+      "id": "db-notion-mail",
+      "name": "notion mail",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "notion-mail",
+      "category": "Brand Logos",
+      "tags": [
+        "notion",
+        "mail"
+      ]
+    },
+    {
+      "id": "db-notion",
+      "name": "notion",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "notion",
+      "category": "Brand Logos",
+      "tags": [
+        "notion"
+      ]
+    },
+    {
+      "id": "db-novnc",
+      "name": "novnc",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "novnc",
+      "category": "Brand Logos",
+      "tags": [
+        "novnc"
+      ]
+    },
+    {
+      "id": "db-npm",
+      "name": "npm",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "npm",
+      "category": "Brand Logos",
+      "tags": [
+        "npm"
+      ]
+    },
+    {
+      "id": "db-nsg",
+      "name": "nsg",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nsg",
+      "category": "Brand Logos",
+      "tags": [
+        "nsg"
+      ]
+    },
+    {
+      "id": "db-ntfy",
+      "name": "ntfy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ntfy",
+      "category": "Brand Logos",
+      "tags": [
+        "ntfy"
+      ]
+    },
+    {
+      "id": "db-nu-nl",
+      "name": "nu nl",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nu-nl",
+      "category": "Brand Logos",
+      "tags": [
+        "nu",
+        "nl"
+      ]
+    },
+    {
+      "id": "db-nut-webgui",
+      "name": "nut webgui",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nut-webgui",
+      "category": "Brand Logos",
+      "tags": [
+        "nut",
+        "webgui"
+      ]
+    },
+    {
+      "id": "db-nut",
+      "name": "nut",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nut",
+      "category": "Brand Logos",
+      "tags": [
+        "nut"
+      ]
+    },
+    {
+      "id": "db-nutanix",
+      "name": "nutanix",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nutanix",
+      "category": "Brand Logos",
+      "tags": [
+        "nutanix"
+      ]
+    },
+    {
+      "id": "db-nvidia",
+      "name": "nvidia",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nvidia",
+      "category": "Brand Logos",
+      "tags": [
+        "nvidia"
+      ]
+    },
+    {
+      "id": "db-nzbdav",
+      "name": "nzbdav",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nzbdav",
+      "category": "Brand Logos",
+      "tags": [
+        "nzbdav"
+      ]
+    },
+    {
+      "id": "db-nzbget",
+      "name": "nzbget",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nzbget",
+      "category": "Brand Logos",
+      "tags": [
+        "nzbget"
+      ]
+    },
+    {
+      "id": "db-nzbhydra2-light",
+      "name": "nzbhydra2 light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nzbhydra2-light",
+      "category": "Brand Logos",
+      "tags": [
+        "nzbhydra2",
+        "light"
+      ]
+    },
+    {
+      "id": "db-nzbhydra2",
+      "name": "nzbhydra2",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "nzbhydra2",
+      "category": "Brand Logos",
+      "tags": [
+        "nzbhydra2"
+      ]
+    }
+  ]
+}

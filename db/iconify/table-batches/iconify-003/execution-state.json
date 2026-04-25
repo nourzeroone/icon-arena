@@ -1,0 +1,18 @@
+{
+  "chunkId": "iconify-003",
+  "dbName": "icon-arena-db",
+  "createdAt": "2026-04-21T13:07:55.025Z",
+  "updatedAt": "2026-04-21T13:08:38.626Z",
+  "status": "failed",
+  "completedSequences": [],
+  "lastCompletedSequence": 0,
+  "completedRows": 0,
+  "failure": {
+    "sequence": 1,
+    "table": "packages",
+    "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-003\\packages.sql",
+    "stdout": "\n ⛅️ wrangler 4.83.0\n───────────────────\nResource location: remote \n\n🌀 Executing on remote database icon-arena-db (ffe9d40a-533d-4fe3-bca4-d13c5ad41079):\n🌀 To execute on your local development database, remove the --remote flag from your wrangler command.\nNote: if the execution fails to complete, your DB will return to its original state and you can safely retry.\n├ Checking if file needs uploading\n│\n🌀 File already uploaded. Processing.\n\n",
+    "stderr": "\u001b[33m▲ \u001b[43;33m[\u001b[43;30mWARNING\u001b[43;33m]\u001b[0m \u001b[1m⚠️ This process may take some time, during which your D1 database will be unavailable to serve queries.\u001b[0m\n\n\n\u001b[31mX \u001b[41;31m[\u001b[41;97mERROR\u001b[41;31m]\u001b[0m \u001b[1mUNIQUE constraint failed: packages.key: SQLITE_CONSTRAINT (extended: SQLITE_CONSTRAINT_PRIMARYKEY)\u001b[0m\n\n\n🪵  Logs were written to \"C:\\Users\\NOUR\\AppData\\Roaming\\xdg.config\\.wrangler\\logs\\wrangler-2026-04-21_13-08-20_935.log\"\n",
+    "error": ""
+  }
+}

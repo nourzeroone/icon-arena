@@ -1,0 +1,76 @@
+{
+  "key": "2",
+  "version": "20260414_001",
+  "records": [
+    {
+      "id": "db-20i-dark",
+      "name": "20i dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "20i-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "20i",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-20i",
+      "name": "20i",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "20i",
+      "category": "Brand Logos",
+      "tags": [
+        "20i"
+      ]
+    },
+    {
+      "id": "db-2fauth-light",
+      "name": "2fauth light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "2fauth-light",
+      "category": "Brand Logos",
+      "tags": [
+        "2fauth",
+        "light"
+      ]
+    },
+    {
+      "id": "db-2fauth",
+      "name": "2fauth",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "2fauth",
+      "category": "Brand Logos",
+      "tags": [
+        "2fauth"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "key": "3",
+  "version": "20260414_001",
+  "records": [
+    {
+      "id": "db-3cx-light",
+      "name": "3cx light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "3cx-light",
+      "category": "Brand Logos",
+      "tags": [
+        "3cx",
+        "light"
+      ]
+    },
+    {
+      "id": "db-3cx",
+      "name": "3cx",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "3cx",
+      "category": "Brand Logos",
+      "tags": [
+        "3cx"
+      ]
+    }
+  ]
+}

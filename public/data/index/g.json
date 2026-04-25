@@ -1,0 +1,2229 @@
+{
+  "key": "g",
+  "version": "20260414_001",
+  "records": [
+    {
+      "id": "db-garage",
+      "name": "garage",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "garage",
+      "category": "Brand Logos",
+      "tags": [
+        "garage"
+      ]
+    },
+    {
+      "id": "db-garuda-linux",
+      "name": "garuda linux",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "garuda-linux",
+      "category": "Brand Logos",
+      "tags": [
+        "garuda",
+        "linux"
+      ]
+    },
+    {
+      "id": "db-gatsby",
+      "name": "gatsby",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gatsby",
+      "category": "Brand Logos",
+      "tags": [
+        "gatsby"
+      ]
+    },
+    {
+      "id": "db-gatus",
+      "name": "gatus",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gatus",
+      "category": "Brand Logos",
+      "tags": [
+        "gatus"
+      ]
+    },
+    {
+      "id": "db-gboard",
+      "name": "gboard",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gboard",
+      "category": "Brand Logos",
+      "tags": [
+        "gboard"
+      ]
+    },
+    {
+      "id": "db-geckoview",
+      "name": "geckoview",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "geckoview",
+      "category": "Brand Logos",
+      "tags": [
+        "geckoview"
+      ]
+    },
+    {
+      "id": "db-gentoo-linux",
+      "name": "gentoo linux",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gentoo-linux",
+      "category": "Brand Logos",
+      "tags": [
+        "gentoo",
+        "linux"
+      ]
+    },
+    {
+      "id": "db-genua",
+      "name": "genua",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "genua",
+      "category": "Brand Logos",
+      "tags": [
+        "genua"
+      ]
+    },
+    {
+      "id": "db-geo-guessr",
+      "name": "geo guessr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "geo-guessr",
+      "category": "Brand Logos",
+      "tags": [
+        "geo",
+        "guessr"
+      ]
+    },
+    {
+      "id": "db-gerbera",
+      "name": "gerbera",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gerbera",
+      "category": "Brand Logos",
+      "tags": [
+        "gerbera"
+      ]
+    },
+    {
+      "id": "db-gerrit",
+      "name": "gerrit",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gerrit",
+      "category": "Brand Logos",
+      "tags": [
+        "gerrit"
+      ]
+    },
+    {
+      "id": "db-get-iplayer",
+      "name": "get iplayer",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "get-iplayer",
+      "category": "Brand Logos",
+      "tags": [
+        "get",
+        "iplayer"
+      ]
+    },
+    {
+      "id": "db-ghostfolio",
+      "name": "ghostfolio",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ghostfolio",
+      "category": "Brand Logos",
+      "tags": [
+        "ghostfolio"
+      ]
+    },
+    {
+      "id": "db-ghostty",
+      "name": "ghostty",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ghostty",
+      "category": "Brand Logos",
+      "tags": [
+        "ghostty"
+      ]
+    },
+    {
+      "id": "db-gigaset",
+      "name": "gigaset",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gigaset",
+      "category": "Brand Logos",
+      "tags": [
+        "gigaset"
+      ]
+    },
+    {
+      "id": "db-gimp",
+      "name": "gimp",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gimp",
+      "category": "Brand Logos",
+      "tags": [
+        "gimp"
+      ]
+    },
+    {
+      "id": "db-git",
+      "name": "git",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "git",
+      "category": "Brand Logos",
+      "tags": [
+        "git"
+      ]
+    },
+    {
+      "id": "db-gitam-university",
+      "name": "gitam university",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gitam-university",
+      "category": "Brand Logos",
+      "tags": [
+        "gitam",
+        "university"
+      ]
+    },
+    {
+      "id": "db-gitbook",
+      "name": "gitbook",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gitbook",
+      "category": "Brand Logos",
+      "tags": [
+        "gitbook"
+      ]
+    },
+    {
+      "id": "db-gitea",
+      "name": "gitea",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gitea",
+      "category": "Brand Logos",
+      "tags": [
+        "gitea"
+      ]
+    },
+    {
+      "id": "db-gitee",
+      "name": "gitee",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gitee",
+      "category": "Brand Logos",
+      "tags": [
+        "gitee"
+      ]
+    },
+    {
+      "id": "db-github-copilot-dark",
+      "name": "github copilot dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "github-copilot-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "github",
+        "copilot",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-github-copilot",
+      "name": "github copilot",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "github-copilot",
+      "category": "Brand Logos",
+      "tags": [
+        "github",
+        "copilot"
+      ]
+    },
+    {
+      "id": "db-github-light",
+      "name": "github light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "github-light",
+      "category": "Brand Logos",
+      "tags": [
+        "github",
+        "light"
+      ]
+    },
+    {
+      "id": "db-github",
+      "name": "github",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "github",
+      "category": "Brand Logos",
+      "tags": [
+        "github"
+      ]
+    },
+    {
+      "id": "db-gitlab",
+      "name": "gitlab",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gitlab",
+      "category": "Brand Logos",
+      "tags": [
+        "gitlab"
+      ]
+    },
+    {
+      "id": "db-gitsign",
+      "name": "gitsign",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gitsign",
+      "category": "Brand Logos",
+      "tags": [
+        "gitsign"
+      ]
+    },
+    {
+      "id": "db-gladys-assistant",
+      "name": "gladys assistant",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gladys-assistant",
+      "category": "Brand Logos",
+      "tags": [
+        "gladys",
+        "assistant"
+      ]
+    },
+    {
+      "id": "db-glance",
+      "name": "glance",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "glance",
+      "category": "Brand Logos",
+      "tags": [
+        "glance"
+      ]
+    },
+    {
+      "id": "db-glances-light",
+      "name": "glances light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "glances-light",
+      "category": "Brand Logos",
+      "tags": [
+        "glances",
+        "light"
+      ]
+    },
+    {
+      "id": "db-glances",
+      "name": "glances",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "glances",
+      "category": "Brand Logos",
+      "tags": [
+        "glances"
+      ]
+    },
+    {
+      "id": "db-glinet-dark",
+      "name": "glinet dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "glinet-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "glinet",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-glinet",
+      "name": "glinet",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "glinet",
+      "category": "Brand Logos",
+      "tags": [
+        "glinet"
+      ]
+    },
+    {
+      "id": "db-glitchtip",
+      "name": "glitchtip",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "glitchtip",
+      "category": "Brand Logos",
+      "tags": [
+        "glitchtip"
+      ]
+    },
+    {
+      "id": "db-glpi",
+      "name": "glpi",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "glpi",
+      "category": "Brand Logos",
+      "tags": [
+        "glpi"
+      ]
+    },
+    {
+      "id": "db-gluetun",
+      "name": "gluetun",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gluetun",
+      "category": "Brand Logos",
+      "tags": [
+        "gluetun"
+      ]
+    },
+    {
+      "id": "db-gmail",
+      "name": "gmail",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gmail",
+      "category": "Brand Logos",
+      "tags": [
+        "gmail"
+      ]
+    },
+    {
+      "id": "db-gnu-guix",
+      "name": "gnu guix",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gnu-guix",
+      "category": "Brand Logos",
+      "tags": [
+        "gnu",
+        "guix"
+      ]
+    },
+    {
+      "id": "db-go",
+      "name": "go",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "go",
+      "category": "Brand Logos",
+      "tags": [
+        "go"
+      ]
+    },
+    {
+      "id": "db-goaccess-light",
+      "name": "goaccess light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "goaccess-light",
+      "category": "Brand Logos",
+      "tags": [
+        "goaccess",
+        "light"
+      ]
+    },
+    {
+      "id": "db-goaccess",
+      "name": "goaccess",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "goaccess",
+      "category": "Brand Logos",
+      "tags": [
+        "goaccess"
+      ]
+    },
+    {
+      "id": "db-gocd",
+      "name": "gocd",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gocd",
+      "category": "Brand Logos",
+      "tags": [
+        "gocd"
+      ]
+    },
+    {
+      "id": "db-godaddy-alt",
+      "name": "godaddy alt",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "godaddy-alt",
+      "category": "Brand Logos",
+      "tags": [
+        "godaddy",
+        "alt"
+      ]
+    },
+    {
+      "id": "db-godaddy",
+      "name": "godaddy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "godaddy",
+      "category": "Brand Logos",
+      "tags": [
+        "godaddy"
+      ]
+    },
+    {
+      "id": "db-godot",
+      "name": "godot",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "godot",
+      "category": "Brand Logos",
+      "tags": [
+        "godot"
+      ]
+    },
+    {
+      "id": "db-goldilocks",
+      "name": "goldilocks",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "goldilocks",
+      "category": "Brand Logos",
+      "tags": [
+        "goldilocks"
+      ]
+    },
+    {
+      "id": "db-golink-dark",
+      "name": "golink dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "golink-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "golink",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-golink",
+      "name": "golink",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "golink",
+      "category": "Brand Logos",
+      "tags": [
+        "golink"
+      ]
+    },
+    {
+      "id": "db-gollum",
+      "name": "gollum",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gollum",
+      "category": "Brand Logos",
+      "tags": [
+        "gollum"
+      ]
+    },
+    {
+      "id": "db-gomft",
+      "name": "gomft",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gomft",
+      "category": "Brand Logos",
+      "tags": [
+        "gomft"
+      ]
+    },
+    {
+      "id": "db-gonic",
+      "name": "gonic",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gonic",
+      "category": "Brand Logos",
+      "tags": [
+        "gonic"
+      ]
+    },
+    {
+      "id": "db-goodreads",
+      "name": "goodreads",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "goodreads",
+      "category": "Brand Logos",
+      "tags": [
+        "goodreads"
+      ]
+    },
+    {
+      "id": "db-google-admin",
+      "name": "google admin",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-admin",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "admin"
+      ]
+    },
+    {
+      "id": "db-google-admob",
+      "name": "google admob",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-admob",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "admob"
+      ]
+    },
+    {
+      "id": "db-google-alerts",
+      "name": "google alerts",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-alerts",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "alerts"
+      ]
+    },
+    {
+      "id": "db-google-analytics",
+      "name": "google analytics",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-analytics",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "analytics"
+      ]
+    },
+    {
+      "id": "db-google-assistant",
+      "name": "google assistant",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-assistant",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "assistant"
+      ]
+    },
+    {
+      "id": "db-google-calendar",
+      "name": "google calendar",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-calendar",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "calendar"
+      ]
+    },
+    {
+      "id": "db-google-chat",
+      "name": "google chat",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-chat",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "chat"
+      ]
+    },
+    {
+      "id": "db-google-chrome",
+      "name": "google chrome",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-chrome",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "chrome"
+      ]
+    },
+    {
+      "id": "db-google-classroom",
+      "name": "google classroom",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-classroom",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "classroom"
+      ]
+    },
+    {
+      "id": "db-google-cloud-platform",
+      "name": "google cloud platform",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-cloud-platform",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "cloud",
+        "platform"
+      ]
+    },
+    {
+      "id": "db-google-cloud-print",
+      "name": "google cloud print",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-cloud-print",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "cloud",
+        "print"
+      ]
+    },
+    {
+      "id": "db-google-colab",
+      "name": "google colab",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-colab",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "colab"
+      ]
+    },
+    {
+      "id": "db-google-compute-engine",
+      "name": "google compute engine",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-compute-engine",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "compute",
+        "engine"
+      ]
+    },
+    {
+      "id": "db-google-contacts",
+      "name": "google contacts",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-contacts",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "contacts"
+      ]
+    },
+    {
+      "id": "db-google-docs",
+      "name": "google docs",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-docs",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "docs"
+      ]
+    },
+    {
+      "id": "db-google-domains",
+      "name": "google domains",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-domains",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "domains"
+      ]
+    },
+    {
+      "id": "db-google-drive",
+      "name": "google drive",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-drive",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "drive"
+      ]
+    },
+    {
+      "id": "db-google-earth",
+      "name": "google earth",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-earth",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "earth"
+      ]
+    },
+    {
+      "id": "db-google-fi",
+      "name": "google fi",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-fi",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "fi"
+      ]
+    },
+    {
+      "id": "db-google-fit",
+      "name": "google fit",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-fit",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "fit"
+      ]
+    },
+    {
+      "id": "db-google-fonts",
+      "name": "google fonts",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-fonts",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "fonts"
+      ]
+    },
+    {
+      "id": "db-google-forms",
+      "name": "google forms",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-forms",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "forms"
+      ]
+    },
+    {
+      "id": "db-google-gemini",
+      "name": "google gemini",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-gemini",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "gemini"
+      ]
+    },
+    {
+      "id": "db-google-home",
+      "name": "google home",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-home",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "home"
+      ]
+    },
+    {
+      "id": "db-google-jules",
+      "name": "google jules",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-jules",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "jules"
+      ]
+    },
+    {
+      "id": "db-google-keep",
+      "name": "google keep",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-keep",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "keep"
+      ]
+    },
+    {
+      "id": "db-google-lens",
+      "name": "google lens",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-lens",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "lens"
+      ]
+    },
+    {
+      "id": "db-google-maps",
+      "name": "google maps",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-maps",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "maps"
+      ]
+    },
+    {
+      "id": "db-google-meet",
+      "name": "google meet",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-meet",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "meet"
+      ]
+    },
+    {
+      "id": "db-google-messages",
+      "name": "google messages",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-messages",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "messages"
+      ]
+    },
+    {
+      "id": "db-google-news",
+      "name": "google news",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-news",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "news"
+      ]
+    },
+    {
+      "id": "db-google-one",
+      "name": "google one",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-one",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "one"
+      ]
+    },
+    {
+      "id": "db-google-pay",
+      "name": "google pay",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-pay",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "pay"
+      ]
+    },
+    {
+      "id": "db-google-photos",
+      "name": "google photos",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-photos",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "photos"
+      ]
+    },
+    {
+      "id": "db-google-play-books",
+      "name": "google play books",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-play-books",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "play",
+        "books"
+      ]
+    },
+    {
+      "id": "db-google-play-games",
+      "name": "google play games",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-play-games",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "play",
+        "games"
+      ]
+    },
+    {
+      "id": "db-google-play",
+      "name": "google play",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-play",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "play"
+      ]
+    },
+    {
+      "id": "db-google-podcasts",
+      "name": "google podcasts",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-podcasts",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "podcasts"
+      ]
+    },
+    {
+      "id": "db-google-scholar",
+      "name": "google scholar",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-scholar",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "scholar"
+      ]
+    },
+    {
+      "id": "db-google-search-console",
+      "name": "google search console",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-search-console",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "search",
+        "console"
+      ]
+    },
+    {
+      "id": "db-google-sheets",
+      "name": "google sheets",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-sheets",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "sheets"
+      ]
+    },
+    {
+      "id": "db-google-shopping",
+      "name": "google shopping",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-shopping",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "shopping"
+      ]
+    },
+    {
+      "id": "db-google-sites",
+      "name": "google sites",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-sites",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "sites"
+      ]
+    },
+    {
+      "id": "db-google-slides",
+      "name": "google slides",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-slides",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "slides"
+      ]
+    },
+    {
+      "id": "db-google-street-view",
+      "name": "google street view",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-street-view",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "street",
+        "view"
+      ]
+    },
+    {
+      "id": "db-google-tag-manager",
+      "name": "google tag manager",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-tag-manager",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "tag",
+        "manager"
+      ]
+    },
+    {
+      "id": "db-google-tasks",
+      "name": "google tasks",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-tasks",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "tasks"
+      ]
+    },
+    {
+      "id": "db-google-translate",
+      "name": "google translate",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-translate",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "translate"
+      ]
+    },
+    {
+      "id": "db-google-tv",
+      "name": "google tv",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-tv",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "tv"
+      ]
+    },
+    {
+      "id": "db-google-voice",
+      "name": "google voice",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-voice",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "voice"
+      ]
+    },
+    {
+      "id": "db-google-wallet",
+      "name": "google wallet",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-wallet",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "wallet"
+      ]
+    },
+    {
+      "id": "db-google-wifi",
+      "name": "google wifi",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google-wifi",
+      "category": "Brand Logos",
+      "tags": [
+        "google",
+        "wifi"
+      ]
+    },
+    {
+      "id": "db-google",
+      "name": "google",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "google",
+      "category": "Brand Logos",
+      "tags": [
+        "google"
+      ]
+    },
+    {
+      "id": "db-gopeed",
+      "name": "gopeed",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gopeed",
+      "category": "Brand Logos",
+      "tags": [
+        "gopeed"
+      ]
+    },
+    {
+      "id": "db-gose",
+      "name": "gose",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gose",
+      "category": "Brand Logos",
+      "tags": [
+        "gose"
+      ]
+    },
+    {
+      "id": "db-gotify",
+      "name": "gotify",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gotify",
+      "category": "Brand Logos",
+      "tags": [
+        "gotify"
+      ]
+    },
+    {
+      "id": "db-gotosocial",
+      "name": "gotosocial",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gotosocial",
+      "category": "Brand Logos",
+      "tags": [
+        "gotosocial"
+      ]
+    },
+    {
+      "id": "db-gpt4free",
+      "name": "gpt4free",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gpt4free",
+      "category": "Brand Logos",
+      "tags": [
+        "gpt4free"
+      ]
+    },
+    {
+      "id": "db-grafana",
+      "name": "grafana",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "grafana",
+      "category": "Brand Logos",
+      "tags": [
+        "grafana"
+      ]
+    },
+    {
+      "id": "db-gramps-web",
+      "name": "gramps web",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gramps-web",
+      "category": "Brand Logos",
+      "tags": [
+        "gramps",
+        "web"
+      ]
+    },
+    {
+      "id": "db-gramps",
+      "name": "gramps",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "gramps",
+      "category": "Brand Logos",
+      "tags": [
+        "gramps"
+      ]
+    },
+    {
+      "id": "db-grandstream",
+      "name": "grandstream",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "grandstream",
+      "category": "Brand Logos",
+      "tags": [
+        "grandstream"
+      ]
+    },
+    {
+      "id": "db-grav-light",
+      "name": "grav light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "grav-light",
+      "category": "Brand Logos",
+      "tags": [
+        "grav",
+        "light"
+      ]
+    },
+    {
+      "id": "db-grav",
+      "name": "grav",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "grav",
+      "category": "Brand Logos",
+      "tags": [
+        "grav"
+      ]
+    },
+    {
+      "id": "db-graylog",
+      "name": "graylog",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "graylog",
+      "category": "Brand Logos",
+      "tags": [
+        "graylog"
+      ]
+    },
+    {
+      "id": "db-greenbone-light",
+      "name": "greenbone light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "greenbone-light",
+      "category": "Brand Logos",
+      "tags": [
+        "greenbone",
+        "light"
+      ]
+    },
+    {
+      "id": "db-greenbone",
+      "name": "greenbone",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "greenbone",
+      "category": "Brand Logos",
+      "tags": [
+        "greenbone"
+      ]
+    },
+    {
+      "id": "db-grimoire",
+      "name": "grimoire",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "grimoire",
+      "category": "Brand Logos",
+      "tags": [
+        "grimoire"
+      ]
+    },
+    {
+      "id": "db-grist",
+      "name": "grist",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "grist",
+      "category": "Brand Logos",
+      "tags": [
+        "grist"
+      ]
+    },
+    {
+      "id": "db-grocy",
+      "name": "grocy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "grocy",
+      "category": "Brand Logos",
+      "tags": [
+        "grocy"
+      ]
+    },
+    {
+      "id": "db-grok-dark",
+      "name": "grok dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "grok-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "grok",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-grok",
+      "name": "grok",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "grok",
+      "category": "Brand Logos",
+      "tags": [
+        "grok"
+      ]
+    },
+    {
+      "id": "db-guacamole-light",
+      "name": "guacamole light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "guacamole-light",
+      "category": "Brand Logos",
+      "tags": [
+        "guacamole",
+        "light"
+      ]
+    },
+    {
+      "id": "db-guacamole",
+      "name": "guacamole",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "guacamole",
+      "category": "Brand Logos",
+      "tags": [
+        "guacamole"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1088 @@
+{
+  "key": "v",
+  "version": "20260414_001",
+  "records": [
+    {
+      "id": "db-valetudo",
+      "name": "valetudo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "valetudo",
+      "category": "Brand Logos",
+      "tags": [
+        "valetudo"
+      ]
+    },
+    {
+      "id": "db-valkey",
+      "name": "valkey",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "valkey",
+      "category": "Brand Logos",
+      "tags": [
+        "valkey"
+      ]
+    },
+    {
+      "id": "db-vault-light",
+      "name": "vault light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vault-light",
+      "category": "Brand Logos",
+      "tags": [
+        "vault",
+        "light"
+      ]
+    },
+    {
+      "id": "db-vault",
+      "name": "vault",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vault",
+      "category": "Brand Logos",
+      "tags": [
+        "vault"
+      ]
+    },
+    {
+      "id": "db-vaultwarden-light",
+      "name": "vaultwarden light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vaultwarden-light",
+      "category": "Brand Logos",
+      "tags": [
+        "vaultwarden",
+        "light"
+      ]
+    },
+    {
+      "id": "db-vaultwarden",
+      "name": "vaultwarden",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vaultwarden",
+      "category": "Brand Logos",
+      "tags": [
+        "vaultwarden"
+      ]
+    },
+    {
+      "id": "db-vector",
+      "name": "vector",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vector",
+      "category": "Brand Logos",
+      "tags": [
+        "vector"
+      ]
+    },
+    {
+      "id": "db-veeam",
+      "name": "veeam",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "veeam",
+      "category": "Brand Logos",
+      "tags": [
+        "veeam"
+      ]
+    },
+    {
+      "id": "db-vera-crypt",
+      "name": "vera crypt",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vera-crypt",
+      "category": "Brand Logos",
+      "tags": [
+        "vera",
+        "crypt"
+      ]
+    },
+    {
+      "id": "db-vercel-light",
+      "name": "vercel light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vercel-light",
+      "category": "Brand Logos",
+      "tags": [
+        "vercel",
+        "light"
+      ]
+    },
+    {
+      "id": "db-vercel",
+      "name": "vercel",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vercel",
+      "category": "Brand Logos",
+      "tags": [
+        "vercel"
+      ]
+    },
+    {
+      "id": "db-verdaccio-dark",
+      "name": "verdaccio dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "verdaccio-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "verdaccio",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-verdaccio",
+      "name": "verdaccio",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "verdaccio",
+      "category": "Brand Logos",
+      "tags": [
+        "verdaccio"
+      ]
+    },
+    {
+      "id": "db-verizon",
+      "name": "verizon",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "verizon",
+      "category": "Brand Logos",
+      "tags": [
+        "verizon"
+      ]
+    },
+    {
+      "id": "db-verriflo",
+      "name": "verriflo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "verriflo",
+      "category": "Brand Logos",
+      "tags": [
+        "verriflo"
+      ]
+    },
+    {
+      "id": "db-vertiv-dark",
+      "name": "vertiv dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vertiv-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "vertiv",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-vertiv",
+      "name": "vertiv",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vertiv",
+      "category": "Brand Logos",
+      "tags": [
+        "vertiv"
+      ]
+    },
+    {
+      "id": "db-vi",
+      "name": "vi",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vi",
+      "category": "Brand Logos",
+      "tags": [
+        "vi"
+      ]
+    },
+    {
+      "id": "db-viber",
+      "name": "viber",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "viber",
+      "category": "Brand Logos",
+      "tags": [
+        "viber"
+      ]
+    },
+    {
+      "id": "db-victorialogs",
+      "name": "victorialogs",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "victorialogs",
+      "category": "Brand Logos",
+      "tags": [
+        "victorialogs"
+      ]
+    },
+    {
+      "id": "db-victoriametrics-light",
+      "name": "victoriametrics light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "victoriametrics-light",
+      "category": "Brand Logos",
+      "tags": [
+        "victoriametrics",
+        "light"
+      ]
+    },
+    {
+      "id": "db-victoriametrics",
+      "name": "victoriametrics",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "victoriametrics",
+      "category": "Brand Logos",
+      "tags": [
+        "victoriametrics"
+      ]
+    },
+    {
+      "id": "db-victron-energy",
+      "name": "victron energy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "victron-energy",
+      "category": "Brand Logos",
+      "tags": [
+        "victron",
+        "energy"
+      ]
+    },
+    {
+      "id": "db-vidzy",
+      "name": "vidzy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vidzy",
+      "category": "Brand Logos",
+      "tags": [
+        "vidzy"
+      ]
+    },
+    {
+      "id": "db-viewtube",
+      "name": "viewtube",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "viewtube",
+      "category": "Brand Logos",
+      "tags": [
+        "viewtube"
+      ]
+    },
+    {
+      "id": "db-vikunja",
+      "name": "vikunja",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vikunja",
+      "category": "Brand Logos",
+      "tags": [
+        "vikunja"
+      ]
+    },
+    {
+      "id": "db-vinchin-backup",
+      "name": "vinchin backup",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vinchin-backup",
+      "category": "Brand Logos",
+      "tags": [
+        "vinchin",
+        "backup"
+      ]
+    },
+    {
+      "id": "db-virgin-media",
+      "name": "virgin media",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "virgin-media",
+      "category": "Brand Logos",
+      "tags": [
+        "virgin",
+        "media"
+      ]
+    },
+    {
+      "id": "db-virtualbox",
+      "name": "virtualbox",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "virtualbox",
+      "category": "Brand Logos",
+      "tags": [
+        "virtualbox"
+      ]
+    },
+    {
+      "id": "db-virtualmin",
+      "name": "virtualmin",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "virtualmin",
+      "category": "Brand Logos",
+      "tags": [
+        "virtualmin"
+      ]
+    },
+    {
+      "id": "db-virustotal-dark",
+      "name": "virustotal dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "virustotal-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "virustotal",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-virustotal-light",
+      "name": "virustotal light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "virustotal-light",
+      "category": "Brand Logos",
+      "tags": [
+        "virustotal",
+        "light"
+      ]
+    },
+    {
+      "id": "db-virustotal-wordmark-dark",
+      "name": "virustotal wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "virustotal-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "virustotal",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-virustotal-wordmark-light",
+      "name": "virustotal wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "virustotal-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "virustotal",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-virustotal",
+      "name": "virustotal",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "virustotal",
+      "category": "Brand Logos",
+      "tags": [
+        "virustotal"
+      ]
+    },
+    {
+      "id": "db-viseron-light",
+      "name": "viseron light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "viseron-light",
+      "category": "Brand Logos",
+      "tags": [
+        "viseron",
+        "light"
+      ]
+    },
+    {
+      "id": "db-viseron",
+      "name": "viseron",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "viseron",
+      "category": "Brand Logos",
+      "tags": [
+        "viseron"
+      ]
+    },
+    {
+      "id": "db-visual-studio-code",
+      "name": "visual studio code",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "visual-studio-code",
+      "category": "Brand Logos",
+      "tags": [
+        "visual",
+        "studio",
+        "code"
+      ]
+    },
+    {
+      "id": "db-vitalpbx",
+      "name": "vitalpbx",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vitalpbx",
+      "category": "Brand Logos",
+      "tags": [
+        "vitalpbx"
+      ]
+    },
+    {
+      "id": "db-vite",
+      "name": "vite",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vite",
+      "category": "Brand Logos",
+      "tags": [
+        "vite"
+      ]
+    },
+    {
+      "id": "db-vitest",
+      "name": "vitest",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vitest",
+      "category": "Brand Logos",
+      "tags": [
+        "vitest"
+      ]
+    },
+    {
+      "id": "db-vito-deploy",
+      "name": "vito deploy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vito-deploy",
+      "category": "Brand Logos",
+      "tags": [
+        "vito",
+        "deploy"
+      ]
+    },
+    {
+      "id": "db-vivaldi",
+      "name": "vivaldi",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vivaldi",
+      "category": "Brand Logos",
+      "tags": [
+        "vivaldi"
+      ]
+    },
+    {
+      "id": "db-vmware-esxi",
+      "name": "vmware esxi",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vmware-esxi",
+      "category": "Brand Logos",
+      "tags": [
+        "vmware",
+        "esxi"
+      ]
+    },
+    {
+      "id": "db-vmware-workstation",
+      "name": "vmware workstation",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vmware-workstation",
+      "category": "Brand Logos",
+      "tags": [
+        "vmware",
+        "workstation"
+      ]
+    },
+    {
+      "id": "db-vmware",
+      "name": "vmware",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vmware",
+      "category": "Brand Logos",
+      "tags": [
+        "vmware"
+      ]
+    },
+    {
+      "id": "db-vn-stat",
+      "name": "vn stat",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vn-stat",
+      "category": "Brand Logos",
+      "tags": [
+        "vn",
+        "stat"
+      ]
+    },
+    {
+      "id": "db-vodafone",
+      "name": "vodafone",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vodafone",
+      "category": "Brand Logos",
+      "tags": [
+        "vodafone"
+      ]
+    },
+    {
+      "id": "db-void-linux",
+      "name": "void linux",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "void-linux",
+      "category": "Brand Logos",
+      "tags": [
+        "void",
+        "linux"
+      ]
+    },
+    {
+      "id": "db-voilib",
+      "name": "voilib",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "voilib",
+      "category": "Brand Logos",
+      "tags": [
+        "voilib"
+      ]
+    },
+    {
+      "id": "db-voip-ms",
+      "name": "voip ms",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "voip-ms",
+      "category": "Brand Logos",
+      "tags": [
+        "voip",
+        "ms"
+      ]
+    },
+    {
+      "id": "db-voltaserve-light",
+      "name": "voltaserve light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "voltaserve-light",
+      "category": "Brand Logos",
+      "tags": [
+        "voltaserve",
+        "light"
+      ]
+    },
+    {
+      "id": "db-voltaserve",
+      "name": "voltaserve",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "voltaserve",
+      "category": "Brand Logos",
+      "tags": [
+        "voltaserve"
+      ]
+    },
+    {
+      "id": "db-volumio-light",
+      "name": "volumio light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "volumio-light",
+      "category": "Brand Logos",
+      "tags": [
+        "volumio",
+        "light"
+      ]
+    },
+    {
+      "id": "db-volumio",
+      "name": "volumio",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "volumio",
+      "category": "Brand Logos",
+      "tags": [
+        "volumio"
+      ]
+    },
+    {
+      "id": "db-voron",
+      "name": "voron",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "voron",
+      "category": "Brand Logos",
+      "tags": [
+        "voron"
+      ]
+    },
+    {
+      "id": "db-vouchervault",
+      "name": "vouchervault",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vouchervault",
+      "category": "Brand Logos",
+      "tags": [
+        "vouchervault"
+      ]
+    },
+    {
+      "id": "db-vscode",
+      "name": "vscode",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vscode",
+      "category": "Brand Logos",
+      "tags": [
+        "vscode"
+      ]
+    },
+    {
+      "id": "db-vtvgo",
+      "name": "vtvgo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vtvgo",
+      "category": "Brand Logos",
+      "tags": [
+        "vtvgo"
+      ]
+    },
+    {
+      "id": "db-vue-js",
+      "name": "vue js",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vue-js",
+      "category": "Brand Logos",
+      "tags": [
+        "vue",
+        "js"
+      ]
+    },
+    {
+      "id": "db-vuetorrent",
+      "name": "vuetorrent",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vuetorrent",
+      "category": "Brand Logos",
+      "tags": [
+        "vuetorrent"
+      ]
+    },
+    {
+      "id": "db-vultr",
+      "name": "vultr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "vultr",
+      "category": "Brand Logos",
+      "tags": [
+        "vultr"
+      ]
+    }
+  ]
+}

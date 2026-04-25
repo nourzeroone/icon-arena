@@ -1,0 +1,783 @@
+{
+  "version": "2026-04-23",
+  "generatedAt": "2026-04-23T01:15:25.809Z",
+  "source": {
+    "icons": 211392,
+    "facetDefinitions": 11,
+    "iconFacets": 2769389,
+    "mode": "precomputed"
+  },
+  "heroQuickLinks": [
+    {
+      "key": "browse-topics",
+      "label": "Browse Topics",
+      "description": "Explore common icon use cases",
+      "target": {
+        "type": "homepage-section",
+        "value": "popularTopics"
+      }
+    },
+    {
+      "key": "browse-styles",
+      "label": "Browse Styles",
+      "description": "Compare icon looks and visual families",
+      "target": {
+        "type": "homepage-section",
+        "value": "styles"
+      }
+    },
+    {
+      "key": "browse-collections",
+      "label": "Browse Collections",
+      "description": "Jump into major icon libraries",
+      "target": {
+        "type": "homepage-section",
+        "value": "collections"
+      }
+    },
+    {
+      "key": "explore-interface-icons",
+      "label": "Explore Interface Icons",
+      "description": "Start with the largest icon category",
+      "target": {
+        "type": "facet",
+        "facetKey": "category",
+        "facetValue": "UI Actions"
+      }
+    }
+  ],
+  "popularTopics": [
+    {
+      "key": "arrows-and-navigation",
+      "label": "Arrows & Navigation",
+      "description": "Direction, movement, and navigation cues",
+      "iconCount": 8630,
+      "previewIconIds": [
+        "bootstrap-arrow-90deg-down",
+        "bootstrap-arrow-90deg-left",
+        "bootstrap-arrow-90deg-right",
+        "bootstrap-arrow-90deg-up"
+      ],
+      "routing": {
+        "type": "topic",
+        "value": "arrows-and-navigation"
+      },
+      "sourceSignals": [
+        {
+          "facetKey": "tag",
+          "seedValues": [
+            "Arrow",
+            "Arrows",
+            "Navigation"
+          ]
+        },
+        {
+          "facetKey": "collection_category",
+          "seedValues": [
+            "Arrows",
+            "Navigation"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "files-and-folders",
+      "label": "Files & Folders",
+      "description": "Documents, folders, uploads, and storage",
+      "iconCount": 6658,
+      "previewIconIds": [
+        "bootstrap-file",
+        "bootstrap-file-arrow-down",
+        "bootstrap-file-arrow-down-fill",
+        "bootstrap-file-arrow-up"
+      ],
+      "routing": {
+        "type": "topic",
+        "value": "files-and-folders"
+      },
+      "sourceSignals": [
+        {
+          "facetKey": "tag",
+          "seedValues": [
+            "File",
+            "Files",
+            "Folder",
+            "Folders"
+          ]
+        },
+        {
+          "facetKey": "collection_category",
+          "seedValues": [
+            "File"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "travel-and-maps",
+      "label": "Travel & Maps",
+      "description": "Travel, transport, and location browsing",
+      "iconCount": 5794,
+      "previewIconIds": [
+        "bootstrap-map",
+        "bootstrap-map-fill",
+        "bootstrap-pin-map",
+        "bootstrap-pin-map-fill"
+      ],
+      "routing": {
+        "type": "topic",
+        "value": "travel-and-maps"
+      },
+      "sourceSignals": [
+        {
+          "facetKey": "tag",
+          "seedValues": [
+            "Travel",
+            "Transit",
+            "Maps",
+            "Map"
+          ]
+        },
+        {
+          "facetKey": "collection_category",
+          "seedValues": [
+            "Travel",
+            "Transit",
+            "Maps"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "people-and-profiles",
+      "label": "People & Profiles",
+      "description": "Users, profiles, and human-related symbols",
+      "iconCount": 5620,
+      "previewIconIds": [
+        "bootstrap-file-earmark-person",
+        "bootstrap-file-earmark-person-fill",
+        "bootstrap-file-person",
+        "bootstrap-file-person-fill"
+      ],
+      "routing": {
+        "type": "topic",
+        "value": "people-and-profiles"
+      },
+      "sourceSignals": [
+        {
+          "facetKey": "tag",
+          "seedValues": [
+            "Person",
+            "People",
+            "User",
+            "Users",
+            "Profile"
+          ]
+        },
+        {
+          "facetKey": "collection_category",
+          "seedValues": [
+            "People",
+            "Person",
+            "User",
+            "Users"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "messaging",
+      "label": "Messaging",
+      "description": "Chat, mail, notifications, and communication",
+      "iconCount": 4848,
+      "previewIconIds": [
+        "bootstrap-chat",
+        "bootstrap-chat-dots",
+        "bootstrap-chat-dots-fill",
+        "bootstrap-chat-fill"
+      ],
+      "routing": {
+        "type": "topic",
+        "value": "messaging"
+      },
+      "sourceSignals": [
+        {
+          "facetKey": "tag",
+          "seedValues": [
+            "Chat",
+            "Mail",
+            "Message",
+            "Notification",
+            "Email"
+          ]
+        },
+        {
+          "facetKey": "collection_category",
+          "seedValues": [
+            "Communicate"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "social",
+      "label": "Social",
+      "description": "Social channels, networks, and sharing flows",
+      "iconCount": 4336,
+      "previewIconIds": [
+        "db-bale",
+        "db-bibliogram",
+        "db-calckey",
+        "db-cinny"
+      ],
+      "routing": {
+        "type": "topic",
+        "value": "social"
+      },
+      "sourceSignals": [
+        {
+          "facetKey": "tag",
+          "seedValues": [
+            "Social",
+            "Social Media"
+          ]
+        },
+        {
+          "facetKey": "collection_category",
+          "seedValues": [
+            "Social"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "editing",
+      "label": "Editing",
+      "description": "Edit, crop, draw, and create actions",
+      "iconCount": 3949,
+      "previewIconIds": [
+        "bootstrap-crop",
+        "bootstrap-pencil",
+        "bootstrap-pencil-fill",
+        "bootstrap-pencil-square"
+      ],
+      "routing": {
+        "type": "topic",
+        "value": "editing"
+      },
+      "sourceSignals": [
+        {
+          "facetKey": "tag",
+          "seedValues": [
+            "Edit",
+            "Editing",
+            "Editor",
+            "Crop",
+            "Pencil"
+          ]
+        },
+        {
+          "facetKey": "collection_category",
+          "seedValues": [
+            "Edit",
+            "Editing"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "security",
+      "label": "Security",
+      "description": "Locks, shields, privacy, and protection",
+      "iconCount": 2636,
+      "previewIconIds": [
+        "bootstrap-building-fill-lock",
+        "bootstrap-building-lock",
+        "bootstrap-database-fill-lock",
+        "bootstrap-database-lock"
+      ],
+      "routing": {
+        "type": "topic",
+        "value": "security"
+      },
+      "sourceSignals": [
+        {
+          "facetKey": "tag",
+          "seedValues": [
+            "Lock",
+            "Shield",
+            "Security",
+            "Password"
+          ]
+        },
+        {
+          "facetKey": "collection_category",
+          "seedValues": [
+            "Security"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "business-and-finance",
+      "label": "Business & Finance",
+      "description": "Business, money, and finance workflows",
+      "iconCount": 2507,
+      "previewIconIds": [
+        "bootstrap-credit-card",
+        "bootstrap-credit-card-2-back",
+        "bootstrap-credit-card-2-back-fill",
+        "bootstrap-credit-card-2-front"
+      ],
+      "routing": {
+        "type": "topic",
+        "value": "business-and-finance"
+      },
+      "sourceSignals": [
+        {
+          "facetKey": "tag",
+          "seedValues": [
+            "Business",
+            "Finance",
+            "Credit",
+            "Credit Card"
+          ]
+        },
+        {
+          "facetKey": "collection_category",
+          "seedValues": [
+            "Business",
+            "Finance"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "weather",
+      "label": "Weather",
+      "description": "Climate, sky, and forecast-related icons",
+      "iconCount": 2506,
+      "previewIconIds": [
+        "bootstrap-cloud",
+        "bootstrap-cloud-arrow-down",
+        "bootstrap-cloud-arrow-down-fill",
+        "bootstrap-cloud-arrow-up"
+      ],
+      "routing": {
+        "type": "topic",
+        "value": "weather"
+      },
+      "sourceSignals": [
+        {
+          "facetKey": "tag",
+          "seedValues": [
+            "Weather",
+            "Cloud",
+            "Sun",
+            "Rain"
+          ]
+        },
+        {
+          "facetKey": "collection_category",
+          "seedValues": [
+            "Weather",
+            "Cloud"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "shopping",
+      "label": "Shopping",
+      "description": "Carts, stores, and commerce actions",
+      "iconCount": 1098,
+      "previewIconIds": [
+        "bootstrap-cart",
+        "bootstrap-cart-check",
+        "bootstrap-cart-check-fill",
+        "bootstrap-cart-dash"
+      ],
+      "routing": {
+        "type": "topic",
+        "value": "shopping"
+      },
+      "sourceSignals": [
+        {
+          "facetKey": "tag",
+          "seedValues": [
+            "Shopping",
+            "Cart",
+            "Store",
+            "Shop"
+          ]
+        },
+        {
+          "facetKey": "collection_category",
+          "seedValues": [
+            "Shopping"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "health-and-medical",
+      "label": "Health & Medical",
+      "description": "Health, medicine, and care-related symbols",
+      "iconCount": 954,
+      "previewIconIds": [
+        "bootstrap-file-earmark-medical",
+        "bootstrap-file-earmark-medical-fill",
+        "bootstrap-file-medical",
+        "bootstrap-file-medical-fill"
+      ],
+      "routing": {
+        "type": "topic",
+        "value": "health-and-medical"
+      },
+      "sourceSignals": [
+        {
+          "facetKey": "tag",
+          "seedValues": [
+            "Health",
+            "Medical",
+            "Healthcare",
+            "Health & Medical"
+          ]
+        },
+        {
+          "facetKey": "collection_category",
+          "seedValues": [
+            "Health",
+            "Medical"
+          ]
+        }
+      ]
+    }
+  ],
+  "styles": [
+    {
+      "key": "outline",
+      "label": "Outline",
+      "iconCount": 161738,
+      "previewIconIds": [
+        "bootstrap-0-circle",
+        "bootstrap-0-circle-fill",
+        "bootstrap-0-square",
+        "bootstrap-0-square-fill"
+      ],
+      "routing": {
+        "type": "facet",
+        "facetKey": "style",
+        "facetValue": "Outline"
+      }
+    },
+    {
+      "key": "filled",
+      "label": "Filled",
+      "iconCount": 10670,
+      "previewIconIds": [
+        "gmi-action-123-materialicons",
+        "gmi-action-3d_rotation-materialicons",
+        "gmi-action-abc-materialicons",
+        "gmi-action-accessibility_new-materialicons"
+      ],
+      "routing": {
+        "type": "facet",
+        "facetKey": "style",
+        "facetValue": "Filled"
+      }
+    },
+    {
+      "key": "multicolor",
+      "label": "Multicolor",
+      "iconCount": 31212,
+      "previewIconIds": [
+        "db-13ft",
+        "db-1panel",
+        "db-1password",
+        "db-1password-dark"
+      ],
+      "routing": {
+        "type": "facet",
+        "facetKey": "style",
+        "facetValue": "Multicolor"
+      }
+    },
+    {
+      "key": "duotone",
+      "label": "Duotone",
+      "iconCount": 2175,
+      "previewIconIds": [
+        "gmi-action-123-materialiconstwotone",
+        "gmi-action-3d_rotation-materialiconstwotone",
+        "gmi-action-abc-materialiconstwotone",
+        "gmi-action-accessibility_new-materialiconstwotone"
+      ],
+      "routing": {
+        "type": "facet",
+        "facetKey": "style",
+        "facetValue": "Duotone"
+      }
+    },
+    {
+      "key": "rounded",
+      "label": "Rounded",
+      "iconCount": 2137,
+      "previewIconIds": [
+        "gmi-action-123-materialiconsround",
+        "gmi-action-3d_rotation-materialiconsround",
+        "gmi-action-abc-materialiconsround",
+        "gmi-action-accessibility_new-materialiconsround"
+      ],
+      "routing": {
+        "type": "facet",
+        "facetKey": "style",
+        "facetValue": "Rounded"
+      }
+    },
+    {
+      "key": "sharp",
+      "label": "Sharp",
+      "iconCount": 2137,
+      "previewIconIds": [
+        "gmi-action-123-materialiconssharp",
+        "gmi-action-3d_rotation-materialiconssharp",
+        "gmi-action-abc-materialiconssharp",
+        "gmi-action-accessibility_new-materialiconssharp"
+      ],
+      "routing": {
+        "type": "facet",
+        "facetKey": "style",
+        "facetValue": "Sharp"
+      }
+    },
+    {
+      "key": "rectangular",
+      "label": "Rectangular",
+      "iconCount": 1323,
+      "previewIconIds": [
+        "flag-ad",
+        "flag-ae",
+        "flag-ag",
+        "flag-al"
+      ],
+      "routing": {
+        "type": "facet",
+        "facetKey": "style",
+        "facetValue": "Rectangular"
+      }
+    }
+  ],
+  "collections": [
+    {
+      "key": "fluent",
+      "label": "Fluent",
+      "iconCount": 19260,
+      "previewIconIds": [
+        "iconify-fluent-access-time-20-filled",
+        "iconify-fluent-access-time-20-regular",
+        "iconify-fluent-access-time-24-filled",
+        "iconify-fluent-access-time-24-regular"
+      ],
+      "routing": {
+        "type": "facet",
+        "facetKey": "collection",
+        "facetValue": "Fluent"
+      }
+    },
+    {
+      "key": "material-symbols-light",
+      "label": "Material Symbols Light",
+      "iconCount": 15375,
+      "previewIconIds": [
+        "iconify-material-symbols-light-10k",
+        "iconify-material-symbols-light-10k-outline",
+        "iconify-material-symbols-light-10k-outline-rounded",
+        "iconify-material-symbols-light-10k-outline-sharp"
+      ],
+      "routing": {
+        "type": "facet",
+        "facetKey": "collection",
+        "facetValue": "Material Symbols Light"
+      }
+    },
+    {
+      "key": "material-symbols",
+      "label": "Material Symbols",
+      "iconCount": 15301,
+      "previewIconIds": [
+        "iconify-material-symbols-10k",
+        "iconify-material-symbols-10k-outline",
+        "iconify-material-symbols-10k-outline-rounded",
+        "iconify-material-symbols-10k-outline-sharp"
+      ],
+      "routing": {
+        "type": "facet",
+        "facetKey": "collection",
+        "facetValue": "Material Symbols"
+      }
+    },
+    {
+      "key": "ph",
+      "label": "Ph",
+      "iconCount": 9072,
+      "previewIconIds": [
+        "iconify-ph-acorn",
+        "iconify-ph-acorn-bold",
+        "iconify-ph-acorn-duotone",
+        "iconify-ph-acorn-fill"
+      ],
+      "routing": {
+        "type": "facet",
+        "facetKey": "collection",
+        "facetValue": "Ph"
+      }
+    },
+    {
+      "key": "hugeicons",
+      "label": "Hugeicons",
+      "iconCount": 5042,
+      "previewIconIds": [
+        "iconify-hugeicons-1st-bracket",
+        "iconify-hugeicons-1st-bracket-circle",
+        "iconify-hugeicons-1st-bracket-square",
+        "iconify-hugeicons-24-hours-clock"
+      ],
+      "routing": {
+        "type": "facet",
+        "facetKey": "collection",
+        "facetValue": "Hugeicons"
+      }
+    },
+    {
+      "key": "boxicons",
+      "label": "Boxicons",
+      "iconCount": 3768,
+      "previewIconIds": [
+        "iconify-boxicons-8-ball",
+        "iconify-boxicons-8-ball-filled",
+        "iconify-boxicons-a-arrow-down",
+        "iconify-boxicons-a-arrow-down-filled"
+      ],
+      "routing": {
+        "type": "facet",
+        "facetKey": "collection",
+        "facetValue": "Boxicons"
+      }
+    },
+    {
+      "key": "noto",
+      "label": "Noto",
+      "iconCount": 3710,
+      "previewIconIds": [
+        "iconify-noto-1st-place-medal",
+        "iconify-noto-2nd-place-medal",
+        "iconify-noto-3rd-place-medal",
+        "iconify-noto-a-button-blood-type"
+      ],
+      "routing": {
+        "type": "facet",
+        "facetKey": "collection",
+        "facetValue": "Noto"
+      }
+    },
+    {
+      "key": "simple-icons",
+      "label": "Simple Icons",
+      "iconCount": 3423,
+      "previewIconIds": [
+        "iconify-simple-icons-1001tracklists",
+        "iconify-simple-icons-1and1",
+        "iconify-simple-icons-1dot1dot1dot1",
+        "iconify-simple-icons-1panel"
+      ],
+      "routing": {
+        "type": "facet",
+        "facetKey": "collection",
+        "facetValue": "Simple Icons"
+      }
+    },
+    {
+      "key": "icon-park",
+      "label": "Icon Park",
+      "iconCount": 2658,
+      "previewIconIds": [
+        "iconify-icon-park-a-cane",
+        "iconify-icon-park-abdominal",
+        "iconify-icon-park-abnormal",
+        "iconify-icon-park-acceleration"
+      ],
+      "routing": {
+        "type": "facet",
+        "facetKey": "collection",
+        "facetValue": "Icon Park"
+      }
+    },
+    {
+      "key": "carbon",
+      "label": "Carbon",
+      "iconCount": 2491,
+      "previewIconIds": [
+        "iconify-carbon-4k",
+        "iconify-carbon-4k-filled",
+        "iconify-carbon-accept-action-usage",
+        "iconify-carbon-accessibility"
+      ],
+      "routing": {
+        "type": "facet",
+        "facetKey": "collection",
+        "facetValue": "Carbon"
+      }
+    }
+  ],
+  "coreCategories": [
+    {
+      "key": "interface-icons",
+      "label": "Interface Icons",
+      "iconCount": 196036,
+      "previewIconIds": [
+        "bootstrap-0-circle",
+        "bootstrap-0-circle-fill",
+        "bootstrap-0-square",
+        "bootstrap-0-square-fill"
+      ],
+      "routing": {
+        "type": "facet",
+        "facetKey": "category",
+        "facetValue": "UI Actions"
+      }
+    },
+    {
+      "key": "brand-logos",
+      "label": "Brand Logos",
+      "iconCount": 14033,
+      "previewIconIds": [
+        "db-13ft",
+        "db-1panel",
+        "db-1password",
+        "db-1password-dark"
+      ],
+      "routing": {
+        "type": "facet",
+        "facetKey": "category",
+        "facetValue": "Brand Logos"
+      }
+    },
+    {
+      "key": "flags",
+      "label": "Flags",
+      "iconCount": 1323,
+      "previewIconIds": [
+        "flag-ad",
+        "flag-ae",
+        "flag-ag",
+        "flag-al"
+      ],
+      "routing": {
+        "type": "facet",
+        "facetKey": "category",
+        "facetValue": "Flags"
+      }
+    }
+  ]
+}

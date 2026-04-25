@@ -1,0 +1,268 @@
+{
+  "key": "x",
+  "version": "20260414_001",
+  "records": [
+    {
+      "id": "db-x-light",
+      "name": "x light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "x-light",
+      "category": "Brand Logos",
+      "tags": [
+        "x",
+        "light"
+      ]
+    },
+    {
+      "id": "db-x",
+      "name": "x",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "x",
+      "category": "Brand Logos",
+      "tags": [
+        "x"
+      ]
+    },
+    {
+      "id": "db-xbackbone",
+      "name": "xbackbone",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "xbackbone",
+      "category": "Brand Logos",
+      "tags": [
+        "xbackbone"
+      ]
+    },
+    {
+      "id": "db-xbox-game-pass",
+      "name": "xbox game pass",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "xbox-game-pass",
+      "category": "Brand Logos",
+      "tags": [
+        "xbox",
+        "game",
+        "pass"
+      ]
+    },
+    {
+      "id": "db-xbox",
+      "name": "xbox",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "xbox",
+      "category": "Brand Logos",
+      "tags": [
+        "xbox"
+      ]
+    },
+    {
+      "id": "db-xbrowsersync",
+      "name": "xbrowsersync",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "xbrowsersync",
+      "category": "Brand Logos",
+      "tags": [
+        "xbrowsersync"
+      ]
+    },
+    {
+      "id": "db-xcp-ng",
+      "name": "xcp ng",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "xcp-ng",
+      "category": "Brand Logos",
+      "tags": [
+        "xcp",
+        "ng"
+      ]
+    },
+    {
+      "id": "db-xen-orchestra",
+      "name": "xen orchestra",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "xen-orchestra",
+      "category": "Brand Logos",
+      "tags": [
+        "xen",
+        "orchestra"
+      ]
+    },
+    {
+      "id": "db-xiaomi-global",
+      "name": "xiaomi global",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "xiaomi-global",
+      "category": "Brand Logos",
+      "tags": [
+        "xiaomi",
+        "global"
+      ]
+    },
+    {
+      "id": "db-xigmanas",
+      "name": "xigmanas",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "xigmanas",
+      "category": "Brand Logos",
+      "tags": [
+        "xigmanas"
+      ]
+    },
+    {
+      "id": "db-xmr",
+      "name": "xmr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "xmr",
+      "category": "Brand Logos",
+      "tags": [
+        "xmr"
+      ]
+    },
+    {
+      "id": "db-xmrig",
+      "name": "xmrig",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "xmrig",
+      "category": "Brand Logos",
+      "tags": [
+        "xmrig"
+      ]
+    },
+    {
+      "id": "db-xpipe",
+      "name": "xpipe",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "xpipe",
+      "category": "Brand Logos",
+      "tags": [
+        "xpipe"
+      ]
+    },
+    {
+      "id": "db-xubuntu-linux",
+      "name": "xubuntu linux",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "xubuntu-linux",
+      "category": "Brand Logos",
+      "tags": [
+        "xubuntu",
+        "linux"
+      ]
+    },
+    {
+      "id": "db-xwiki",
+      "name": "xwiki",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "xwiki",
+      "category": "Brand Logos",
+      "tags": [
+        "xwiki"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1847 @@
+{
+  "key": "r",
+  "version": "20260414_001",
+  "records": [
+    {
+      "id": "db-r",
+      "name": "r",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "r",
+      "category": "Brand Logos",
+      "tags": [
+        "r"
+      ]
+    },
+    {
+      "id": "db-rabbitmq",
+      "name": "rabbitmq",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rabbitmq",
+      "category": "Brand Logos",
+      "tags": [
+        "rabbitmq"
+      ]
+    },
+    {
+      "id": "db-rackpeek",
+      "name": "rackpeek",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rackpeek",
+      "category": "Brand Logos",
+      "tags": [
+        "rackpeek"
+      ]
+    },
+    {
+      "id": "db-rackula-dark",
+      "name": "rackula dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rackula-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "rackula",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-rackula-light",
+      "name": "rackula light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rackula-light",
+      "category": "Brand Logos",
+      "tags": [
+        "rackula",
+        "light"
+      ]
+    },
+    {
+      "id": "db-rackula",
+      "name": "rackula",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rackula",
+      "category": "Brand Logos",
+      "tags": [
+        "rackula"
+      ]
+    },
+    {
+      "id": "db-radarr-4k",
+      "name": "radarr 4k",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "radarr-4k",
+      "category": "Brand Logos",
+      "tags": [
+        "radarr",
+        "4k"
+      ]
+    },
+    {
+      "id": "db-radarr-dv",
+      "name": "radarr dv",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "radarr-dv",
+      "category": "Brand Logos",
+      "tags": [
+        "radarr",
+        "dv"
+      ]
+    },
+    {
+      "id": "db-radarr",
+      "name": "radarr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "radarr",
+      "category": "Brand Logos",
+      "tags": [
+        "radarr"
+      ]
+    },
+    {
+      "id": "db-radicale",
+      "name": "radicale",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "radicale",
+      "category": "Brand Logos",
+      "tags": [
+        "radicale"
+      ]
+    },
+    {
+      "id": "db-rainloop",
+      "name": "rainloop",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rainloop",
+      "category": "Brand Logos",
+      "tags": [
+        "rainloop"
+      ]
+    },
+    {
+      "id": "db-rallly",
+      "name": "rallly",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rallly",
+      "category": "Brand Logos",
+      "tags": [
+        "rallly"
+      ]
+    },
+    {
+      "id": "db-ramp-dark",
+      "name": "ramp dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ramp-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "ramp",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-ramp",
+      "name": "ramp",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ramp",
+      "category": "Brand Logos",
+      "tags": [
+        "ramp"
+      ]
+    },
+    {
+      "id": "db-rancher",
+      "name": "rancher",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rancher",
+      "category": "Brand Logos",
+      "tags": [
+        "rancher"
+      ]
+    },
+    {
+      "id": "db-raspberry-pi-light",
+      "name": "raspberry pi light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "raspberry-pi-light",
+      "category": "Brand Logos",
+      "tags": [
+        "raspberry",
+        "pi",
+        "light"
+      ]
+    },
+    {
+      "id": "db-raspberry-pi",
+      "name": "raspberry pi",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "raspberry-pi",
+      "category": "Brand Logos",
+      "tags": [
+        "raspberry",
+        "pi"
+      ]
+    },
+    {
+      "id": "db-rclone",
+      "name": "rclone",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rclone",
+      "category": "Brand Logos",
+      "tags": [
+        "rclone"
+      ]
+    },
+    {
+      "id": "db-rdt-client",
+      "name": "rdt client",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rdt-client",
+      "category": "Brand Logos",
+      "tags": [
+        "rdt",
+        "client"
+      ]
+    },
+    {
+      "id": "db-reactive-resume-light",
+      "name": "reactive resume light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "reactive-resume-light",
+      "category": "Brand Logos",
+      "tags": [
+        "reactive",
+        "resume",
+        "light"
+      ]
+    },
+    {
+      "id": "db-reactive-resume",
+      "name": "reactive resume",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "reactive-resume",
+      "category": "Brand Logos",
+      "tags": [
+        "reactive",
+        "resume"
+      ]
+    },
+    {
+      "id": "db-reactjs",
+      "name": "reactjs",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "reactjs",
+      "category": "Brand Logos",
+      "tags": [
+        "reactjs"
+      ]
+    },
+    {
+      "id": "db-readarr",
+      "name": "readarr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "readarr",
+      "category": "Brand Logos",
+      "tags": [
+        "readarr"
+      ]
+    },
+    {
+      "id": "db-readeck",
+      "name": "readeck",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "readeck",
+      "category": "Brand Logos",
+      "tags": [
+        "readeck"
+      ]
+    },
+    {
+      "id": "db-readthedocs-light",
+      "name": "readthedocs light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "readthedocs-light",
+      "category": "Brand Logos",
+      "tags": [
+        "readthedocs",
+        "light"
+      ]
+    },
+    {
+      "id": "db-readthedocs",
+      "name": "readthedocs",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "readthedocs",
+      "category": "Brand Logos",
+      "tags": [
+        "readthedocs"
+      ]
+    },
+    {
+      "id": "db-readwise-reader-dark",
+      "name": "readwise reader dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "readwise-reader-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "readwise",
+        "reader",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-readwise-reader",
+      "name": "readwise reader",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "readwise-reader",
+      "category": "Brand Logos",
+      "tags": [
+        "readwise",
+        "reader"
+      ]
+    },
+    {
+      "id": "db-real-debrid",
+      "name": "real debrid",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "real-debrid",
+      "category": "Brand Logos",
+      "tags": [
+        "real",
+        "debrid"
+      ]
+    },
+    {
+      "id": "db-recalbox",
+      "name": "recalbox",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "recalbox",
+      "category": "Brand Logos",
+      "tags": [
+        "recalbox"
+      ]
+    },
+    {
+      "id": "db-receipt-wrangler",
+      "name": "receipt wrangler",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "receipt-wrangler",
+      "category": "Brand Logos",
+      "tags": [
+        "receipt",
+        "wrangler"
+      ]
+    },
+    {
+      "id": "db-recipesage",
+      "name": "recipesage",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "recipesage",
+      "category": "Brand Logos",
+      "tags": [
+        "recipesage"
+      ]
+    },
+    {
+      "id": "db-recommander",
+      "name": "recommander",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "recommander",
+      "category": "Brand Logos",
+      "tags": [
+        "recommander"
+      ]
+    },
+    {
+      "id": "db-recyclarr",
+      "name": "recyclarr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "recyclarr",
+      "category": "Brand Logos",
+      "tags": [
+        "recyclarr"
+      ]
+    },
+    {
+      "id": "db-red-dead-redemption-2-wordmark-light",
+      "name": "red dead redemption 2 wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "red-dead-redemption-2-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "red",
+        "dead",
+        "redemption",
+        "2",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-red-dead-redemption-2",
+      "name": "red dead redemption 2",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "red-dead-redemption-2",
+      "category": "Brand Logos",
+      "tags": [
+        "red",
+        "dead",
+        "redemption",
+        "2"
+      ]
+    },
+    {
+      "id": "db-reddit",
+      "name": "reddit",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "reddit",
+      "category": "Brand Logos",
+      "tags": [
+        "reddit"
+      ]
+    },
+    {
+      "id": "db-redhat-linux",
+      "name": "redhat linux",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "redhat-linux",
+      "category": "Brand Logos",
+      "tags": [
+        "redhat",
+        "linux"
+      ]
+    },
+    {
+      "id": "db-redict",
+      "name": "redict",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "redict",
+      "category": "Brand Logos",
+      "tags": [
+        "redict"
+      ]
+    },
+    {
+      "id": "db-redis",
+      "name": "redis",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "redis",
+      "category": "Brand Logos",
+      "tags": [
+        "redis"
+      ]
+    },
+    {
+      "id": "db-redlib-light",
+      "name": "redlib light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "redlib-light",
+      "category": "Brand Logos",
+      "tags": [
+        "redlib",
+        "light"
+      ]
+    },
+    {
+      "id": "db-redlib",
+      "name": "redlib",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "redlib",
+      "category": "Brand Logos",
+      "tags": [
+        "redlib"
+      ]
+    },
+    {
+      "id": "db-redmine",
+      "name": "redmine",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "redmine",
+      "category": "Brand Logos",
+      "tags": [
+        "redmine"
+      ]
+    },
+    {
+      "id": "db-rekor",
+      "name": "rekor",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rekor",
+      "category": "Brand Logos",
+      "tags": [
+        "rekor"
+      ]
+    },
+    {
+      "id": "db-release-argus",
+      "name": "release argus",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "release-argus",
+      "category": "Brand Logos",
+      "tags": [
+        "release",
+        "argus"
+      ]
+    },
+    {
+      "id": "db-remmina",
+      "name": "remmina",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "remmina",
+      "category": "Brand Logos",
+      "tags": [
+        "remmina"
+      ]
+    },
+    {
+      "id": "db-remnawave",
+      "name": "remnawave",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "remnawave",
+      "category": "Brand Logos",
+      "tags": [
+        "remnawave"
+      ]
+    },
+    {
+      "id": "db-remnote",
+      "name": "remnote",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "remnote",
+      "category": "Brand Logos",
+      "tags": [
+        "remnote"
+      ]
+    },
+    {
+      "id": "db-renovate",
+      "name": "renovate",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "renovate",
+      "category": "Brand Logos",
+      "tags": [
+        "renovate"
+      ]
+    },
+    {
+      "id": "db-reolink",
+      "name": "reolink",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "reolink",
+      "category": "Brand Logos",
+      "tags": [
+        "reolink"
+      ]
+    },
+    {
+      "id": "db-requestly",
+      "name": "requestly",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "requestly",
+      "category": "Brand Logos",
+      "tags": [
+        "requestly"
+      ]
+    },
+    {
+      "id": "db-requestrr",
+      "name": "requestrr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "requestrr",
+      "category": "Brand Logos",
+      "tags": [
+        "requestrr"
+      ]
+    },
+    {
+      "id": "db-resiliosync-full-dark",
+      "name": "resiliosync full dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "resiliosync-full-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "resiliosync",
+        "full",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-resiliosync-full",
+      "name": "resiliosync full",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "resiliosync-full",
+      "category": "Brand Logos",
+      "tags": [
+        "resiliosync",
+        "full"
+      ]
+    },
+    {
+      "id": "db-resiliosync",
+      "name": "resiliosync",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "resiliosync",
+      "category": "Brand Logos",
+      "tags": [
+        "resiliosync"
+      ]
+    },
+    {
+      "id": "db-restreamer",
+      "name": "restreamer",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "restreamer",
+      "category": "Brand Logos",
+      "tags": [
+        "restreamer"
+      ]
+    },
+    {
+      "id": "db-retrom",
+      "name": "retrom",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "retrom",
+      "category": "Brand Logos",
+      "tags": [
+        "retrom"
+      ]
+    },
+    {
+      "id": "db-revanced-manager",
+      "name": "revanced manager",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "revanced-manager",
+      "category": "Brand Logos",
+      "tags": [
+        "revanced",
+        "manager"
+      ]
+    },
+    {
+      "id": "db-revolt-light",
+      "name": "revolt light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "revolt-light",
+      "category": "Brand Logos",
+      "tags": [
+        "revolt",
+        "light"
+      ]
+    },
+    {
+      "id": "db-revolt",
+      "name": "revolt",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "revolt",
+      "category": "Brand Logos",
+      "tags": [
+        "revolt"
+      ]
+    },
+    {
+      "id": "db-rhasspy-dark",
+      "name": "rhasspy dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rhasspy-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "rhasspy",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-rhasspy",
+      "name": "rhasspy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rhasspy",
+      "category": "Brand Logos",
+      "tags": [
+        "rhasspy"
+      ]
+    },
+    {
+      "id": "db-rhodecode",
+      "name": "rhodecode",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rhodecode",
+      "category": "Brand Logos",
+      "tags": [
+        "rhodecode"
+      ]
+    },
+    {
+      "id": "db-richy",
+      "name": "richy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "richy",
+      "category": "Brand Logos",
+      "tags": [
+        "richy"
+      ]
+    },
+    {
+      "id": "db-rimgo-light",
+      "name": "rimgo light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rimgo-light",
+      "category": "Brand Logos",
+      "tags": [
+        "rimgo",
+        "light"
+      ]
+    },
+    {
+      "id": "db-rimgo",
+      "name": "rimgo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rimgo",
+      "category": "Brand Logos",
+      "tags": [
+        "rimgo"
+      ]
+    },
+    {
+      "id": "db-riot",
+      "name": "riot",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "riot",
+      "category": "Brand Logos",
+      "tags": [
+        "riot"
+      ]
+    },
+    {
+      "id": "db-ripe",
+      "name": "ripe",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ripe",
+      "category": "Brand Logos",
+      "tags": [
+        "ripe"
+      ]
+    },
+    {
+      "id": "db-riverside-fm-light",
+      "name": "riverside fm light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "riverside-fm-light",
+      "category": "Brand Logos",
+      "tags": [
+        "riverside",
+        "fm",
+        "light"
+      ]
+    },
+    {
+      "id": "db-riverside-fm",
+      "name": "riverside fm",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "riverside-fm",
+      "category": "Brand Logos",
+      "tags": [
+        "riverside",
+        "fm"
+      ]
+    },
+    {
+      "id": "db-robinhood",
+      "name": "robinhood",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "robinhood",
+      "category": "Brand Logos",
+      "tags": [
+        "robinhood"
+      ]
+    },
+    {
+      "id": "db-rocket-chat",
+      "name": "rocket chat",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rocket-chat",
+      "category": "Brand Logos",
+      "tags": [
+        "rocket",
+        "chat"
+      ]
+    },
+    {
+      "id": "db-rocket-money-wordmark-light",
+      "name": "rocket money wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rocket-money-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "rocket",
+        "money",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-rocket-money",
+      "name": "rocket money",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rocket-money",
+      "category": "Brand Logos",
+      "tags": [
+        "rocket",
+        "money"
+      ]
+    },
+    {
+      "id": "db-rocky-linux",
+      "name": "rocky linux",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rocky-linux",
+      "category": "Brand Logos",
+      "tags": [
+        "rocky",
+        "linux"
+      ]
+    },
+    {
+      "id": "db-romm",
+      "name": "romm",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "romm",
+      "category": "Brand Logos",
+      "tags": [
+        "romm"
+      ]
+    },
+    {
+      "id": "db-rook",
+      "name": "rook",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rook",
+      "category": "Brand Logos",
+      "tags": [
+        "rook"
+      ]
+    },
+    {
+      "id": "db-roon",
+      "name": "roon",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "roon",
+      "category": "Brand Logos",
+      "tags": [
+        "roon"
+      ]
+    },
+    {
+      "id": "db-root-me-dark",
+      "name": "root me dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "root-me-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "root",
+        "me",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-root-me",
+      "name": "root me",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "root-me",
+      "category": "Brand Logos",
+      "tags": [
+        "root",
+        "me"
+      ]
+    },
+    {
+      "id": "db-rotki",
+      "name": "rotki",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rotki",
+      "category": "Brand Logos",
+      "tags": [
+        "rotki"
+      ]
+    },
+    {
+      "id": "db-roundcube",
+      "name": "roundcube",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "roundcube",
+      "category": "Brand Logos",
+      "tags": [
+        "roundcube"
+      ]
+    },
+    {
+      "id": "db-router",
+      "name": "router",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "router",
+      "category": "Brand Logos",
+      "tags": [
+        "router"
+      ]
+    },
+    {
+      "id": "db-rport",
+      "name": "rport",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rport",
+      "category": "Brand Logos",
+      "tags": [
+        "rport"
+      ]
+    },
+    {
+      "id": "db-rss-bridge",
+      "name": "rss bridge",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rss-bridge",
+      "category": "Brand Logos",
+      "tags": [
+        "rss",
+        "bridge"
+      ]
+    },
+    {
+      "id": "db-rss-translator",
+      "name": "rss translator",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rss-translator",
+      "category": "Brand Logos",
+      "tags": [
+        "rss",
+        "translator"
+      ]
+    },
+    {
+      "id": "db-rstudio",
+      "name": "rstudio",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rstudio",
+      "category": "Brand Logos",
+      "tags": [
+        "rstudio"
+      ]
+    },
+    {
+      "id": "db-rstudioserver",
+      "name": "rstudioserver",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rstudioserver",
+      "category": "Brand Logos",
+      "tags": [
+        "rstudioserver"
+      ]
+    },
+    {
+      "id": "db-ruby-on-rails",
+      "name": "ruby on rails",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ruby-on-rails",
+      "category": "Brand Logos",
+      "tags": [
+        "ruby",
+        "on",
+        "rails"
+      ]
+    },
+    {
+      "id": "db-ruby",
+      "name": "ruby",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ruby",
+      "category": "Brand Logos",
+      "tags": [
+        "ruby"
+      ]
+    },
+    {
+      "id": "db-rumble",
+      "name": "rumble",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rumble",
+      "category": "Brand Logos",
+      "tags": [
+        "rumble"
+      ]
+    },
+    {
+      "id": "db-rundeck",
+      "name": "rundeck",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rundeck",
+      "category": "Brand Logos",
+      "tags": [
+        "rundeck"
+      ]
+    },
+    {
+      "id": "db-runonflux",
+      "name": "runonflux",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "runonflux",
+      "category": "Brand Logos",
+      "tags": [
+        "runonflux"
+      ]
+    },
+    {
+      "id": "db-runson-light",
+      "name": "runson light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "runson-light",
+      "category": "Brand Logos",
+      "tags": [
+        "runson",
+        "light"
+      ]
+    },
+    {
+      "id": "db-runson",
+      "name": "runson",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "runson",
+      "category": "Brand Logos",
+      "tags": [
+        "runson"
+      ]
+    },
+    {
+      "id": "db-rust-dark",
+      "name": "rust dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rust-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "rust",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-rust",
+      "name": "rust",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rust",
+      "category": "Brand Logos",
+      "tags": [
+        "rust"
+      ]
+    },
+    {
+      "id": "db-rustdesk",
+      "name": "rustdesk",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rustdesk",
+      "category": "Brand Logos",
+      "tags": [
+        "rustdesk"
+      ]
+    },
+    {
+      "id": "db-rustfs",
+      "name": "rustfs",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rustfs",
+      "category": "Brand Logos",
+      "tags": [
+        "rustfs"
+      ]
+    },
+    {
+      "id": "db-rutorrent",
+      "name": "rutorrent",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rutorrent",
+      "category": "Brand Logos",
+      "tags": [
+        "rutorrent"
+      ]
+    },
+    {
+      "id": "db-rybbit-dark",
+      "name": "rybbit dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rybbit-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "rybbit",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-rybbit",
+      "name": "rybbit",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rybbit",
+      "category": "Brand Logos",
+      "tags": [
+        "rybbit"
+      ]
+    },
+    {
+      "id": "db-rygel",
+      "name": "rygel",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "rygel",
+      "category": "Brand Logos",
+      "tags": [
+        "rygel"
+      ]
+    },
+    {
+      "id": "db-ryot-light",
+      "name": "ryot light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ryot-light",
+      "category": "Brand Logos",
+      "tags": [
+        "ryot",
+        "light"
+      ]
+    },
+    {
+      "id": "db-ryot",
+      "name": "ryot",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ryot",
+      "category": "Brand Logos",
+      "tags": [
+        "ryot"
+      ]
+    }
+  ]
+}

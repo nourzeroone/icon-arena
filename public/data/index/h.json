@@ -1,0 +1,1658 @@
+{
+  "key": "h",
+  "version": "20260414_001",
+  "records": [
+    {
+      "id": "db-habitica-dark",
+      "name": "habitica dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "habitica-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "habitica",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-habitica",
+      "name": "habitica",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "habitica",
+      "category": "Brand Logos",
+      "tags": [
+        "habitica"
+      ]
+    },
+    {
+      "id": "db-hacker-news",
+      "name": "hacker news",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hacker-news",
+      "category": "Brand Logos",
+      "tags": [
+        "hacker",
+        "news"
+      ]
+    },
+    {
+      "id": "db-hammond-light",
+      "name": "hammond light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hammond-light",
+      "category": "Brand Logos",
+      "tags": [
+        "hammond",
+        "light"
+      ]
+    },
+    {
+      "id": "db-hammond",
+      "name": "hammond",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hammond",
+      "category": "Brand Logos",
+      "tags": [
+        "hammond"
+      ]
+    },
+    {
+      "id": "db-handbrake",
+      "name": "handbrake",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "handbrake",
+      "category": "Brand Logos",
+      "tags": [
+        "handbrake"
+      ]
+    },
+    {
+      "id": "db-haproxy",
+      "name": "haproxy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "haproxy",
+      "category": "Brand Logos",
+      "tags": [
+        "haproxy"
+      ]
+    },
+    {
+      "id": "db-haptic-light",
+      "name": "haptic light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "haptic-light",
+      "category": "Brand Logos",
+      "tags": [
+        "haptic",
+        "light"
+      ]
+    },
+    {
+      "id": "db-haptic",
+      "name": "haptic",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "haptic",
+      "category": "Brand Logos",
+      "tags": [
+        "haptic"
+      ]
+    },
+    {
+      "id": "db-harbor",
+      "name": "harbor",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "harbor",
+      "category": "Brand Logos",
+      "tags": [
+        "harbor"
+      ]
+    },
+    {
+      "id": "db-harvester",
+      "name": "harvester",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "harvester",
+      "category": "Brand Logos",
+      "tags": [
+        "harvester"
+      ]
+    },
+    {
+      "id": "db-hasheous",
+      "name": "hasheous",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hasheous",
+      "category": "Brand Logos",
+      "tags": [
+        "hasheous"
+      ]
+    },
+    {
+      "id": "db-hashicorp-boundary",
+      "name": "hashicorp boundary",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hashicorp-boundary",
+      "category": "Brand Logos",
+      "tags": [
+        "hashicorp",
+        "boundary"
+      ]
+    },
+    {
+      "id": "db-hashicorp-consul",
+      "name": "hashicorp consul",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hashicorp-consul",
+      "category": "Brand Logos",
+      "tags": [
+        "hashicorp",
+        "consul"
+      ]
+    },
+    {
+      "id": "db-hashicorp-nomad",
+      "name": "hashicorp nomad",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hashicorp-nomad",
+      "category": "Brand Logos",
+      "tags": [
+        "hashicorp",
+        "nomad"
+      ]
+    },
+    {
+      "id": "db-hashicorp-packer",
+      "name": "hashicorp packer",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hashicorp-packer",
+      "category": "Brand Logos",
+      "tags": [
+        "hashicorp",
+        "packer"
+      ]
+    },
+    {
+      "id": "db-hashicorp-terraform",
+      "name": "hashicorp terraform",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hashicorp-terraform",
+      "category": "Brand Logos",
+      "tags": [
+        "hashicorp",
+        "terraform"
+      ]
+    },
+    {
+      "id": "db-hashicorp-vagrant",
+      "name": "hashicorp vagrant",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hashicorp-vagrant",
+      "category": "Brand Logos",
+      "tags": [
+        "hashicorp",
+        "vagrant"
+      ]
+    },
+    {
+      "id": "db-hashicorp-vault",
+      "name": "hashicorp vault",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hashicorp-vault",
+      "category": "Brand Logos",
+      "tags": [
+        "hashicorp",
+        "vault"
+      ]
+    },
+    {
+      "id": "db-hashicorp-waypoint",
+      "name": "hashicorp waypoint",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hashicorp-waypoint",
+      "category": "Brand Logos",
+      "tags": [
+        "hashicorp",
+        "waypoint"
+      ]
+    },
+    {
+      "id": "db-hastypaste",
+      "name": "hastypaste",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hastypaste",
+      "category": "Brand Logos",
+      "tags": [
+        "hastypaste"
+      ]
+    },
+    {
+      "id": "db-hasura",
+      "name": "hasura",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hasura",
+      "category": "Brand Logos",
+      "tags": [
+        "hasura"
+      ]
+    },
+    {
+      "id": "db-hathway",
+      "name": "hathway",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hathway",
+      "category": "Brand Logos",
+      "tags": [
+        "hathway"
+      ]
+    },
+    {
+      "id": "db-hatsh-light",
+      "name": "hatsh light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hatsh-light",
+      "category": "Brand Logos",
+      "tags": [
+        "hatsh",
+        "light"
+      ]
+    },
+    {
+      "id": "db-hatsh",
+      "name": "hatsh",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hatsh",
+      "category": "Brand Logos",
+      "tags": [
+        "hatsh"
+      ]
+    },
+    {
+      "id": "db-hbo-light",
+      "name": "hbo light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hbo-light",
+      "category": "Brand Logos",
+      "tags": [
+        "hbo",
+        "light"
+      ]
+    },
+    {
+      "id": "db-hbo",
+      "name": "hbo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hbo",
+      "category": "Brand Logos",
+      "tags": [
+        "hbo"
+      ]
+    },
+    {
+      "id": "db-hd-icons-light",
+      "name": "hd icons light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": false,
+        "xml": false
+      },
+      "routeKey": "hd-icons-light",
+      "category": "Brand Logos",
+      "tags": [
+        "hd",
+        "icons",
+        "light"
+      ]
+    },
+    {
+      "id": "db-hd-icons",
+      "name": "hd icons",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hd-icons",
+      "category": "Brand Logos",
+      "tags": [
+        "hd",
+        "icons"
+      ]
+    },
+    {
+      "id": "db-hdhomerun-light",
+      "name": "hdhomerun light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hdhomerun-light",
+      "category": "Brand Logos",
+      "tags": [
+        "hdhomerun",
+        "light"
+      ]
+    },
+    {
+      "id": "db-hdhomerun",
+      "name": "hdhomerun",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hdhomerun",
+      "category": "Brand Logos",
+      "tags": [
+        "hdhomerun"
+      ]
+    },
+    {
+      "id": "db-headlamp-dark",
+      "name": "headlamp dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "headlamp-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "headlamp",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-headlamp",
+      "name": "headlamp",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "headlamp",
+      "category": "Brand Logos",
+      "tags": [
+        "headlamp"
+      ]
+    },
+    {
+      "id": "db-headplane-dark",
+      "name": "headplane dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "headplane-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "headplane",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-headplane-light",
+      "name": "headplane light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "headplane-light",
+      "category": "Brand Logos",
+      "tags": [
+        "headplane",
+        "light"
+      ]
+    },
+    {
+      "id": "db-headplane",
+      "name": "headplane",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "headplane",
+      "category": "Brand Logos",
+      "tags": [
+        "headplane"
+      ]
+    },
+    {
+      "id": "db-headscale",
+      "name": "headscale",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "headscale",
+      "category": "Brand Logos",
+      "tags": [
+        "headscale"
+      ]
+    },
+    {
+      "id": "db-healarr",
+      "name": "healarr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "healarr",
+      "category": "Brand Logos",
+      "tags": [
+        "healarr"
+      ]
+    },
+    {
+      "id": "db-healthchecks",
+      "name": "healthchecks",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "healthchecks",
+      "category": "Brand Logos",
+      "tags": [
+        "healthchecks"
+      ]
+    },
+    {
+      "id": "db-hedgedoc",
+      "name": "hedgedoc",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hedgedoc",
+      "category": "Brand Logos",
+      "tags": [
+        "hedgedoc"
+      ]
+    },
+    {
+      "id": "db-heimdall-light",
+      "name": "heimdall light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "heimdall-light",
+      "category": "Brand Logos",
+      "tags": [
+        "heimdall",
+        "light"
+      ]
+    },
+    {
+      "id": "db-heimdall",
+      "name": "heimdall",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "heimdall",
+      "category": "Brand Logos",
+      "tags": [
+        "heimdall"
+      ]
+    },
+    {
+      "id": "db-helium-token",
+      "name": "helium token",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "helium-token",
+      "category": "Brand Logos",
+      "tags": [
+        "helium",
+        "token"
+      ]
+    },
+    {
+      "id": "db-helix-dark",
+      "name": "helix dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "helix-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "helix",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-helix-light",
+      "name": "helix light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "helix-light",
+      "category": "Brand Logos",
+      "tags": [
+        "helix",
+        "light"
+      ]
+    },
+    {
+      "id": "db-helix",
+      "name": "helix",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "helix",
+      "category": "Brand Logos",
+      "tags": [
+        "helix"
+      ]
+    },
+    {
+      "id": "db-helm",
+      "name": "helm",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "helm",
+      "category": "Brand Logos",
+      "tags": [
+        "helm"
+      ]
+    },
+    {
+      "id": "db-hemmelig-light",
+      "name": "hemmelig light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hemmelig-light",
+      "category": "Brand Logos",
+      "tags": [
+        "hemmelig",
+        "light"
+      ]
+    },
+    {
+      "id": "db-hemmelig",
+      "name": "hemmelig",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hemmelig",
+      "category": "Brand Logos",
+      "tags": [
+        "hemmelig"
+      ]
+    },
+    {
+      "id": "db-hestia",
+      "name": "hestia",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hestia",
+      "category": "Brand Logos",
+      "tags": [
+        "hestia"
+      ]
+    },
+    {
+      "id": "db-hetzner-h",
+      "name": "hetzner h",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hetzner-h",
+      "category": "Brand Logos",
+      "tags": [
+        "hetzner",
+        "h"
+      ]
+    },
+    {
+      "id": "db-hetzner",
+      "name": "hetzner",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hetzner",
+      "category": "Brand Logos",
+      "tags": [
+        "hetzner"
+      ]
+    },
+    {
+      "id": "db-hexo",
+      "name": "hexo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hexo",
+      "category": "Brand Logos",
+      "tags": [
+        "hexo"
+      ]
+    },
+    {
+      "id": "db-hexos",
+      "name": "hexos",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hexos",
+      "category": "Brand Logos",
+      "tags": [
+        "hexos"
+      ]
+    },
+    {
+      "id": "db-heyform",
+      "name": "heyform",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "heyform",
+      "category": "Brand Logos",
+      "tags": [
+        "heyform"
+      ]
+    },
+    {
+      "id": "db-hi-anime",
+      "name": "hi anime",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hi-anime",
+      "category": "Brand Logos",
+      "tags": [
+        "hi",
+        "anime"
+      ]
+    },
+    {
+      "id": "db-hifiberry",
+      "name": "hifiberry",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hifiberry",
+      "category": "Brand Logos",
+      "tags": [
+        "hifiberry"
+      ]
+    },
+    {
+      "id": "db-hikvision",
+      "name": "hikvision",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hikvision",
+      "category": "Brand Logos",
+      "tags": [
+        "hikvision"
+      ]
+    },
+    {
+      "id": "db-hilook",
+      "name": "hilook",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hilook",
+      "category": "Brand Logos",
+      "tags": [
+        "hilook"
+      ]
+    },
+    {
+      "id": "db-hivedav",
+      "name": "hivedav",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hivedav",
+      "category": "Brand Logos",
+      "tags": [
+        "hivedav"
+      ]
+    },
+    {
+      "id": "db-hoarder-light",
+      "name": "hoarder light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hoarder-light",
+      "category": "Brand Logos",
+      "tags": [
+        "hoarder",
+        "light"
+      ]
+    },
+    {
+      "id": "db-hoarder",
+      "name": "hoarder",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hoarder",
+      "category": "Brand Logos",
+      "tags": [
+        "hoarder"
+      ]
+    },
+    {
+      "id": "db-hollo-light",
+      "name": "hollo light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hollo-light",
+      "category": "Brand Logos",
+      "tags": [
+        "hollo",
+        "light"
+      ]
+    },
+    {
+      "id": "db-hollo",
+      "name": "hollo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hollo",
+      "category": "Brand Logos",
+      "tags": [
+        "hollo"
+      ]
+    },
+    {
+      "id": "db-homarr",
+      "name": "homarr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "homarr",
+      "category": "Brand Logos",
+      "tags": [
+        "homarr"
+      ]
+    },
+    {
+      "id": "db-home-assistant-alt",
+      "name": "home assistant alt",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "home-assistant-alt",
+      "category": "Brand Logos",
+      "tags": [
+        "home",
+        "assistant",
+        "alt"
+      ]
+    },
+    {
+      "id": "db-home-assistant",
+      "name": "home assistant",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "home-assistant",
+      "category": "Brand Logos",
+      "tags": [
+        "home",
+        "assistant"
+      ]
+    },
+    {
+      "id": "db-homebox",
+      "name": "homebox",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "homebox",
+      "category": "Brand Logos",
+      "tags": [
+        "homebox"
+      ]
+    },
+    {
+      "id": "db-homebridge",
+      "name": "homebridge",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "homebridge",
+      "category": "Brand Logos",
+      "tags": [
+        "homebridge"
+      ]
+    },
+    {
+      "id": "db-homehub",
+      "name": "homehub",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "homehub",
+      "category": "Brand Logos",
+      "tags": [
+        "homehub"
+      ]
+    },
+    {
+      "id": "db-homelabids",
+      "name": "homelabids",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "homelabids",
+      "category": "Brand Logos",
+      "tags": [
+        "homelabids"
+      ]
+    },
+    {
+      "id": "db-homelable",
+      "name": "homelable",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "homelable",
+      "category": "Brand Logos",
+      "tags": [
+        "homelable"
+      ]
+    },
+    {
+      "id": "db-homer",
+      "name": "homer",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "homer",
+      "category": "Brand Logos",
+      "tags": [
+        "homer"
+      ]
+    },
+    {
+      "id": "db-homey",
+      "name": "homey",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "homey",
+      "category": "Brand Logos",
+      "tags": [
+        "homey"
+      ]
+    },
+    {
+      "id": "db-honda-jet",
+      "name": "honda jet",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "honda-jet",
+      "category": "Brand Logos",
+      "tags": [
+        "honda",
+        "jet"
+      ]
+    },
+    {
+      "id": "db-hoobs",
+      "name": "hoobs",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hoobs",
+      "category": "Brand Logos",
+      "tags": [
+        "hoobs"
+      ]
+    },
+    {
+      "id": "db-hoppscotch",
+      "name": "hoppscotch",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hoppscotch",
+      "category": "Brand Logos",
+      "tags": [
+        "hoppscotch"
+      ]
+    },
+    {
+      "id": "db-hostinger",
+      "name": "hostinger",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hostinger",
+      "category": "Brand Logos",
+      "tags": [
+        "hostinger"
+      ]
+    },
+    {
+      "id": "db-hotio",
+      "name": "hotio",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hotio",
+      "category": "Brand Logos",
+      "tags": [
+        "hotio"
+      ]
+    },
+    {
+      "id": "db-hp",
+      "name": "hp",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hp",
+      "category": "Brand Logos",
+      "tags": [
+        "hp"
+      ]
+    },
+    {
+      "id": "db-html-light",
+      "name": "html light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "html-light",
+      "category": "Brand Logos",
+      "tags": [
+        "html",
+        "light"
+      ]
+    },
+    {
+      "id": "db-html",
+      "name": "html",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "html",
+      "category": "Brand Logos",
+      "tags": [
+        "html"
+      ]
+    },
+    {
+      "id": "db-huawei",
+      "name": "huawei",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "huawei",
+      "category": "Brand Logos",
+      "tags": [
+        "huawei"
+      ]
+    },
+    {
+      "id": "db-hubitat",
+      "name": "hubitat",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hubitat",
+      "category": "Brand Logos",
+      "tags": [
+        "hubitat"
+      ]
+    },
+    {
+      "id": "db-hubzilla",
+      "name": "hubzilla",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hubzilla",
+      "category": "Brand Logos",
+      "tags": [
+        "hubzilla"
+      ]
+    },
+    {
+      "id": "db-hugging-face",
+      "name": "hugging face",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hugging-face",
+      "category": "Brand Logos",
+      "tags": [
+        "hugging",
+        "face"
+      ]
+    },
+    {
+      "id": "db-huginn",
+      "name": "huginn",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "huginn",
+      "category": "Brand Logos",
+      "tags": [
+        "huginn"
+      ]
+    },
+    {
+      "id": "db-hugo",
+      "name": "hugo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hugo",
+      "category": "Brand Logos",
+      "tags": [
+        "hugo"
+      ]
+    },
+    {
+      "id": "db-hulu",
+      "name": "hulu",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hulu",
+      "category": "Brand Logos",
+      "tags": [
+        "hulu"
+      ]
+    },
+    {
+      "id": "db-humhub",
+      "name": "humhub",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "humhub",
+      "category": "Brand Logos",
+      "tags": [
+        "humhub"
+      ]
+    },
+    {
+      "id": "db-hydra",
+      "name": "hydra",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hydra",
+      "category": "Brand Logos",
+      "tags": [
+        "hydra"
+      ]
+    },
+    {
+      "id": "db-hypermind",
+      "name": "hypermind",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hypermind",
+      "category": "Brand Logos",
+      "tags": [
+        "hypermind"
+      ]
+    },
+    {
+      "id": "db-hyperpipe-light",
+      "name": "hyperpipe light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hyperpipe-light",
+      "category": "Brand Logos",
+      "tags": [
+        "hyperpipe",
+        "light"
+      ]
+    },
+    {
+      "id": "db-hyperpipe",
+      "name": "hyperpipe",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hyperpipe",
+      "category": "Brand Logos",
+      "tags": [
+        "hyperpipe"
+      ]
+    },
+    {
+      "id": "db-hyprland",
+      "name": "hyprland",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "hyprland",
+      "category": "Brand Logos",
+      "tags": [
+        "hyprland"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "version": "20260414_001",
+  "strategy": "alphabetic",
+  "defaultPreviewFormat": "svg",
+  "shards": [
+    {
+      "key": "1",
+      "match": {
+        "type": "prefix",
+        "value": "1"
+      },
+      "file": "data/index/1.json",
+      "recordCount": 5,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "2",
+      "match": {
+        "type": "prefix",
+        "value": "2"
+      },
+      "file": "data/index/2.json",
+      "recordCount": 4,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "3",
+      "match": {
+        "type": "prefix",
+        "value": "3"
+      },
+      "file": "data/index/3.json",
+      "recordCount": 2,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "4",
+      "match": {
+        "type": "prefix",
+        "value": "4"
+      },
+      "file": "data/index/4.json",
+      "recordCount": 1,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "5",
+      "match": {
+        "type": "prefix",
+        "value": "5"
+      },
+      "file": "data/index/5.json",
+      "recordCount": 2,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "7",
+      "match": {
+        "type": "prefix",
+        "value": "7"
+      },
+      "file": "data/index/7.json",
+      "recordCount": 1,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "8",
+      "match": {
+        "type": "prefix",
+        "value": "8"
+      },
+      "file": "data/index/8.json",
+      "recordCount": 1,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "a",
+      "match": {
+        "type": "prefix",
+        "value": "a"
+      },
+      "file": "data/index/a.json",
+      "recordCount": 180,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "b",
+      "match": {
+        "type": "prefix",
+        "value": "b"
+      },
+      "file": "data/index/b.json",
+      "recordCount": 96,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "c",
+      "match": {
+        "type": "prefix",
+        "value": "c"
+      },
+      "file": "data/index/c.json",
+      "recordCount": 166,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "d",
+      "match": {
+        "type": "prefix",
+        "value": "d"
+      },
+      "file": "data/index/d.json",
+      "recordCount": 119,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "e",
+      "match": {
+        "type": "prefix",
+        "value": "e"
+      },
+      "file": "data/index/e.json",
+      "recordCount": 74,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "f",
+      "match": {
+        "type": "prefix",
+        "value": "f"
+      },
+      "file": "data/index/f.json",
+      "recordCount": 121,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "g",
+      "match": {
+        "type": "prefix",
+        "value": "g"
+      },
+      "file": "data/index/g.json",
+      "recordCount": 126,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "h",
+      "match": {
+        "type": "prefix",
+        "value": "h"
+      },
+      "file": "data/index/h.json",
+      "recordCount": 95,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "i",
+      "match": {
+        "type": "prefix",
+        "value": "i"
+      },
+      "file": "data/index/i.json",
+      "recordCount": 66,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "j",
+      "match": {
+        "type": "prefix",
+        "value": "j"
+      },
+      "file": "data/index/j.json",
+      "recordCount": 37,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "k",
+      "match": {
+        "type": "prefix",
+        "value": "k"
+      },
+      "file": "data/index/k.json",
+      "recordCount": 71,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "l",
+      "match": {
+        "type": "prefix",
+        "value": "l"
+      },
+      "file": "data/index/l.json",
+      "recordCount": 95,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "m",
+      "match": {
+        "type": "prefix",
+        "value": "m"
+      },
+      "file": "data/index/m.json",
+      "recordCount": 168,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "n",
+      "match": {
+        "type": "prefix",
+        "value": "n"
+      },
+      "file": "data/index/n.json",
+      "recordCount": 110,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "o",
+      "match": {
+        "type": "prefix",
+        "value": "o"
+      },
+      "file": "data/index/o.json",
+      "recordCount": 135,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "p",
+      "match": {
+        "type": "prefix",
+        "value": "p"
+      },
+      "file": "data/index/p.json",
+      "recordCount": 461,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "q",
+      "match": {
+        "type": "prefix",
+        "value": "q"
+      },
+      "file": "data/index/q.json",
+      "recordCount": 26,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "r",
+      "match": {
+        "type": "prefix",
+        "value": "r"
+      },
+      "file": "data/index/r.json",
+      "recordCount": 105,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "s",
+      "match": {
+        "type": "prefix",
+        "value": "s"
+      },
+      "file": "data/index/s.json",
+      "recordCount": 192,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "t",
+      "match": {
+        "type": "prefix",
+        "value": "t"
+      },
+      "file": "data/index/t.json",
+      "recordCount": 136,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "u",
+      "match": {
+        "type": "prefix",
+        "value": "u"
+      },
+      "file": "data/index/u.json",
+      "recordCount": 37,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "v",
+      "match": {
+        "type": "prefix",
+        "value": "v"
+      },
+      "file": "data/index/v.json",
+      "recordCount": 62,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "w",
+      "match": {
+        "type": "prefix",
+        "value": "w"
+      },
+      "file": "data/index/w.json",
+      "recordCount": 67,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "x",
+      "match": {
+        "type": "prefix",
+        "value": "x"
+      },
+      "file": "data/index/x.json",
+      "recordCount": 15,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "y",
+      "match": {
+        "type": "prefix",
+        "value": "y"
+      },
+      "file": "data/index/y.json",
+      "recordCount": 25,
+      "providers": [
+        "db"
+      ]
+    },
+    {
+      "key": "z",
+      "match": {
+        "type": "prefix",
+        "value": "z"
+      },
+      "file": "data/index/z.json",
+      "recordCount": 40,
+      "providers": [
+        "db"
+      ]
+    }
+  ]
+}

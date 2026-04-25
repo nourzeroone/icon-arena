@@ -1,0 +1,464 @@
+{
+  "key": "q",
+  "version": "20260414_001",
+  "records": [
+    {
+      "id": "db-qbittorrent",
+      "name": "qbittorrent",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "qbittorrent",
+      "category": "Brand Logos",
+      "tags": [
+        "qbittorrent"
+      ]
+    },
+    {
+      "id": "db-qd-today",
+      "name": "qd today",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "qd-today",
+      "category": "Brand Logos",
+      "tags": [
+        "qd",
+        "today"
+      ]
+    },
+    {
+      "id": "db-qdirstat",
+      "name": "qdirstat",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "qdirstat",
+      "category": "Brand Logos",
+      "tags": [
+        "qdirstat"
+      ]
+    },
+    {
+      "id": "db-qdrant",
+      "name": "qdrant",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "qdrant",
+      "category": "Brand Logos",
+      "tags": [
+        "qdrant"
+      ]
+    },
+    {
+      "id": "db-qinglong",
+      "name": "qinglong",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "qinglong",
+      "category": "Brand Logos",
+      "tags": [
+        "qinglong"
+      ]
+    },
+    {
+      "id": "db-qnap-adra-ndr",
+      "name": "qnap adra ndr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "qnap-adra-ndr",
+      "category": "Brand Logos",
+      "tags": [
+        "qnap",
+        "adra",
+        "ndr"
+      ]
+    },
+    {
+      "id": "db-qnap-containers",
+      "name": "qnap containers",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "qnap-containers",
+      "category": "Brand Logos",
+      "tags": [
+        "qnap",
+        "containers"
+      ]
+    },
+    {
+      "id": "db-qnap-firewall",
+      "name": "qnap firewall",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "qnap-firewall",
+      "category": "Brand Logos",
+      "tags": [
+        "qnap",
+        "firewall"
+      ]
+    },
+    {
+      "id": "db-qnap-qsync",
+      "name": "qnap qsync",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "qnap-qsync",
+      "category": "Brand Logos",
+      "tags": [
+        "qnap",
+        "qsync"
+      ]
+    },
+    {
+      "id": "db-qnap-qvr-center",
+      "name": "qnap qvr center",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "qnap-qvr-center",
+      "category": "Brand Logos",
+      "tags": [
+        "qnap",
+        "qvr",
+        "center"
+      ]
+    },
+    {
+      "id": "db-qnap-qvr-face",
+      "name": "qnap qvr face",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "qnap-qvr-face",
+      "category": "Brand Logos",
+      "tags": [
+        "qnap",
+        "qvr",
+        "face"
+      ]
+    },
+    {
+      "id": "db-qnap-qvr-human",
+      "name": "qnap qvr human",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "qnap-qvr-human",
+      "category": "Brand Logos",
+      "tags": [
+        "qnap",
+        "qvr",
+        "human"
+      ]
+    },
+    {
+      "id": "db-qnap-qvr-surveillance",
+      "name": "qnap qvr surveillance",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "qnap-qvr-surveillance",
+      "category": "Brand Logos",
+      "tags": [
+        "qnap",
+        "qvr",
+        "surveillance"
+      ]
+    },
+    {
+      "id": "db-qnap-virtualization",
+      "name": "qnap virtualization",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "qnap-virtualization",
+      "category": "Brand Logos",
+      "tags": [
+        "qnap",
+        "virtualization"
+      ]
+    },
+    {
+      "id": "db-qnap-vpn",
+      "name": "qnap vpn",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "qnap-vpn",
+      "category": "Brand Logos",
+      "tags": [
+        "qnap",
+        "vpn"
+      ]
+    },
+    {
+      "id": "db-qnap",
+      "name": "qnap",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "qnap",
+      "category": "Brand Logos",
+      "tags": [
+        "qnap"
+      ]
+    },
+    {
+      "id": "db-quay",
+      "name": "quay",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "quay",
+      "category": "Brand Logos",
+      "tags": [
+        "quay"
+      ]
+    },
+    {
+      "id": "db-questdb",
+      "name": "questdb",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "questdb",
+      "category": "Brand Logos",
+      "tags": [
+        "questdb"
+      ]
+    },
+    {
+      "id": "db-quetre",
+      "name": "quetre",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "quetre",
+      "category": "Brand Logos",
+      "tags": [
+        "quetre"
+      ]
+    },
+    {
+      "id": "db-qui",
+      "name": "qui",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "qui",
+      "category": "Brand Logos",
+      "tags": [
+        "qui"
+      ]
+    },
+    {
+      "id": "db-quickshare",
+      "name": "quickshare",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "quickshare",
+      "category": "Brand Logos",
+      "tags": [
+        "quickshare"
+      ]
+    },
+    {
+      "id": "db-quickwit",
+      "name": "quickwit",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "quickwit",
+      "category": "Brand Logos",
+      "tags": [
+        "quickwit"
+      ]
+    },
+    {
+      "id": "db-quizlet",
+      "name": "quizlet",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "quizlet",
+      "category": "Brand Logos",
+      "tags": [
+        "quizlet"
+      ]
+    },
+    {
+      "id": "db-qutebrowser",
+      "name": "qutebrowser",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "qutebrowser",
+      "category": "Brand Logos",
+      "tags": [
+        "qutebrowser"
+      ]
+    },
+    {
+      "id": "db-qwen",
+      "name": "qwen",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "qwen",
+      "category": "Brand Logos",
+      "tags": [
+        "qwen"
+      ]
+    },
+    {
+      "id": "db-qwik",
+      "name": "qwik",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "qwik",
+      "category": "Brand Logos",
+      "tags": [
+        "qwik"
+      ]
+    }
+  ]
+}

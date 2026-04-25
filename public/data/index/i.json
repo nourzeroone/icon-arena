@@ -1,0 +1,1177 @@
+{
+  "key": "i",
+  "version": "20260414_001",
+  "records": [
+    {
+      "id": "db-i-librarian",
+      "name": "i librarian",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "i-librarian",
+      "category": "Brand Logos",
+      "tags": [
+        "i",
+        "librarian"
+      ]
+    },
+    {
+      "id": "db-i2p-light",
+      "name": "i2p light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "i2p-light",
+      "category": "Brand Logos",
+      "tags": [
+        "i2p",
+        "light"
+      ]
+    },
+    {
+      "id": "db-i2p",
+      "name": "i2p",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "i2p",
+      "category": "Brand Logos",
+      "tags": [
+        "i2p"
+      ]
+    },
+    {
+      "id": "db-i2pd",
+      "name": "i2pd",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "i2pd",
+      "category": "Brand Logos",
+      "tags": [
+        "i2pd"
+      ]
+    },
+    {
+      "id": "db-ibm-dark",
+      "name": "ibm dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ibm-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "ibm",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-ibm-light",
+      "name": "ibm light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ibm-light",
+      "category": "Brand Logos",
+      "tags": [
+        "ibm",
+        "light"
+      ]
+    },
+    {
+      "id": "db-ibm",
+      "name": "ibm",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ibm",
+      "category": "Brand Logos",
+      "tags": [
+        "ibm"
+      ]
+    },
+    {
+      "id": "db-ical",
+      "name": "ical",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ical",
+      "category": "Brand Logos",
+      "tags": [
+        "ical"
+      ]
+    },
+    {
+      "id": "db-icecast",
+      "name": "icecast",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "icecast",
+      "category": "Brand Logos",
+      "tags": [
+        "icecast"
+      ]
+    },
+    {
+      "id": "db-icewarp-office",
+      "name": "icewarp office",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "icewarp-office",
+      "category": "Brand Logos",
+      "tags": [
+        "icewarp",
+        "office"
+      ]
+    },
+    {
+      "id": "db-icewarp",
+      "name": "icewarp",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "icewarp",
+      "category": "Brand Logos",
+      "tags": [
+        "icewarp"
+      ]
+    },
+    {
+      "id": "db-icinga-full-light",
+      "name": "icinga full light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "icinga-full-light",
+      "category": "Brand Logos",
+      "tags": [
+        "icinga",
+        "full",
+        "light"
+      ]
+    },
+    {
+      "id": "db-icinga-full",
+      "name": "icinga full",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "icinga-full",
+      "category": "Brand Logos",
+      "tags": [
+        "icinga",
+        "full"
+      ]
+    },
+    {
+      "id": "db-icinga-light",
+      "name": "icinga light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "icinga-light",
+      "category": "Brand Logos",
+      "tags": [
+        "icinga",
+        "light"
+      ]
+    },
+    {
+      "id": "db-icinga",
+      "name": "icinga",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "icinga",
+      "category": "Brand Logos",
+      "tags": [
+        "icinga"
+      ]
+    },
+    {
+      "id": "db-icloud",
+      "name": "icloud",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "icloud",
+      "category": "Brand Logos",
+      "tags": [
+        "icloud"
+      ]
+    },
+    {
+      "id": "db-icon",
+      "name": "icon",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": false,
+        "xml": false
+      },
+      "routeKey": "icon",
+      "category": "Brand Logos",
+      "tags": [
+        "icon"
+      ]
+    },
+    {
+      "id": "db-idealo",
+      "name": "idealo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "idealo",
+      "category": "Brand Logos",
+      "tags": [
+        "idealo"
+      ]
+    },
+    {
+      "id": "db-ideco",
+      "name": "ideco",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ideco",
+      "category": "Brand Logos",
+      "tags": [
+        "ideco"
+      ]
+    },
+    {
+      "id": "db-idrac",
+      "name": "idrac",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "idrac",
+      "category": "Brand Logos",
+      "tags": [
+        "idrac"
+      ]
+    },
+    {
+      "id": "db-idrive",
+      "name": "idrive",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "idrive",
+      "category": "Brand Logos",
+      "tags": [
+        "idrive"
+      ]
+    },
+    {
+      "id": "db-ilo",
+      "name": "ilo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ilo",
+      "category": "Brand Logos",
+      "tags": [
+        "ilo"
+      ]
+    },
+    {
+      "id": "db-immich-frame-light",
+      "name": "immich frame light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "immich-frame-light",
+      "category": "Brand Logos",
+      "tags": [
+        "immich",
+        "frame",
+        "light"
+      ]
+    },
+    {
+      "id": "db-immich-frame",
+      "name": "immich frame",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "immich-frame",
+      "category": "Brand Logos",
+      "tags": [
+        "immich",
+        "frame"
+      ]
+    },
+    {
+      "id": "db-immich-kiosk-light",
+      "name": "immich kiosk light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "immich-kiosk-light",
+      "category": "Brand Logos",
+      "tags": [
+        "immich",
+        "kiosk",
+        "light"
+      ]
+    },
+    {
+      "id": "db-immich-kiosk",
+      "name": "immich kiosk",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "immich-kiosk",
+      "category": "Brand Logos",
+      "tags": [
+        "immich",
+        "kiosk"
+      ]
+    },
+    {
+      "id": "db-immich-power-tools",
+      "name": "immich power tools",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "immich-power-tools",
+      "category": "Brand Logos",
+      "tags": [
+        "immich",
+        "power",
+        "tools"
+      ]
+    },
+    {
+      "id": "db-immich-public-proxy",
+      "name": "immich public proxy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "immich-public-proxy",
+      "category": "Brand Logos",
+      "tags": [
+        "immich",
+        "public",
+        "proxy"
+      ]
+    },
+    {
+      "id": "db-immich",
+      "name": "immich",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "immich",
+      "category": "Brand Logos",
+      "tags": [
+        "immich"
+      ]
+    },
+    {
+      "id": "db-incus",
+      "name": "incus",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "incus",
+      "category": "Brand Logos",
+      "tags": [
+        "incus"
+      ]
+    },
+    {
+      "id": "db-infinite-craft",
+      "name": "infinite craft",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "infinite-craft",
+      "category": "Brand Logos",
+      "tags": [
+        "infinite",
+        "craft"
+      ]
+    },
+    {
+      "id": "db-infisical",
+      "name": "infisical",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "infisical",
+      "category": "Brand Logos",
+      "tags": [
+        "infisical"
+      ]
+    },
+    {
+      "id": "db-influxdb",
+      "name": "influxdb",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "influxdb",
+      "category": "Brand Logos",
+      "tags": [
+        "influxdb"
+      ]
+    },
+    {
+      "id": "db-infoblox",
+      "name": "infoblox",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "infoblox",
+      "category": "Brand Logos",
+      "tags": [
+        "infoblox"
+      ]
+    },
+    {
+      "id": "db-infomaniak-k",
+      "name": "infomaniak k",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "infomaniak-k",
+      "category": "Brand Logos",
+      "tags": [
+        "infomaniak",
+        "k"
+      ]
+    },
+    {
+      "id": "db-infomaniak-kdrive-dark",
+      "name": "infomaniak kdrive dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "infomaniak-kdrive-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "infomaniak",
+        "kdrive",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-infomaniak-kdrive-light",
+      "name": "infomaniak kdrive light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "infomaniak-kdrive-light",
+      "category": "Brand Logos",
+      "tags": [
+        "infomaniak",
+        "kdrive",
+        "light"
+      ]
+    },
+    {
+      "id": "db-infomaniak-kmeet-dark",
+      "name": "infomaniak kmeet dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "infomaniak-kmeet-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "infomaniak",
+        "kmeet",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-infomaniak-kmeet-light",
+      "name": "infomaniak kmeet light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "infomaniak-kmeet-light",
+      "category": "Brand Logos",
+      "tags": [
+        "infomaniak",
+        "kmeet",
+        "light"
+      ]
+    },
+    {
+      "id": "db-infomaniak-swisstransfer-dark",
+      "name": "infomaniak swisstransfer dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "infomaniak-swisstransfer-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "infomaniak",
+        "swisstransfer",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-infomaniak-swisstransfer-light",
+      "name": "infomaniak swisstransfer light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "infomaniak-swisstransfer-light",
+      "category": "Brand Logos",
+      "tags": [
+        "infomaniak",
+        "swisstransfer",
+        "light"
+      ]
+    },
+    {
+      "id": "db-inoreader",
+      "name": "inoreader",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "inoreader",
+      "category": "Brand Logos",
+      "tags": [
+        "inoreader"
+      ]
+    },
+    {
+      "id": "db-instagram",
+      "name": "instagram",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "instagram",
+      "category": "Brand Logos",
+      "tags": [
+        "instagram"
+      ]
+    },
+    {
+      "id": "db-intellij",
+      "name": "intellij",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "intellij",
+      "category": "Brand Logos",
+      "tags": [
+        "intellij"
+      ]
+    },
+    {
+      "id": "db-inventree",
+      "name": "inventree",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "inventree",
+      "category": "Brand Logos",
+      "tags": [
+        "inventree"
+      ]
+    },
+    {
+      "id": "db-invidious",
+      "name": "invidious",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "invidious",
+      "category": "Brand Logos",
+      "tags": [
+        "invidious"
+      ]
+    },
+    {
+      "id": "db-invisioncommunity",
+      "name": "invisioncommunity",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "invisioncommunity",
+      "category": "Brand Logos",
+      "tags": [
+        "invisioncommunity"
+      ]
+    },
+    {
+      "id": "db-invoice-ninja-light",
+      "name": "invoice ninja light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "invoice-ninja-light",
+      "category": "Brand Logos",
+      "tags": [
+        "invoice",
+        "ninja",
+        "light"
+      ]
+    },
+    {
+      "id": "db-invoice-ninja",
+      "name": "invoice ninja",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "invoice-ninja",
+      "category": "Brand Logos",
+      "tags": [
+        "invoice",
+        "ninja"
+      ]
+    },
+    {
+      "id": "db-invoiceplane",
+      "name": "invoiceplane",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "invoiceplane",
+      "category": "Brand Logos",
+      "tags": [
+        "invoiceplane"
+      ]
+    },
+    {
+      "id": "db-invoke-ai",
+      "name": "invoke ai",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "invoke-ai",
+      "category": "Brand Logos",
+      "tags": [
+        "invoke",
+        "ai"
+      ]
+    },
+    {
+      "id": "db-iobroker",
+      "name": "iobroker",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "iobroker",
+      "category": "Brand Logos",
+      "tags": [
+        "iobroker"
+      ]
+    },
+    {
+      "id": "db-ionos",
+      "name": "ionos",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ionos",
+      "category": "Brand Logos",
+      "tags": [
+        "ionos"
+      ]
+    },
+    {
+      "id": "db-ipboard",
+      "name": "ipboard",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ipboard",
+      "category": "Brand Logos",
+      "tags": [
+        "ipboard"
+      ]
+    },
+    {
+      "id": "db-ipfs-light",
+      "name": "ipfs light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ipfs-light",
+      "category": "Brand Logos",
+      "tags": [
+        "ipfs",
+        "light"
+      ]
+    },
+    {
+      "id": "db-ipfs",
+      "name": "ipfs",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ipfs",
+      "category": "Brand Logos",
+      "tags": [
+        "ipfs"
+      ]
+    },
+    {
+      "id": "db-ispconfig",
+      "name": "ispconfig",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ispconfig",
+      "category": "Brand Logos",
+      "tags": [
+        "ispconfig"
+      ]
+    },
+    {
+      "id": "db-issabel-pbx-dark",
+      "name": "issabel pbx dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "issabel-pbx-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "issabel",
+        "pbx",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-issabel-pbx-wordmark-dark",
+      "name": "issabel pbx wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "issabel-pbx-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "issabel",
+        "pbx",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-issabel-pbx-wordmark",
+      "name": "issabel pbx wordmark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "issabel-pbx-wordmark",
+      "category": "Brand Logos",
+      "tags": [
+        "issabel",
+        "pbx",
+        "wordmark"
+      ]
+    },
+    {
+      "id": "db-issabel-pbx",
+      "name": "issabel pbx",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "issabel-pbx",
+      "category": "Brand Logos",
+      "tags": [
+        "issabel",
+        "pbx"
+      ]
+    },
+    {
+      "id": "db-istio",
+      "name": "istio",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "istio",
+      "category": "Brand Logos",
+      "tags": [
+        "istio"
+      ]
+    },
+    {
+      "id": "db-it-tools-light",
+      "name": "it tools light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "it-tools-light",
+      "category": "Brand Logos",
+      "tags": [
+        "it",
+        "tools",
+        "light"
+      ]
+    },
+    {
+      "id": "db-it-tools",
+      "name": "it tools",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "it-tools",
+      "category": "Brand Logos",
+      "tags": [
+        "it",
+        "tools"
+      ]
+    },
+    {
+      "id": "db-italki",
+      "name": "italki",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "italki",
+      "category": "Brand Logos",
+      "tags": [
+        "italki"
+      ]
+    },
+    {
+      "id": "db-itop",
+      "name": "itop",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "itop",
+      "category": "Brand Logos",
+      "tags": [
+        "itop"
+      ]
+    }
+  ]
+}

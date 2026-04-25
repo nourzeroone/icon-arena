@@ -1,0 +1,1234 @@
+{
+  "key": "k",
+  "version": "20260414_001",
+  "records": [
+    {
+      "id": "db-kagi",
+      "name": "kagi",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kagi",
+      "category": "Brand Logos",
+      "tags": [
+        "kagi"
+      ]
+    },
+    {
+      "id": "db-kali-linux",
+      "name": "kali linux",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kali-linux",
+      "category": "Brand Logos",
+      "tags": [
+        "kali",
+        "linux"
+      ]
+    },
+    {
+      "id": "db-kamatera",
+      "name": "kamatera",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kamatera",
+      "category": "Brand Logos",
+      "tags": [
+        "kamatera"
+      ]
+    },
+    {
+      "id": "db-kanboard-light",
+      "name": "kanboard light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kanboard-light",
+      "category": "Brand Logos",
+      "tags": [
+        "kanboard",
+        "light"
+      ]
+    },
+    {
+      "id": "db-kanboard",
+      "name": "kanboard",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kanboard",
+      "category": "Brand Logos",
+      "tags": [
+        "kanboard"
+      ]
+    },
+    {
+      "id": "db-kanidm",
+      "name": "kanidm",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kanidm",
+      "category": "Brand Logos",
+      "tags": [
+        "kanidm"
+      ]
+    },
+    {
+      "id": "db-kapowarr",
+      "name": "kapowarr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kapowarr",
+      "category": "Brand Logos",
+      "tags": [
+        "kapowarr"
+      ]
+    },
+    {
+      "id": "db-karakeep-dark",
+      "name": "karakeep dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "karakeep-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "karakeep",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-karakeep",
+      "name": "karakeep",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "karakeep",
+      "category": "Brand Logos",
+      "tags": [
+        "karakeep"
+      ]
+    },
+    {
+      "id": "db-kasm-workspaces",
+      "name": "kasm workspaces",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kasm-workspaces",
+      "category": "Brand Logos",
+      "tags": [
+        "kasm",
+        "workspaces"
+      ]
+    },
+    {
+      "id": "db-kasm",
+      "name": "kasm",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kasm",
+      "category": "Brand Logos",
+      "tags": [
+        "kasm"
+      ]
+    },
+    {
+      "id": "db-kasten-k10",
+      "name": "kasten k10",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kasten-k10",
+      "category": "Brand Logos",
+      "tags": [
+        "kasten",
+        "k10"
+      ]
+    },
+    {
+      "id": "db-kaufland",
+      "name": "kaufland",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kaufland",
+      "category": "Brand Logos",
+      "tags": [
+        "kaufland"
+      ]
+    },
+    {
+      "id": "db-kavita",
+      "name": "kavita",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kavita",
+      "category": "Brand Logos",
+      "tags": [
+        "kavita"
+      ]
+    },
+    {
+      "id": "db-kbin",
+      "name": "kbin",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kbin",
+      "category": "Brand Logos",
+      "tags": [
+        "kbin"
+      ]
+    },
+    {
+      "id": "db-keda",
+      "name": "keda",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "keda",
+      "category": "Brand Logos",
+      "tags": [
+        "keda"
+      ]
+    },
+    {
+      "id": "db-keenetic-alt",
+      "name": "keenetic alt",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "keenetic-alt",
+      "category": "Brand Logos",
+      "tags": [
+        "keenetic",
+        "alt"
+      ]
+    },
+    {
+      "id": "db-keenetic",
+      "name": "keenetic",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "keenetic",
+      "category": "Brand Logos",
+      "tags": [
+        "keenetic"
+      ]
+    },
+    {
+      "id": "db-keepassxc",
+      "name": "keepassxc",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "keepassxc",
+      "category": "Brand Logos",
+      "tags": [
+        "keepassxc"
+      ]
+    },
+    {
+      "id": "db-keeper-security",
+      "name": "keeper security",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "keeper-security",
+      "category": "Brand Logos",
+      "tags": [
+        "keeper",
+        "security"
+      ]
+    },
+    {
+      "id": "db-keila",
+      "name": "keila",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "keila",
+      "category": "Brand Logos",
+      "tags": [
+        "keila"
+      ]
+    },
+    {
+      "id": "db-kerberos",
+      "name": "kerberos",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kerberos",
+      "category": "Brand Logos",
+      "tags": [
+        "kerberos"
+      ]
+    },
+    {
+      "id": "db-kestra",
+      "name": "kestra",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kestra",
+      "category": "Brand Logos",
+      "tags": [
+        "kestra"
+      ]
+    },
+    {
+      "id": "db-keybr",
+      "name": "keybr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "keybr",
+      "category": "Brand Logos",
+      "tags": [
+        "keybr"
+      ]
+    },
+    {
+      "id": "db-keycloak",
+      "name": "keycloak",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "keycloak",
+      "category": "Brand Logos",
+      "tags": [
+        "keycloak"
+      ]
+    },
+    {
+      "id": "db-keyoxide-alt",
+      "name": "keyoxide alt",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "keyoxide-alt",
+      "category": "Brand Logos",
+      "tags": [
+        "keyoxide",
+        "alt"
+      ]
+    },
+    {
+      "id": "db-keyoxide",
+      "name": "keyoxide",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "keyoxide",
+      "category": "Brand Logos",
+      "tags": [
+        "keyoxide"
+      ]
+    },
+    {
+      "id": "db-kibana",
+      "name": "kibana",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kibana",
+      "category": "Brand Logos",
+      "tags": [
+        "kibana"
+      ]
+    },
+    {
+      "id": "db-kick-light",
+      "name": "kick light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kick-light",
+      "category": "Brand Logos",
+      "tags": [
+        "kick",
+        "light"
+      ]
+    },
+    {
+      "id": "db-kick",
+      "name": "kick",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kick",
+      "category": "Brand Logos",
+      "tags": [
+        "kick"
+      ]
+    },
+    {
+      "id": "db-kickstarter",
+      "name": "kickstarter",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kickstarter",
+      "category": "Brand Logos",
+      "tags": [
+        "kickstarter"
+      ]
+    },
+    {
+      "id": "db-kimai",
+      "name": "kimai",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kimai",
+      "category": "Brand Logos",
+      "tags": [
+        "kimai"
+      ]
+    },
+    {
+      "id": "db-kimi-ai",
+      "name": "kimi ai",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kimi-ai",
+      "category": "Brand Logos",
+      "tags": [
+        "kimi",
+        "ai"
+      ]
+    },
+    {
+      "id": "db-kinopub",
+      "name": "kinopub",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kinopub",
+      "category": "Brand Logos",
+      "tags": [
+        "kinopub"
+      ]
+    },
+    {
+      "id": "db-kinto",
+      "name": "kinto",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kinto",
+      "category": "Brand Logos",
+      "tags": [
+        "kinto"
+      ]
+    },
+    {
+      "id": "db-kirby-light",
+      "name": "kirby light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kirby-light",
+      "category": "Brand Logos",
+      "tags": [
+        "kirby",
+        "light"
+      ]
+    },
+    {
+      "id": "db-kirby-wordmark-dark",
+      "name": "kirby wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kirby-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "kirby",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-kirby-wordmark-light",
+      "name": "kirby wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kirby-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "kirby",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-kirby",
+      "name": "kirby",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kirby",
+      "category": "Brand Logos",
+      "tags": [
+        "kirby"
+      ]
+    },
+    {
+      "id": "db-kitana",
+      "name": "kitana",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kitana",
+      "category": "Brand Logos",
+      "tags": [
+        "kitana"
+      ]
+    },
+    {
+      "id": "db-kitchenowl",
+      "name": "kitchenowl",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kitchenowl",
+      "category": "Brand Logos",
+      "tags": [
+        "kitchenowl"
+      ]
+    },
+    {
+      "id": "db-kiwix-light",
+      "name": "kiwix light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kiwix-light",
+      "category": "Brand Logos",
+      "tags": [
+        "kiwix",
+        "light"
+      ]
+    },
+    {
+      "id": "db-kiwix",
+      "name": "kiwix",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kiwix",
+      "category": "Brand Logos",
+      "tags": [
+        "kiwix"
+      ]
+    },
+    {
+      "id": "db-kleinanzeigen",
+      "name": "kleinanzeigen",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kleinanzeigen",
+      "category": "Brand Logos",
+      "tags": [
+        "kleinanzeigen"
+      ]
+    },
+    {
+      "id": "db-kleopatra",
+      "name": "kleopatra",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kleopatra",
+      "category": "Brand Logos",
+      "tags": [
+        "kleopatra"
+      ]
+    },
+    {
+      "id": "db-klipper",
+      "name": "klipper",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "klipper",
+      "category": "Brand Logos",
+      "tags": [
+        "klipper"
+      ]
+    },
+    {
+      "id": "db-knx",
+      "name": "knx",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "knx",
+      "category": "Brand Logos",
+      "tags": [
+        "knx"
+      ]
+    },
+    {
+      "id": "db-ko-fi",
+      "name": "ko fi",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ko-fi",
+      "category": "Brand Logos",
+      "tags": [
+        "ko",
+        "fi"
+      ]
+    },
+    {
+      "id": "db-ko-insight",
+      "name": "ko insight",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ko-insight",
+      "category": "Brand Logos",
+      "tags": [
+        "ko",
+        "insight"
+      ]
+    },
+    {
+      "id": "db-kodi",
+      "name": "kodi",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kodi",
+      "category": "Brand Logos",
+      "tags": [
+        "kodi"
+      ]
+    },
+    {
+      "id": "db-koel",
+      "name": "koel",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "koel",
+      "category": "Brand Logos",
+      "tags": [
+        "koel"
+      ]
+    },
+    {
+      "id": "db-koillection-light",
+      "name": "koillection light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "koillection-light",
+      "category": "Brand Logos",
+      "tags": [
+        "koillection",
+        "light"
+      ]
+    },
+    {
+      "id": "db-koillection",
+      "name": "koillection",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "koillection",
+      "category": "Brand Logos",
+      "tags": [
+        "koillection"
+      ]
+    },
+    {
+      "id": "db-koito",
+      "name": "koito",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "koito",
+      "category": "Brand Logos",
+      "tags": [
+        "koito"
+      ]
+    },
+    {
+      "id": "db-komga",
+      "name": "komga",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "komga",
+      "category": "Brand Logos",
+      "tags": [
+        "komga"
+      ]
+    },
+    {
+      "id": "db-komodo",
+      "name": "komodo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "komodo",
+      "category": "Brand Logos",
+      "tags": [
+        "komodo"
+      ]
+    },
+    {
+      "id": "db-kontoj",
+      "name": "kontoj",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kontoj",
+      "category": "Brand Logos",
+      "tags": [
+        "kontoj"
+      ]
+    },
+    {
+      "id": "db-kook",
+      "name": "kook",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kook",
+      "category": "Brand Logos",
+      "tags": [
+        "kook"
+      ]
+    },
+    {
+      "id": "db-kopia",
+      "name": "kopia",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kopia",
+      "category": "Brand Logos",
+      "tags": [
+        "kopia"
+      ]
+    },
+    {
+      "id": "db-kotlin",
+      "name": "kotlin",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kotlin",
+      "category": "Brand Logos",
+      "tags": [
+        "kotlin"
+      ]
+    },
+    {
+      "id": "db-kpn",
+      "name": "kpn",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kpn",
+      "category": "Brand Logos",
+      "tags": [
+        "kpn"
+      ]
+    },
+    {
+      "id": "db-krakend",
+      "name": "krakend",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "krakend",
+      "category": "Brand Logos",
+      "tags": [
+        "krakend"
+      ]
+    },
+    {
+      "id": "db-krokiet",
+      "name": "krokiet",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "krokiet",
+      "category": "Brand Logos",
+      "tags": [
+        "krokiet"
+      ]
+    },
+    {
+      "id": "db-krusader",
+      "name": "krusader",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "krusader",
+      "category": "Brand Logos",
+      "tags": [
+        "krusader"
+      ]
+    },
+    {
+      "id": "db-ksuite",
+      "name": "ksuite",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ksuite",
+      "category": "Brand Logos",
+      "tags": [
+        "ksuite"
+      ]
+    },
+    {
+      "id": "db-kubernetes-dashboard",
+      "name": "kubernetes dashboard",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kubernetes-dashboard",
+      "category": "Brand Logos",
+      "tags": [
+        "kubernetes",
+        "dashboard"
+      ]
+    },
+    {
+      "id": "db-kubernetes",
+      "name": "kubernetes",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kubernetes",
+      "category": "Brand Logos",
+      "tags": [
+        "kubernetes"
+      ]
+    },
+    {
+      "id": "db-kubetail",
+      "name": "kubetail",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kubetail",
+      "category": "Brand Logos",
+      "tags": [
+        "kubetail"
+      ]
+    },
+    {
+      "id": "db-kubuntu-linux",
+      "name": "kubuntu linux",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kubuntu-linux",
+      "category": "Brand Logos",
+      "tags": [
+        "kubuntu",
+        "linux"
+      ]
+    },
+    {
+      "id": "db-kutt",
+      "name": "kutt",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kutt",
+      "category": "Brand Logos",
+      "tags": [
+        "kutt"
+      ]
+    },
+    {
+      "id": "db-kyoo",
+      "name": "kyoo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "kyoo",
+      "category": "Brand Logos",
+      "tags": [
+        "kyoo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "generatedAt": "2026-04-19T04:15:04.049Z",
+  "source": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\iconify-003-metadata.sql",
+  "statementsPerPart": 50,
+  "totalStatements": 2423,
+  "partCount": 49,
+  "parts": [
+    {
+      "partIndex": 1,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-001.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 2,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-002.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 3,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-003.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 4,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-004.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 5,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-005.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 6,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-006.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 7,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-007.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 8,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-008.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 9,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-009.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 10,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-010.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 11,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-011.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 12,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-012.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 13,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-013.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 14,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-014.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 15,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-015.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 16,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-016.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 17,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-017.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 18,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-018.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 19,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-019.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 20,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-020.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 21,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-021.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 22,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-022.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 23,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-023.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 24,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-024.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 25,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-025.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 26,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-026.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 27,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-027.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 28,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-028.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 29,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-029.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 30,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-030.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 31,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-031.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 32,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-032.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 33,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-033.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 34,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-034.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 35,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-035.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 36,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-036.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 37,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-037.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 38,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-038.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 39,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-039.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 40,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-040.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 41,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-041.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 42,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-042.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 43,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-043.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 44,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-044.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 45,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-045.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 46,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-046.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 47,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-047.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 48,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-048.sql",
+      "statements": 50
+    },
+    {
+      "partIndex": 49,
+      "file": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\split\\iconify-003-50\\iconify-003-metadata.part-049.sql",
+      "statements": 23
+    }
+  ]
+}

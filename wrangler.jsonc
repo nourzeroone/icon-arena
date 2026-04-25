@@ -1,0 +1,19 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "icon-arena-ui",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-04-16",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "icon-arena-db",
+      "database_id": "<YOUR_D1_DATABASE_ID_HERE>"
+    }
+  ],
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

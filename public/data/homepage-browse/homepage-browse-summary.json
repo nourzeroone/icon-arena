@@ -1,0 +1,180 @@
+{
+  "generatedAt": "2026-04-23T01:15:25.809Z",
+  "source": {
+    "icons": 211392,
+    "facetDefinitions": 11,
+    "iconFacets": 2769389,
+    "mode": "precomputed"
+  },
+  "sections": {
+    "heroQuickLinks": 4,
+    "popularTopics": [
+      {
+        "key": "arrows-and-navigation",
+        "label": "Arrows & Navigation",
+        "iconCount": 8630
+      },
+      {
+        "key": "files-and-folders",
+        "label": "Files & Folders",
+        "iconCount": 6658
+      },
+      {
+        "key": "travel-and-maps",
+        "label": "Travel & Maps",
+        "iconCount": 5794
+      },
+      {
+        "key": "people-and-profiles",
+        "label": "People & Profiles",
+        "iconCount": 5620
+      },
+      {
+        "key": "messaging",
+        "label": "Messaging",
+        "iconCount": 4848
+      },
+      {
+        "key": "social",
+        "label": "Social",
+        "iconCount": 4336
+      },
+      {
+        "key": "editing",
+        "label": "Editing",
+        "iconCount": 3949
+      },
+      {
+        "key": "security",
+        "label": "Security",
+        "iconCount": 2636
+      },
+      {
+        "key": "business-and-finance",
+        "label": "Business & Finance",
+        "iconCount": 2507
+      },
+      {
+        "key": "weather",
+        "label": "Weather",
+        "iconCount": 2506
+      },
+      {
+        "key": "shopping",
+        "label": "Shopping",
+        "iconCount": 1098
+      },
+      {
+        "key": "health-and-medical",
+        "label": "Health & Medical",
+        "iconCount": 954
+      }
+    ],
+    "styles": [
+      {
+        "key": "outline",
+        "label": "Outline",
+        "iconCount": 161738
+      },
+      {
+        "key": "filled",
+        "label": "Filled",
+        "iconCount": 10670
+      },
+      {
+        "key": "multicolor",
+        "label": "Multicolor",
+        "iconCount": 31212
+      },
+      {
+        "key": "duotone",
+        "label": "Duotone",
+        "iconCount": 2175
+      },
+      {
+        "key": "rounded",
+        "label": "Rounded",
+        "iconCount": 2137
+      },
+      {
+        "key": "sharp",
+        "label": "Sharp",
+        "iconCount": 2137
+      },
+      {
+        "key": "rectangular",
+        "label": "Rectangular",
+        "iconCount": 1323
+      }
+    ],
+    "collections": [
+      {
+        "key": "fluent",
+        "label": "Fluent",
+        "iconCount": 19260
+      },
+      {
+        "key": "material-symbols-light",
+        "label": "Material Symbols Light",
+        "iconCount": 15375
+      },
+      {
+        "key": "material-symbols",
+        "label": "Material Symbols",
+        "iconCount": 15301
+      },
+      {
+        "key": "ph",
+        "label": "Ph",
+        "iconCount": 9072
+      },
+      {
+        "key": "hugeicons",
+        "label": "Hugeicons",
+        "iconCount": 5042
+      },
+      {
+        "key": "boxicons",
+        "label": "Boxicons",
+        "iconCount": 3768
+      },
+      {
+        "key": "noto",
+        "label": "Noto",
+        "iconCount": 3710
+      },
+      {
+        "key": "simple-icons",
+        "label": "Simple Icons",
+        "iconCount": 3423
+      },
+      {
+        "key": "icon-park",
+        "label": "Icon Park",
+        "iconCount": 2658
+      },
+      {
+        "key": "carbon",
+        "label": "Carbon",
+        "iconCount": 2491
+      }
+    ],
+    "coreCategories": [
+      {
+        "key": "interface-icons",
+        "label": "Interface Icons",
+        "iconCount": 196036
+      },
+      {
+        "key": "brand-logos",
+        "label": "Brand Logos",
+        "iconCount": 14033
+      },
+      {
+        "key": "flags",
+        "label": "Flags",
+        "iconCount": 1323
+      }
+    ]
+  }
+}

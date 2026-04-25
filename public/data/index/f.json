@@ -1,0 +1,2112 @@
+{
+  "key": "f",
+  "version": "20260414_001",
+  "records": [
+    {
+      "id": "db-f-droid",
+      "name": "f droid",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "f-droid",
+      "category": "Brand Logos",
+      "tags": [
+        "f",
+        "droid"
+      ]
+    },
+    {
+      "id": "db-f1-dash",
+      "name": "f1 dash",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "f1-dash",
+      "category": "Brand Logos",
+      "tags": [
+        "f1",
+        "dash"
+      ]
+    },
+    {
+      "id": "db-facebook-messenger",
+      "name": "facebook messenger",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "facebook-messenger",
+      "category": "Brand Logos",
+      "tags": [
+        "facebook",
+        "messenger"
+      ]
+    },
+    {
+      "id": "db-facebook",
+      "name": "facebook",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "facebook",
+      "category": "Brand Logos",
+      "tags": [
+        "facebook"
+      ]
+    },
+    {
+      "id": "db-falcon-player-dark",
+      "name": "falcon player dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "falcon-player-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "falcon",
+        "player",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-falcon-player",
+      "name": "falcon player",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "falcon-player",
+      "category": "Brand Logos",
+      "tags": [
+        "falcon",
+        "player"
+      ]
+    },
+    {
+      "id": "db-fast-com-light",
+      "name": "fast com light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fast-com-light",
+      "category": "Brand Logos",
+      "tags": [
+        "fast",
+        "com",
+        "light"
+      ]
+    },
+    {
+      "id": "db-fast-com",
+      "name": "fast com",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fast-com",
+      "category": "Brand Logos",
+      "tags": [
+        "fast",
+        "com"
+      ]
+    },
+    {
+      "id": "db-fastapi-wordmark-light",
+      "name": "fastapi wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fastapi-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "fastapi",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-fastapi",
+      "name": "fastapi",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fastapi",
+      "category": "Brand Logos",
+      "tags": [
+        "fastapi"
+      ]
+    },
+    {
+      "id": "db-fasten-health",
+      "name": "fasten health",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fasten-health",
+      "category": "Brand Logos",
+      "tags": [
+        "fasten",
+        "health"
+      ]
+    },
+    {
+      "id": "db-fastmail",
+      "name": "fastmail",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fastmail",
+      "category": "Brand Logos",
+      "tags": [
+        "fastmail"
+      ]
+    },
+    {
+      "id": "db-fedora-alt",
+      "name": "fedora alt",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fedora-alt",
+      "category": "Brand Logos",
+      "tags": [
+        "fedora",
+        "alt"
+      ]
+    },
+    {
+      "id": "db-fedora",
+      "name": "fedora",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fedora",
+      "category": "Brand Logos",
+      "tags": [
+        "fedora"
+      ]
+    },
+    {
+      "id": "db-feedbase-light",
+      "name": "feedbase light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "feedbase-light",
+      "category": "Brand Logos",
+      "tags": [
+        "feedbase",
+        "light"
+      ]
+    },
+    {
+      "id": "db-feedbase",
+      "name": "feedbase",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "feedbase",
+      "category": "Brand Logos",
+      "tags": [
+        "feedbase"
+      ]
+    },
+    {
+      "id": "db-feedbin-light",
+      "name": "feedbin light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "feedbin-light",
+      "category": "Brand Logos",
+      "tags": [
+        "feedbin",
+        "light"
+      ]
+    },
+    {
+      "id": "db-feedbin",
+      "name": "feedbin",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "feedbin",
+      "category": "Brand Logos",
+      "tags": [
+        "feedbin"
+      ]
+    },
+    {
+      "id": "db-feedly",
+      "name": "feedly",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "feedly",
+      "category": "Brand Logos",
+      "tags": [
+        "feedly"
+      ]
+    },
+    {
+      "id": "db-feedlynx-light",
+      "name": "feedlynx light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "feedlynx-light",
+      "category": "Brand Logos",
+      "tags": [
+        "feedlynx",
+        "light"
+      ]
+    },
+    {
+      "id": "db-feedlynx",
+      "name": "feedlynx",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "feedlynx",
+      "category": "Brand Logos",
+      "tags": [
+        "feedlynx"
+      ]
+    },
+    {
+      "id": "db-feishin",
+      "name": "feishin",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "feishin",
+      "category": "Brand Logos",
+      "tags": [
+        "feishin"
+      ]
+    },
+    {
+      "id": "db-fenrus-light",
+      "name": "fenrus light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fenrus-light",
+      "category": "Brand Logos",
+      "tags": [
+        "fenrus",
+        "light"
+      ]
+    },
+    {
+      "id": "db-fenrus",
+      "name": "fenrus",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fenrus",
+      "category": "Brand Logos",
+      "tags": [
+        "fenrus"
+      ]
+    },
+    {
+      "id": "db-ferdium",
+      "name": "ferdium",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ferdium",
+      "category": "Brand Logos",
+      "tags": [
+        "ferdium"
+      ]
+    },
+    {
+      "id": "db-ferretdb",
+      "name": "ferretdb",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ferretdb",
+      "category": "Brand Logos",
+      "tags": [
+        "ferretdb"
+      ]
+    },
+    {
+      "id": "db-fidelity",
+      "name": "fidelity",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fidelity",
+      "category": "Brand Logos",
+      "tags": [
+        "fidelity"
+      ]
+    },
+    {
+      "id": "db-fider",
+      "name": "fider",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fider",
+      "category": "Brand Logos",
+      "tags": [
+        "fider"
+      ]
+    },
+    {
+      "id": "db-figma",
+      "name": "figma",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "figma",
+      "category": "Brand Logos",
+      "tags": [
+        "figma"
+      ]
+    },
+    {
+      "id": "db-filebot",
+      "name": "filebot",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "filebot",
+      "category": "Brand Logos",
+      "tags": [
+        "filebot"
+      ]
+    },
+    {
+      "id": "db-filebrowser-quantum",
+      "name": "filebrowser quantum",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "filebrowser-quantum",
+      "category": "Brand Logos",
+      "tags": [
+        "filebrowser",
+        "quantum"
+      ]
+    },
+    {
+      "id": "db-filebrowser",
+      "name": "filebrowser",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "filebrowser",
+      "category": "Brand Logos",
+      "tags": [
+        "filebrowser"
+      ]
+    },
+    {
+      "id": "db-filecloud",
+      "name": "filecloud",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "filecloud",
+      "category": "Brand Logos",
+      "tags": [
+        "filecloud"
+      ]
+    },
+    {
+      "id": "db-fileflows",
+      "name": "fileflows",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fileflows",
+      "category": "Brand Logos",
+      "tags": [
+        "fileflows"
+      ]
+    },
+    {
+      "id": "db-filegator",
+      "name": "filegator",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "filegator",
+      "category": "Brand Logos",
+      "tags": [
+        "filegator"
+      ]
+    },
+    {
+      "id": "db-filerun",
+      "name": "filerun",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "filerun",
+      "category": "Brand Logos",
+      "tags": [
+        "filerun"
+      ]
+    },
+    {
+      "id": "db-files-community",
+      "name": "files community",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "files-community",
+      "category": "Brand Logos",
+      "tags": [
+        "files",
+        "community"
+      ]
+    },
+    {
+      "id": "db-files",
+      "name": "files",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "files",
+      "category": "Brand Logos",
+      "tags": [
+        "files"
+      ]
+    },
+    {
+      "id": "db-filestash",
+      "name": "filestash",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "filestash",
+      "category": "Brand Logos",
+      "tags": [
+        "filestash"
+      ]
+    },
+    {
+      "id": "db-filezilla",
+      "name": "filezilla",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "filezilla",
+      "category": "Brand Logos",
+      "tags": [
+        "filezilla"
+      ]
+    },
+    {
+      "id": "db-finamp",
+      "name": "finamp",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "finamp",
+      "category": "Brand Logos",
+      "tags": [
+        "finamp"
+      ]
+    },
+    {
+      "id": "db-findroid",
+      "name": "findroid",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "findroid",
+      "category": "Brand Logos",
+      "tags": [
+        "findroid"
+      ]
+    },
+    {
+      "id": "db-fios-light",
+      "name": "fios light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fios-light",
+      "category": "Brand Logos",
+      "tags": [
+        "fios",
+        "light"
+      ]
+    },
+    {
+      "id": "db-fios",
+      "name": "fios",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fios",
+      "category": "Brand Logos",
+      "tags": [
+        "fios"
+      ]
+    },
+    {
+      "id": "db-firebase",
+      "name": "firebase",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "firebase",
+      "category": "Brand Logos",
+      "tags": [
+        "firebase"
+      ]
+    },
+    {
+      "id": "db-firefly-iii",
+      "name": "firefly iii",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "firefly-iii",
+      "category": "Brand Logos",
+      "tags": [
+        "firefly",
+        "iii"
+      ]
+    },
+    {
+      "id": "db-firefly",
+      "name": "firefly",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "firefly",
+      "category": "Brand Logos",
+      "tags": [
+        "firefly"
+      ]
+    },
+    {
+      "id": "db-firefox-beta",
+      "name": "firefox beta",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "firefox-beta",
+      "category": "Brand Logos",
+      "tags": [
+        "firefox",
+        "beta"
+      ]
+    },
+    {
+      "id": "db-firefox-developer-edition",
+      "name": "firefox developer edition",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "firefox-developer-edition",
+      "category": "Brand Logos",
+      "tags": [
+        "firefox",
+        "developer",
+        "edition"
+      ]
+    },
+    {
+      "id": "db-firefox-lite",
+      "name": "firefox lite",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "firefox-lite",
+      "category": "Brand Logos",
+      "tags": [
+        "firefox",
+        "lite"
+      ]
+    },
+    {
+      "id": "db-firefox-nightly",
+      "name": "firefox nightly",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "firefox-nightly",
+      "category": "Brand Logos",
+      "tags": [
+        "firefox",
+        "nightly"
+      ]
+    },
+    {
+      "id": "db-firefox-reality",
+      "name": "firefox reality",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "firefox-reality",
+      "category": "Brand Logos",
+      "tags": [
+        "firefox",
+        "reality"
+      ]
+    },
+    {
+      "id": "db-firefox-send",
+      "name": "firefox send",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "firefox-send",
+      "category": "Brand Logos",
+      "tags": [
+        "firefox",
+        "send"
+      ]
+    },
+    {
+      "id": "db-firefox",
+      "name": "firefox",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "firefox",
+      "category": "Brand Logos",
+      "tags": [
+        "firefox"
+      ]
+    },
+    {
+      "id": "db-firewalla",
+      "name": "firewalla",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "firewalla",
+      "category": "Brand Logos",
+      "tags": [
+        "firewalla"
+      ]
+    },
+    {
+      "id": "db-fittrackee",
+      "name": "fittrackee",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fittrackee",
+      "category": "Brand Logos",
+      "tags": [
+        "fittrackee"
+      ]
+    },
+    {
+      "id": "db-fladder",
+      "name": "fladder",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fladder",
+      "category": "Brand Logos",
+      "tags": [
+        "fladder"
+      ]
+    },
+    {
+      "id": "db-flaresolverr",
+      "name": "flaresolverr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "flaresolverr",
+      "category": "Brand Logos",
+      "tags": [
+        "flaresolverr"
+      ]
+    },
+    {
+      "id": "db-flarum",
+      "name": "flarum",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "flarum",
+      "category": "Brand Logos",
+      "tags": [
+        "flarum"
+      ]
+    },
+    {
+      "id": "db-flathub-dark",
+      "name": "flathub dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "flathub-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "flathub",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-flathub",
+      "name": "flathub",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "flathub",
+      "category": "Brand Logos",
+      "tags": [
+        "flathub"
+      ]
+    },
+    {
+      "id": "db-flatnotes",
+      "name": "flatnotes",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "flatnotes",
+      "category": "Brand Logos",
+      "tags": [
+        "flatnotes"
+      ]
+    },
+    {
+      "id": "db-flatpak",
+      "name": "flatpak",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "flatpak",
+      "category": "Brand Logos",
+      "tags": [
+        "flatpak"
+      ]
+    },
+    {
+      "id": "db-fleetdm",
+      "name": "fleetdm",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fleetdm",
+      "category": "Brand Logos",
+      "tags": [
+        "fleetdm"
+      ]
+    },
+    {
+      "id": "db-flightradar24-light",
+      "name": "flightradar24 light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "flightradar24-light",
+      "category": "Brand Logos",
+      "tags": [
+        "flightradar24",
+        "light"
+      ]
+    },
+    {
+      "id": "db-flightradar24",
+      "name": "flightradar24",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "flightradar24",
+      "category": "Brand Logos",
+      "tags": [
+        "flightradar24"
+      ]
+    },
+    {
+      "id": "db-floatplane",
+      "name": "floatplane",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "floatplane",
+      "category": "Brand Logos",
+      "tags": [
+        "floatplane"
+      ]
+    },
+    {
+      "id": "db-flood",
+      "name": "flood",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "flood",
+      "category": "Brand Logos",
+      "tags": [
+        "flood"
+      ]
+    },
+    {
+      "id": "db-floorp",
+      "name": "floorp",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "floorp",
+      "category": "Brand Logos",
+      "tags": [
+        "floorp"
+      ]
+    },
+    {
+      "id": "db-flowise",
+      "name": "flowise",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "flowise",
+      "category": "Brand Logos",
+      "tags": [
+        "flowise"
+      ]
+    },
+    {
+      "id": "db-flowtunes",
+      "name": "flowtunes",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "flowtunes",
+      "category": "Brand Logos",
+      "tags": [
+        "flowtunes"
+      ]
+    },
+    {
+      "id": "db-fluent-reader",
+      "name": "fluent reader",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fluent-reader",
+      "category": "Brand Logos",
+      "tags": [
+        "fluent",
+        "reader"
+      ]
+    },
+    {
+      "id": "db-fluffychat-dark",
+      "name": "fluffychat dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fluffychat-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "fluffychat",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-fluffychat",
+      "name": "fluffychat",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fluffychat",
+      "category": "Brand Logos",
+      "tags": [
+        "fluffychat"
+      ]
+    },
+    {
+      "id": "db-fluidd",
+      "name": "fluidd",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fluidd",
+      "category": "Brand Logos",
+      "tags": [
+        "fluidd"
+      ]
+    },
+    {
+      "id": "db-flutter-wordmark-dark",
+      "name": "flutter wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "flutter-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "flutter",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-flutter-wordmark-light",
+      "name": "flutter wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "flutter-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "flutter",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-flutter",
+      "name": "flutter",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "flutter",
+      "category": "Brand Logos",
+      "tags": [
+        "flutter"
+      ]
+    },
+    {
+      "id": "db-flux-cd",
+      "name": "flux cd",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "flux-cd",
+      "category": "Brand Logos",
+      "tags": [
+        "flux",
+        "cd"
+      ]
+    },
+    {
+      "id": "db-flux-operator-light",
+      "name": "flux operator light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "flux-operator-light",
+      "category": "Brand Logos",
+      "tags": [
+        "flux",
+        "operator",
+        "light"
+      ]
+    },
+    {
+      "id": "db-flux-operator",
+      "name": "flux operator",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "flux-operator",
+      "category": "Brand Logos",
+      "tags": [
+        "flux",
+        "operator"
+      ]
+    },
+    {
+      "id": "db-fly-io",
+      "name": "fly io",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fly-io",
+      "category": "Brand Logos",
+      "tags": [
+        "fly",
+        "io"
+      ]
+    },
+    {
+      "id": "db-fmd",
+      "name": "fmd",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fmd",
+      "category": "Brand Logos",
+      "tags": [
+        "fmd"
+      ]
+    },
+    {
+      "id": "db-fnos",
+      "name": "fnos",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fnos",
+      "category": "Brand Logos",
+      "tags": [
+        "fnos"
+      ]
+    },
+    {
+      "id": "db-focalboard",
+      "name": "focalboard",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "focalboard",
+      "category": "Brand Logos",
+      "tags": [
+        "focalboard"
+      ]
+    },
+    {
+      "id": "db-foldingathome",
+      "name": "foldingathome",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "foldingathome",
+      "category": "Brand Logos",
+      "tags": [
+        "foldingathome"
+      ]
+    },
+    {
+      "id": "db-fontawesome",
+      "name": "fontawesome",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fontawesome",
+      "category": "Brand Logos",
+      "tags": [
+        "fontawesome"
+      ]
+    },
+    {
+      "id": "db-foreflight-dark",
+      "name": "foreflight dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "foreflight-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "foreflight",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-foreflight",
+      "name": "foreflight",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "foreflight",
+      "category": "Brand Logos",
+      "tags": [
+        "foreflight"
+      ]
+    },
+    {
+      "id": "db-forgejo",
+      "name": "forgejo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "forgejo",
+      "category": "Brand Logos",
+      "tags": [
+        "forgejo"
+      ]
+    },
+    {
+      "id": "db-formbricks",
+      "name": "formbricks",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "formbricks",
+      "category": "Brand Logos",
+      "tags": [
+        "formbricks"
+      ]
+    },
+    {
+      "id": "db-forte-light",
+      "name": "forte light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "forte-light",
+      "category": "Brand Logos",
+      "tags": [
+        "forte",
+        "light"
+      ]
+    },
+    {
+      "id": "db-forte",
+      "name": "forte",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "forte",
+      "category": "Brand Logos",
+      "tags": [
+        "forte"
+      ]
+    },
+    {
+      "id": "db-fortinet",
+      "name": "fortinet",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fortinet",
+      "category": "Brand Logos",
+      "tags": [
+        "fortinet"
+      ]
+    },
+    {
+      "id": "db-fortran",
+      "name": "fortran",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fortran",
+      "category": "Brand Logos",
+      "tags": [
+        "fortran"
+      ]
+    },
+    {
+      "id": "db-fossil",
+      "name": "fossil",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fossil",
+      "category": "Brand Logos",
+      "tags": [
+        "fossil"
+      ]
+    },
+    {
+      "id": "db-framer",
+      "name": "framer",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "framer",
+      "category": "Brand Logos",
+      "tags": [
+        "framer"
+      ]
+    },
+    {
+      "id": "db-franz",
+      "name": "franz",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "franz",
+      "category": "Brand Logos",
+      "tags": [
+        "franz"
+      ]
+    },
+    {
+      "id": "db-free-sas",
+      "name": "free sas",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "free-sas",
+      "category": "Brand Logos",
+      "tags": [
+        "free",
+        "sas"
+      ]
+    },
+    {
+      "id": "db-freedombox",
+      "name": "freedombox",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "freedombox",
+      "category": "Brand Logos",
+      "tags": [
+        "freedombox"
+      ]
+    },
+    {
+      "id": "db-freeipa",
+      "name": "freeipa",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "freeipa",
+      "category": "Brand Logos",
+      "tags": [
+        "freeipa"
+      ]
+    },
+    {
+      "id": "db-freenas",
+      "name": "freenas",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "freenas",
+      "category": "Brand Logos",
+      "tags": [
+        "freenas"
+      ]
+    },
+    {
+      "id": "db-freenom",
+      "name": "freenom",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "freenom",
+      "category": "Brand Logos",
+      "tags": [
+        "freenom"
+      ]
+    },
+    {
+      "id": "db-freepbx",
+      "name": "freepbx",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "freepbx",
+      "category": "Brand Logos",
+      "tags": [
+        "freepbx"
+      ]
+    },
+    {
+      "id": "db-freshbooks",
+      "name": "freshbooks",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "freshbooks",
+      "category": "Brand Logos",
+      "tags": [
+        "freshbooks"
+      ]
+    },
+    {
+      "id": "db-freshping-dark",
+      "name": "freshping dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "freshping-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "freshping",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-freshping",
+      "name": "freshping",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "freshping",
+      "category": "Brand Logos",
+      "tags": [
+        "freshping"
+      ]
+    },
+    {
+      "id": "db-freshrss",
+      "name": "freshrss",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "freshrss",
+      "category": "Brand Logos",
+      "tags": [
+        "freshrss"
+      ]
+    },
+    {
+      "id": "db-friendica",
+      "name": "friendica",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "friendica",
+      "category": "Brand Logos",
+      "tags": [
+        "friendica"
+      ]
+    },
+    {
+      "id": "db-frigate-light",
+      "name": "frigate light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "frigate-light",
+      "category": "Brand Logos",
+      "tags": [
+        "frigate",
+        "light"
+      ]
+    },
+    {
+      "id": "db-frigate",
+      "name": "frigate",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "frigate",
+      "category": "Brand Logos",
+      "tags": [
+        "frigate"
+      ]
+    },
+    {
+      "id": "db-fritzbox-light",
+      "name": "fritzbox light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fritzbox-light",
+      "category": "Brand Logos",
+      "tags": [
+        "fritzbox",
+        "light"
+      ]
+    },
+    {
+      "id": "db-fritzbox",
+      "name": "fritzbox",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fritzbox",
+      "category": "Brand Logos",
+      "tags": [
+        "fritzbox"
+      ]
+    },
+    {
+      "id": "db-fronius",
+      "name": "fronius",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fronius",
+      "category": "Brand Logos",
+      "tags": [
+        "fronius"
+      ]
+    },
+    {
+      "id": "db-frp",
+      "name": "frp",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "frp",
+      "category": "Brand Logos",
+      "tags": [
+        "frp"
+      ]
+    },
+    {
+      "id": "db-fruux",
+      "name": "fruux",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fruux",
+      "category": "Brand Logos",
+      "tags": [
+        "fruux"
+      ]
+    },
+    {
+      "id": "db-fulcio",
+      "name": "fulcio",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fulcio",
+      "category": "Brand Logos",
+      "tags": [
+        "fulcio"
+      ]
+    },
+    {
+      "id": "db-funkwhale-light",
+      "name": "funkwhale light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "funkwhale-light",
+      "category": "Brand Logos",
+      "tags": [
+        "funkwhale",
+        "light"
+      ]
+    },
+    {
+      "id": "db-funkwhale",
+      "name": "funkwhale",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "funkwhale",
+      "category": "Brand Logos",
+      "tags": [
+        "funkwhale"
+      ]
+    },
+    {
+      "id": "db-fusionauth-light",
+      "name": "fusionauth light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fusionauth-light",
+      "category": "Brand Logos",
+      "tags": [
+        "fusionauth",
+        "light"
+      ]
+    },
+    {
+      "id": "db-fusionauth",
+      "name": "fusionauth",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "fusionauth",
+      "category": "Brand Logos",
+      "tags": [
+        "fusionauth"
+      ]
+    }
+  ]
+}

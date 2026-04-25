@@ -1,0 +1,1174 @@
+{
+  "key": "w",
+  "version": "20260414_001",
+  "records": [
+    {
+      "id": "db-wakapi",
+      "name": "wakapi",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wakapi",
+      "category": "Brand Logos",
+      "tags": [
+        "wakapi"
+      ]
+    },
+    {
+      "id": "db-wakatime-light",
+      "name": "wakatime light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wakatime-light",
+      "category": "Brand Logos",
+      "tags": [
+        "wakatime",
+        "light"
+      ]
+    },
+    {
+      "id": "db-wakatime",
+      "name": "wakatime",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wakatime",
+      "category": "Brand Logos",
+      "tags": [
+        "wakatime"
+      ]
+    },
+    {
+      "id": "db-wallabag-light",
+      "name": "wallabag light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wallabag-light",
+      "category": "Brand Logos",
+      "tags": [
+        "wallabag",
+        "light"
+      ]
+    },
+    {
+      "id": "db-wallabag",
+      "name": "wallabag",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wallabag",
+      "category": "Brand Logos",
+      "tags": [
+        "wallabag"
+      ]
+    },
+    {
+      "id": "db-wanderer-light",
+      "name": "wanderer light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wanderer-light",
+      "category": "Brand Logos",
+      "tags": [
+        "wanderer",
+        "light"
+      ]
+    },
+    {
+      "id": "db-wanderer",
+      "name": "wanderer",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wanderer",
+      "category": "Brand Logos",
+      "tags": [
+        "wanderer"
+      ]
+    },
+    {
+      "id": "db-warpgate",
+      "name": "warpgate",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "warpgate",
+      "category": "Brand Logos",
+      "tags": [
+        "warpgate"
+      ]
+    },
+    {
+      "id": "db-watcharr-light",
+      "name": "watcharr light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "watcharr-light",
+      "category": "Brand Logos",
+      "tags": [
+        "watcharr",
+        "light"
+      ]
+    },
+    {
+      "id": "db-watcharr",
+      "name": "watcharr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "watcharr",
+      "category": "Brand Logos",
+      "tags": [
+        "watcharr"
+      ]
+    },
+    {
+      "id": "db-watchtower",
+      "name": "watchtower",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "watchtower",
+      "category": "Brand Logos",
+      "tags": [
+        "watchtower"
+      ]
+    },
+    {
+      "id": "db-wayland",
+      "name": "wayland",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wayland",
+      "category": "Brand Logos",
+      "tags": [
+        "wayland"
+      ]
+    },
+    {
+      "id": "db-waze",
+      "name": "waze",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "waze",
+      "category": "Brand Logos",
+      "tags": [
+        "waze"
+      ]
+    },
+    {
+      "id": "db-wazuh",
+      "name": "wazuh",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wazuh",
+      "category": "Brand Logos",
+      "tags": [
+        "wazuh"
+      ]
+    },
+    {
+      "id": "db-wd-mycloud",
+      "name": "wd mycloud",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wd-mycloud",
+      "category": "Brand Logos",
+      "tags": [
+        "wd",
+        "mycloud"
+      ]
+    },
+    {
+      "id": "db-web-check-dark",
+      "name": "web check dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "web-check-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "web",
+        "check",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-web-check",
+      "name": "web check",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "web-check",
+      "category": "Brand Logos",
+      "tags": [
+        "web",
+        "check"
+      ]
+    },
+    {
+      "id": "db-webdb",
+      "name": "webdb",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "webdb",
+      "category": "Brand Logos",
+      "tags": [
+        "webdb"
+      ]
+    },
+    {
+      "id": "db-webex",
+      "name": "webex",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "webex",
+      "category": "Brand Logos",
+      "tags": [
+        "webex"
+      ]
+    },
+    {
+      "id": "db-webhook",
+      "name": "webhook",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "webhook",
+      "category": "Brand Logos",
+      "tags": [
+        "webhook"
+      ]
+    },
+    {
+      "id": "db-webhookd",
+      "name": "webhookd",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "webhookd",
+      "category": "Brand Logos",
+      "tags": [
+        "webhookd"
+      ]
+    },
+    {
+      "id": "db-webkit",
+      "name": "webkit",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "webkit",
+      "category": "Brand Logos",
+      "tags": [
+        "webkit"
+      ]
+    },
+    {
+      "id": "db-webmin",
+      "name": "webmin",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "webmin",
+      "category": "Brand Logos",
+      "tags": [
+        "webmin"
+      ]
+    },
+    {
+      "id": "db-webtorrent",
+      "name": "webtorrent",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "webtorrent",
+      "category": "Brand Logos",
+      "tags": [
+        "webtorrent"
+      ]
+    },
+    {
+      "id": "db-webtrees",
+      "name": "webtrees",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "webtrees",
+      "category": "Brand Logos",
+      "tags": [
+        "webtrees"
+      ]
+    },
+    {
+      "id": "db-weibo",
+      "name": "weibo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "weibo",
+      "category": "Brand Logos",
+      "tags": [
+        "weibo"
+      ]
+    },
+    {
+      "id": "db-wekan",
+      "name": "wekan",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wekan",
+      "category": "Brand Logos",
+      "tags": [
+        "wekan"
+      ]
+    },
+    {
+      "id": "db-wero-dark",
+      "name": "wero dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wero-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "wero",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-wero",
+      "name": "wero",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wero",
+      "category": "Brand Logos",
+      "tags": [
+        "wero"
+      ]
+    },
+    {
+      "id": "db-western-digital",
+      "name": "western digital",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "western-digital",
+      "category": "Brand Logos",
+      "tags": [
+        "western",
+        "digital"
+      ]
+    },
+    {
+      "id": "db-wevr-labs",
+      "name": "wevr labs",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wevr-labs",
+      "category": "Brand Logos",
+      "tags": [
+        "wevr",
+        "labs"
+      ]
+    },
+    {
+      "id": "db-wger",
+      "name": "wger",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wger",
+      "category": "Brand Logos",
+      "tags": [
+        "wger"
+      ]
+    },
+    {
+      "id": "db-whatnot",
+      "name": "whatnot",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "whatnot",
+      "category": "Brand Logos",
+      "tags": [
+        "whatnot"
+      ]
+    },
+    {
+      "id": "db-whats-up-docker",
+      "name": "whats up docker",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "whats-up-docker",
+      "category": "Brand Logos",
+      "tags": [
+        "whats",
+        "up",
+        "docker"
+      ]
+    },
+    {
+      "id": "db-whatsapp",
+      "name": "whatsapp",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "whatsapp",
+      "category": "Brand Logos",
+      "tags": [
+        "whatsapp"
+      ]
+    },
+    {
+      "id": "db-whatseerr",
+      "name": "whatseerr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "whatseerr",
+      "category": "Brand Logos",
+      "tags": [
+        "whatseerr"
+      ]
+    },
+    {
+      "id": "db-whishper",
+      "name": "whishper",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "whishper",
+      "category": "Brand Logos",
+      "tags": [
+        "whishper"
+      ]
+    },
+    {
+      "id": "db-whisparr",
+      "name": "whisparr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "whisparr",
+      "category": "Brand Logos",
+      "tags": [
+        "whisparr"
+      ]
+    },
+    {
+      "id": "db-wiki-go",
+      "name": "wiki go",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wiki-go",
+      "category": "Brand Logos",
+      "tags": [
+        "wiki",
+        "go"
+      ]
+    },
+    {
+      "id": "db-wikidocs",
+      "name": "wikidocs",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wikidocs",
+      "category": "Brand Logos",
+      "tags": [
+        "wikidocs"
+      ]
+    },
+    {
+      "id": "db-wikijs-alt",
+      "name": "wikijs alt",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wikijs-alt",
+      "category": "Brand Logos",
+      "tags": [
+        "wikijs",
+        "alt"
+      ]
+    },
+    {
+      "id": "db-wikijs",
+      "name": "wikijs",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wikijs",
+      "category": "Brand Logos",
+      "tags": [
+        "wikijs"
+      ]
+    },
+    {
+      "id": "db-wikipedia-light",
+      "name": "wikipedia light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wikipedia-light",
+      "category": "Brand Logos",
+      "tags": [
+        "wikipedia",
+        "light"
+      ]
+    },
+    {
+      "id": "db-wikipedia",
+      "name": "wikipedia",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wikipedia",
+      "category": "Brand Logos",
+      "tags": [
+        "wikipedia"
+      ]
+    },
+    {
+      "id": "db-willow",
+      "name": "willow",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "willow",
+      "category": "Brand Logos",
+      "tags": [
+        "willow"
+      ]
+    },
+    {
+      "id": "db-windmill",
+      "name": "windmill",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "windmill",
+      "category": "Brand Logos",
+      "tags": [
+        "windmill"
+      ]
+    },
+    {
+      "id": "db-windows-10",
+      "name": "windows 10",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "windows-10",
+      "category": "Brand Logos",
+      "tags": [
+        "windows",
+        "10"
+      ]
+    },
+    {
+      "id": "db-windows-95-light",
+      "name": "windows 95 light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "windows-95-light",
+      "category": "Brand Logos",
+      "tags": [
+        "windows",
+        "95",
+        "light"
+      ]
+    },
+    {
+      "id": "db-windows-95",
+      "name": "windows 95",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "windows-95",
+      "category": "Brand Logos",
+      "tags": [
+        "windows",
+        "95"
+      ]
+    },
+    {
+      "id": "db-windows-explorer",
+      "name": "windows explorer",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "windows-explorer",
+      "category": "Brand Logos",
+      "tags": [
+        "windows",
+        "explorer"
+      ]
+    },
+    {
+      "id": "db-windows-retro-light",
+      "name": "windows retro light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "windows-retro-light",
+      "category": "Brand Logos",
+      "tags": [
+        "windows",
+        "retro",
+        "light"
+      ]
+    },
+    {
+      "id": "db-windows-retro",
+      "name": "windows retro",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "windows-retro",
+      "category": "Brand Logos",
+      "tags": [
+        "windows",
+        "retro"
+      ]
+    },
+    {
+      "id": "db-wireguard",
+      "name": "wireguard",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wireguard",
+      "category": "Brand Logos",
+      "tags": [
+        "wireguard"
+      ]
+    },
+    {
+      "id": "db-wizarr",
+      "name": "wizarr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wizarr",
+      "category": "Brand Logos",
+      "tags": [
+        "wizarr"
+      ]
+    },
+    {
+      "id": "db-wolfi-light",
+      "name": "wolfi light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wolfi-light",
+      "category": "Brand Logos",
+      "tags": [
+        "wolfi",
+        "light"
+      ]
+    },
+    {
+      "id": "db-wolfi",
+      "name": "wolfi",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wolfi",
+      "category": "Brand Logos",
+      "tags": [
+        "wolfi"
+      ]
+    },
+    {
+      "id": "db-woocommerce",
+      "name": "woocommerce",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "woocommerce",
+      "category": "Brand Logos",
+      "tags": [
+        "woocommerce"
+      ]
+    },
+    {
+      "id": "db-woodpecker-ci",
+      "name": "woodpecker ci",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "woodpecker-ci",
+      "category": "Brand Logos",
+      "tags": [
+        "woodpecker",
+        "ci"
+      ]
+    },
+    {
+      "id": "db-wooting-dark",
+      "name": "wooting dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wooting-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "wooting",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-wooting",
+      "name": "wooting",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wooting",
+      "category": "Brand Logos",
+      "tags": [
+        "wooting"
+      ]
+    },
+    {
+      "id": "db-wordpress",
+      "name": "wordpress",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wordpress",
+      "category": "Brand Logos",
+      "tags": [
+        "wordpress"
+      ]
+    },
+    {
+      "id": "db-worklenz",
+      "name": "worklenz",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "worklenz",
+      "category": "Brand Logos",
+      "tags": [
+        "worklenz"
+      ]
+    },
+    {
+      "id": "db-wotdle-light",
+      "name": "wotdle light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wotdle-light",
+      "category": "Brand Logos",
+      "tags": [
+        "wotdle",
+        "light"
+      ]
+    },
+    {
+      "id": "db-wotdle",
+      "name": "wotdle",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wotdle",
+      "category": "Brand Logos",
+      "tags": [
+        "wotdle"
+      ]
+    },
+    {
+      "id": "db-wownero",
+      "name": "wownero",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "wownero",
+      "category": "Brand Logos",
+      "tags": [
+        "wownero"
+      ]
+    },
+    {
+      "id": "db-writefreely-light",
+      "name": "writefreely light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "writefreely-light",
+      "category": "Brand Logos",
+      "tags": [
+        "writefreely",
+        "light"
+      ]
+    },
+    {
+      "id": "db-writefreely",
+      "name": "writefreely",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "writefreely",
+      "category": "Brand Logos",
+      "tags": [
+        "writefreely"
+      ]
+    }
+  ]
+}

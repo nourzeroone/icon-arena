@@ -1,0 +1,23 @@
+{
+  "key": "8",
+  "version": "20260414_001",
+  "records": [
+    {
+      "id": "db-8311",
+      "name": "8311",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "8311",
+      "category": "Brand Logos",
+      "tags": [
+        "8311"
+      ]
+    }
+  ]
+}

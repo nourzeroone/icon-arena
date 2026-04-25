@@ -1,0 +1,34 @@
+{
+  "name": "icon-arena-ui",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "iconify:collections": "node scripts/fetch_iconify_collections.js",
+    "iconify:policy": "node scripts/build_iconify_policy.js",
+    "iconify:queue": "node scripts/build_iconify_ingest_queue.js",
+    "iconify:chunk": "node scripts/ingest_iconify_metadata_chunk.js",
+    "iconify:sql": "node scripts/generate_iconify_metadata_sql.js",
+    "iconify:table-sql": "node scripts/generate_iconify_table_sql.js",
+    "iconify:table-plan": "node scripts/execute_iconify_table_batches.js",
+    "iconify:table-run": "node scripts/run_iconify_table_plan.js",
+    "facets:snapshot": "node scripts/generate_facet_snapshot.js",
+    "facets:sql": "node scripts/generate_facet_sql.js",
+    "facets:table-sql": "node scripts/generate_facet_table_sql.js",
+    "facets:table-plan": "node scripts/execute_facet_table_batches.js",
+    "facets:table-run": "node scripts/run_facet_table_plan.js",
+    "homepage:browse-manifest": "node scripts/generate_homepage_browse_manifest.js",
+    "iconify:production-manifest": "node scripts/build_iconify_production_release_manifest.js",
+    "iconify:production-audit": "node scripts/audit_iconify_production_release.js",
+    "iconify:cleanup-icons": "node scripts/generate_iconify_icon_delete_batches.js",
+    "iconify:staging-gate": "node scripts/build_iconify_staging_gate.js",
+    "iconify:staging-assets": "node scripts/build_iconify_staging_import_assets.js",
+    "iconify:staging-runbook": "node scripts/build_iconify_staging_runbook.js",
+    "cf:sync": "node scripts/sync-public.mjs",
+    "cf:dev": "wrangler dev",
+    "cf:check": "wrangler deploy --dry-run",
+    "cf:deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.14.1"
+  }
+}

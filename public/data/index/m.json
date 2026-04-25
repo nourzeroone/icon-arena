@@ -1,0 +1,2964 @@
+{
+  "key": "m",
+  "version": "20260414_001",
+  "records": [
+    {
+      "id": "db-m3u-editor",
+      "name": "m3u editor",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "m3u-editor",
+      "category": "Brand Logos",
+      "tags": [
+        "m3u",
+        "editor"
+      ]
+    },
+    {
+      "id": "db-macmon",
+      "name": "macmon",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "macmon",
+      "category": "Brand Logos",
+      "tags": [
+        "macmon"
+      ]
+    },
+    {
+      "id": "db-mail-archiver",
+      "name": "mail archiver",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mail-archiver",
+      "category": "Brand Logos",
+      "tags": [
+        "mail",
+        "archiver"
+      ]
+    },
+    {
+      "id": "db-mail-in-a-box",
+      "name": "mail in a box",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mail-in-a-box",
+      "category": "Brand Logos",
+      "tags": [
+        "mail",
+        "in",
+        "a",
+        "box"
+      ]
+    },
+    {
+      "id": "db-mailbox",
+      "name": "mailbox",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mailbox",
+      "category": "Brand Logos",
+      "tags": [
+        "mailbox"
+      ]
+    },
+    {
+      "id": "db-mailchimp-light",
+      "name": "mailchimp light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mailchimp-light",
+      "category": "Brand Logos",
+      "tags": [
+        "mailchimp",
+        "light"
+      ]
+    },
+    {
+      "id": "db-mailchimp",
+      "name": "mailchimp",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mailchimp",
+      "category": "Brand Logos",
+      "tags": [
+        "mailchimp"
+      ]
+    },
+    {
+      "id": "db-mailcow",
+      "name": "mailcow",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mailcow",
+      "category": "Brand Logos",
+      "tags": [
+        "mailcow"
+      ]
+    },
+    {
+      "id": "db-mailfence",
+      "name": "mailfence",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mailfence",
+      "category": "Brand Logos",
+      "tags": [
+        "mailfence"
+      ]
+    },
+    {
+      "id": "db-mailgun",
+      "name": "mailgun",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mailgun",
+      "category": "Brand Logos",
+      "tags": [
+        "mailgun"
+      ]
+    },
+    {
+      "id": "db-mailjet",
+      "name": "mailjet",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mailjet",
+      "category": "Brand Logos",
+      "tags": [
+        "mailjet"
+      ]
+    },
+    {
+      "id": "db-mailpit",
+      "name": "mailpit",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mailpit",
+      "category": "Brand Logos",
+      "tags": [
+        "mailpit"
+      ]
+    },
+    {
+      "id": "db-mainsail",
+      "name": "mainsail",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mainsail",
+      "category": "Brand Logos",
+      "tags": [
+        "mainsail"
+      ]
+    },
+    {
+      "id": "db-maintainerr",
+      "name": "maintainerr",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "maintainerr",
+      "category": "Brand Logos",
+      "tags": [
+        "maintainerr"
+      ]
+    },
+    {
+      "id": "db-maker-world-dark",
+      "name": "maker world dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "maker-world-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "maker",
+        "world",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-maker-world",
+      "name": "maker world",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "maker-world",
+      "category": "Brand Logos",
+      "tags": [
+        "maker",
+        "world"
+      ]
+    },
+    {
+      "id": "db-maltego-dark",
+      "name": "maltego dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "maltego-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "maltego",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-maltego-light",
+      "name": "maltego light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "maltego-light",
+      "category": "Brand Logos",
+      "tags": [
+        "maltego",
+        "light"
+      ]
+    },
+    {
+      "id": "db-maltego-wordmark-dark",
+      "name": "maltego wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "maltego-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "maltego",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-maltego-wordmark-light",
+      "name": "maltego wordmark light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "maltego-wordmark-light",
+      "category": "Brand Logos",
+      "tags": [
+        "maltego",
+        "wordmark",
+        "light"
+      ]
+    },
+    {
+      "id": "db-maltego",
+      "name": "maltego",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "maltego",
+      "category": "Brand Logos",
+      "tags": [
+        "maltego"
+      ]
+    },
+    {
+      "id": "db-manga-dex",
+      "name": "manga dex",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "manga-dex",
+      "category": "Brand Logos",
+      "tags": [
+        "manga",
+        "dex"
+      ]
+    },
+    {
+      "id": "db-manjaro-linux",
+      "name": "manjaro linux",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "manjaro-linux",
+      "category": "Brand Logos",
+      "tags": [
+        "manjaro",
+        "linux"
+      ]
+    },
+    {
+      "id": "db-mantrae-dark",
+      "name": "mantrae dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mantrae-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "mantrae",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-mantrae-light",
+      "name": "mantrae light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mantrae-light",
+      "category": "Brand Logos",
+      "tags": [
+        "mantrae",
+        "light"
+      ]
+    },
+    {
+      "id": "db-mantrae",
+      "name": "mantrae",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mantrae",
+      "category": "Brand Logos",
+      "tags": [
+        "mantrae"
+      ]
+    },
+    {
+      "id": "db-many-notes",
+      "name": "many notes",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "many-notes",
+      "category": "Brand Logos",
+      "tags": [
+        "many",
+        "notes"
+      ]
+    },
+    {
+      "id": "db-manyfold",
+      "name": "manyfold",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "manyfold",
+      "category": "Brand Logos",
+      "tags": [
+        "manyfold"
+      ]
+    },
+    {
+      "id": "db-maptiler",
+      "name": "maptiler",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "maptiler",
+      "category": "Brand Logos",
+      "tags": [
+        "maptiler"
+      ]
+    },
+    {
+      "id": "db-mapy",
+      "name": "mapy",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mapy",
+      "category": "Brand Logos",
+      "tags": [
+        "mapy"
+      ]
+    },
+    {
+      "id": "db-mariadb",
+      "name": "mariadb",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mariadb",
+      "category": "Brand Logos",
+      "tags": [
+        "mariadb"
+      ]
+    },
+    {
+      "id": "db-marimo",
+      "name": "marimo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "marimo",
+      "category": "Brand Logos",
+      "tags": [
+        "marimo"
+      ]
+    },
+    {
+      "id": "db-marktplaats",
+      "name": "marktplaats",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "marktplaats",
+      "category": "Brand Logos",
+      "tags": [
+        "marktplaats"
+      ]
+    },
+    {
+      "id": "db-mastodon",
+      "name": "mastodon",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mastodon",
+      "category": "Brand Logos",
+      "tags": [
+        "mastodon"
+      ]
+    },
+    {
+      "id": "db-matomo",
+      "name": "matomo",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "matomo",
+      "category": "Brand Logos",
+      "tags": [
+        "matomo"
+      ]
+    },
+    {
+      "id": "db-matrix-light",
+      "name": "matrix light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "matrix-light",
+      "category": "Brand Logos",
+      "tags": [
+        "matrix",
+        "light"
+      ]
+    },
+    {
+      "id": "db-matrix-synapse-light",
+      "name": "matrix synapse light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "matrix-synapse-light",
+      "category": "Brand Logos",
+      "tags": [
+        "matrix",
+        "synapse",
+        "light"
+      ]
+    },
+    {
+      "id": "db-matrix-synapse",
+      "name": "matrix synapse",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "matrix-synapse",
+      "category": "Brand Logos",
+      "tags": [
+        "matrix",
+        "synapse"
+      ]
+    },
+    {
+      "id": "db-matrix",
+      "name": "matrix",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "matrix",
+      "category": "Brand Logos",
+      "tags": [
+        "matrix"
+      ]
+    },
+    {
+      "id": "db-matter-light",
+      "name": "matter light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "matter-light",
+      "category": "Brand Logos",
+      "tags": [
+        "matter",
+        "light"
+      ]
+    },
+    {
+      "id": "db-matter",
+      "name": "matter",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "matter",
+      "category": "Brand Logos",
+      "tags": [
+        "matter"
+      ]
+    },
+    {
+      "id": "db-matterbridge",
+      "name": "matterbridge",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "matterbridge",
+      "category": "Brand Logos",
+      "tags": [
+        "matterbridge"
+      ]
+    },
+    {
+      "id": "db-mattermost",
+      "name": "mattermost",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mattermost",
+      "category": "Brand Logos",
+      "tags": [
+        "mattermost"
+      ]
+    },
+    {
+      "id": "db-mautic",
+      "name": "mautic",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mautic",
+      "category": "Brand Logos",
+      "tags": [
+        "mautic"
+      ]
+    },
+    {
+      "id": "db-max",
+      "name": "max",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "max",
+      "category": "Brand Logos",
+      "tags": [
+        "max"
+      ]
+    },
+    {
+      "id": "db-mayan-edms-light",
+      "name": "mayan edms light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mayan-edms-light",
+      "category": "Brand Logos",
+      "tags": [
+        "mayan",
+        "edms",
+        "light"
+      ]
+    },
+    {
+      "id": "db-mayan-edms",
+      "name": "mayan edms",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mayan-edms",
+      "category": "Brand Logos",
+      "tags": [
+        "mayan",
+        "edms"
+      ]
+    },
+    {
+      "id": "db-maybe",
+      "name": "maybe",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "maybe",
+      "category": "Brand Logos",
+      "tags": [
+        "maybe"
+      ]
+    },
+    {
+      "id": "db-mbin",
+      "name": "mbin",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mbin",
+      "category": "Brand Logos",
+      "tags": [
+        "mbin"
+      ]
+    },
+    {
+      "id": "db-mealie",
+      "name": "mealie",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mealie",
+      "category": "Brand Logos",
+      "tags": [
+        "mealie"
+      ]
+    },
+    {
+      "id": "db-medama",
+      "name": "medama",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "medama",
+      "category": "Brand Logos",
+      "tags": [
+        "medama"
+      ]
+    },
+    {
+      "id": "db-media-manager",
+      "name": "media manager",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "media-manager",
+      "category": "Brand Logos",
+      "tags": [
+        "media",
+        "manager"
+      ]
+    },
+    {
+      "id": "db-mediafire",
+      "name": "mediafire",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mediafire",
+      "category": "Brand Logos",
+      "tags": [
+        "mediafire"
+      ]
+    },
+    {
+      "id": "db-mediathekview",
+      "name": "mediathekview",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mediathekview",
+      "category": "Brand Logos",
+      "tags": [
+        "mediathekview"
+      ]
+    },
+    {
+      "id": "db-mediawiki",
+      "name": "mediawiki",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mediawiki",
+      "category": "Brand Logos",
+      "tags": [
+        "mediawiki"
+      ]
+    },
+    {
+      "id": "db-medium-dark",
+      "name": "medium dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "medium-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "medium",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-medium-light",
+      "name": "medium light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "medium-light",
+      "category": "Brand Logos",
+      "tags": [
+        "medium",
+        "light"
+      ]
+    },
+    {
+      "id": "db-mediux",
+      "name": "mediux",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mediux",
+      "category": "Brand Logos",
+      "tags": [
+        "mediux"
+      ]
+    },
+    {
+      "id": "db-medusa-light",
+      "name": "medusa light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "medusa-light",
+      "category": "Brand Logos",
+      "tags": [
+        "medusa",
+        "light"
+      ]
+    },
+    {
+      "id": "db-medusa",
+      "name": "medusa",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "medusa",
+      "category": "Brand Logos",
+      "tags": [
+        "medusa"
+      ]
+    },
+    {
+      "id": "db-mega-nz-dark",
+      "name": "mega nz dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mega-nz-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "mega",
+        "nz",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-mega-nz",
+      "name": "mega nz",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mega-nz",
+      "category": "Brand Logos",
+      "tags": [
+        "mega",
+        "nz"
+      ]
+    },
+    {
+      "id": "db-meilisearch",
+      "name": "meilisearch",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "meilisearch",
+      "category": "Brand Logos",
+      "tags": [
+        "meilisearch"
+      ]
+    },
+    {
+      "id": "db-memories-light",
+      "name": "memories light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "memories-light",
+      "category": "Brand Logos",
+      "tags": [
+        "memories",
+        "light"
+      ]
+    },
+    {
+      "id": "db-memories",
+      "name": "memories",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "memories",
+      "category": "Brand Logos",
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "db-memos",
+      "name": "memos",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "memos",
+      "category": "Brand Logos",
+      "tags": [
+        "memos"
+      ]
+    },
+    {
+      "id": "db-meraki",
+      "name": "meraki",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "meraki",
+      "category": "Brand Logos",
+      "tags": [
+        "meraki"
+      ]
+    },
+    {
+      "id": "db-mercusys",
+      "name": "mercusys",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mercusys",
+      "category": "Brand Logos",
+      "tags": [
+        "mercusys"
+      ]
+    },
+    {
+      "id": "db-mergeable-dark",
+      "name": "mergeable dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mergeable-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "mergeable",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-mergeable",
+      "name": "mergeable",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mergeable",
+      "category": "Brand Logos",
+      "tags": [
+        "mergeable"
+      ]
+    },
+    {
+      "id": "db-meshping-light",
+      "name": "meshping light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "meshping-light",
+      "category": "Brand Logos",
+      "tags": [
+        "meshping",
+        "light"
+      ]
+    },
+    {
+      "id": "db-meshping",
+      "name": "meshping",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "meshping",
+      "category": "Brand Logos",
+      "tags": [
+        "meshping"
+      ]
+    },
+    {
+      "id": "db-meshtastic",
+      "name": "meshtastic",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "meshtastic",
+      "category": "Brand Logos",
+      "tags": [
+        "meshtastic"
+      ]
+    },
+    {
+      "id": "db-meta",
+      "name": "meta",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "meta",
+      "category": "Brand Logos",
+      "tags": [
+        "meta"
+      ]
+    },
+    {
+      "id": "db-metabase",
+      "name": "metabase",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "metabase",
+      "category": "Brand Logos",
+      "tags": [
+        "metabase"
+      ]
+    },
+    {
+      "id": "db-metabrainz",
+      "name": "metabrainz",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "metabrainz",
+      "category": "Brand Logos",
+      "tags": [
+        "metabrainz"
+      ]
+    },
+    {
+      "id": "db-metallb",
+      "name": "metallb",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "metallb",
+      "category": "Brand Logos",
+      "tags": [
+        "metallb"
+      ]
+    },
+    {
+      "id": "db-metube",
+      "name": "metube",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "metube",
+      "category": "Brand Logos",
+      "tags": [
+        "metube"
+      ]
+    },
+    {
+      "id": "db-microsoft-365-admin-center",
+      "name": "microsoft 365 admin center",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "microsoft-365-admin-center",
+      "category": "Brand Logos",
+      "tags": [
+        "microsoft",
+        "365",
+        "admin",
+        "center"
+      ]
+    },
+    {
+      "id": "db-microsoft-365",
+      "name": "microsoft 365",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "microsoft-365",
+      "category": "Brand Logos",
+      "tags": [
+        "microsoft",
+        "365"
+      ]
+    },
+    {
+      "id": "db-microsoft-access",
+      "name": "microsoft access",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "microsoft-access",
+      "category": "Brand Logos",
+      "tags": [
+        "microsoft",
+        "access"
+      ]
+    },
+    {
+      "id": "db-microsoft-azure",
+      "name": "microsoft azure",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "microsoft-azure",
+      "category": "Brand Logos",
+      "tags": [
+        "microsoft",
+        "azure"
+      ]
+    },
+    {
+      "id": "db-microsoft-bing",
+      "name": "microsoft bing",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "microsoft-bing",
+      "category": "Brand Logos",
+      "tags": [
+        "microsoft",
+        "bing"
+      ]
+    },
+    {
+      "id": "db-microsoft-copilot",
+      "name": "microsoft copilot",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "microsoft-copilot",
+      "category": "Brand Logos",
+      "tags": [
+        "microsoft",
+        "copilot"
+      ]
+    },
+    {
+      "id": "db-microsoft-defender",
+      "name": "microsoft defender",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "microsoft-defender",
+      "category": "Brand Logos",
+      "tags": [
+        "microsoft",
+        "defender"
+      ]
+    },
+    {
+      "id": "db-microsoft-edge",
+      "name": "microsoft edge",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "microsoft-edge",
+      "category": "Brand Logos",
+      "tags": [
+        "microsoft",
+        "edge"
+      ]
+    },
+    {
+      "id": "db-microsoft-excel",
+      "name": "microsoft excel",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "microsoft-excel",
+      "category": "Brand Logos",
+      "tags": [
+        "microsoft",
+        "excel"
+      ]
+    },
+    {
+      "id": "db-microsoft-exchange",
+      "name": "microsoft exchange",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "microsoft-exchange",
+      "category": "Brand Logos",
+      "tags": [
+        "microsoft",
+        "exchange"
+      ]
+    },
+    {
+      "id": "db-microsoft-intune",
+      "name": "microsoft intune",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "microsoft-intune",
+      "category": "Brand Logos",
+      "tags": [
+        "microsoft",
+        "intune"
+      ]
+    },
+    {
+      "id": "db-microsoft-office",
+      "name": "microsoft office",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "microsoft-office",
+      "category": "Brand Logos",
+      "tags": [
+        "microsoft",
+        "office"
+      ]
+    },
+    {
+      "id": "db-microsoft-onedrive",
+      "name": "microsoft onedrive",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "microsoft-onedrive",
+      "category": "Brand Logos",
+      "tags": [
+        "microsoft",
+        "onedrive"
+      ]
+    },
+    {
+      "id": "db-microsoft-onenote",
+      "name": "microsoft onenote",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "microsoft-onenote",
+      "category": "Brand Logos",
+      "tags": [
+        "microsoft",
+        "onenote"
+      ]
+    },
+    {
+      "id": "db-microsoft-outlook",
+      "name": "microsoft outlook",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "microsoft-outlook",
+      "category": "Brand Logos",
+      "tags": [
+        "microsoft",
+        "outlook"
+      ]
+    },
+    {
+      "id": "db-microsoft-power-automate",
+      "name": "microsoft power automate",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "microsoft-power-automate",
+      "category": "Brand Logos",
+      "tags": [
+        "microsoft",
+        "power",
+        "automate"
+      ]
+    },
+    {
+      "id": "db-microsoft-powerpoint",
+      "name": "microsoft powerpoint",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "microsoft-powerpoint",
+      "category": "Brand Logos",
+      "tags": [
+        "microsoft",
+        "powerpoint"
+      ]
+    },
+    {
+      "id": "db-microsoft-sharepoint",
+      "name": "microsoft sharepoint",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "microsoft-sharepoint",
+      "category": "Brand Logos",
+      "tags": [
+        "microsoft",
+        "sharepoint"
+      ]
+    },
+    {
+      "id": "db-microsoft-sql-server-light",
+      "name": "microsoft sql server light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "microsoft-sql-server-light",
+      "category": "Brand Logos",
+      "tags": [
+        "microsoft",
+        "sql",
+        "server",
+        "light"
+      ]
+    },
+    {
+      "id": "db-microsoft-sql-server",
+      "name": "microsoft sql server",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "microsoft-sql-server",
+      "category": "Brand Logos",
+      "tags": [
+        "microsoft",
+        "sql",
+        "server"
+      ]
+    },
+    {
+      "id": "db-microsoft-teams",
+      "name": "microsoft teams",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "microsoft-teams",
+      "category": "Brand Logos",
+      "tags": [
+        "microsoft",
+        "teams"
+      ]
+    },
+    {
+      "id": "db-microsoft-to-do",
+      "name": "microsoft to do",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "microsoft-to-do",
+      "category": "Brand Logos",
+      "tags": [
+        "microsoft",
+        "to",
+        "do"
+      ]
+    },
+    {
+      "id": "db-microsoft-windows",
+      "name": "microsoft windows",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "microsoft-windows",
+      "category": "Brand Logos",
+      "tags": [
+        "microsoft",
+        "windows"
+      ]
+    },
+    {
+      "id": "db-microsoft-word",
+      "name": "microsoft word",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "microsoft-word",
+      "category": "Brand Logos",
+      "tags": [
+        "microsoft",
+        "word"
+      ]
+    },
+    {
+      "id": "db-microsoft",
+      "name": "microsoft",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "microsoft",
+      "category": "Brand Logos",
+      "tags": [
+        "microsoft"
+      ]
+    },
+    {
+      "id": "db-mikrotik-light",
+      "name": "mikrotik light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mikrotik-light",
+      "category": "Brand Logos",
+      "tags": [
+        "mikrotik",
+        "light"
+      ]
+    },
+    {
+      "id": "db-mikrotik",
+      "name": "mikrotik",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mikrotik",
+      "category": "Brand Logos",
+      "tags": [
+        "mikrotik"
+      ]
+    },
+    {
+      "id": "db-minecraft",
+      "name": "minecraft",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "minecraft",
+      "category": "Brand Logos",
+      "tags": [
+        "minecraft"
+      ]
+    },
+    {
+      "id": "db-miniflux-light",
+      "name": "miniflux light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "miniflux-light",
+      "category": "Brand Logos",
+      "tags": [
+        "miniflux",
+        "light"
+      ]
+    },
+    {
+      "id": "db-miniflux",
+      "name": "miniflux",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "miniflux",
+      "category": "Brand Logos",
+      "tags": [
+        "miniflux"
+      ]
+    },
+    {
+      "id": "db-minio-light",
+      "name": "minio light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "minio-light",
+      "category": "Brand Logos",
+      "tags": [
+        "minio",
+        "light"
+      ]
+    },
+    {
+      "id": "db-minio",
+      "name": "minio",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "minio",
+      "category": "Brand Logos",
+      "tags": [
+        "minio"
+      ]
+    },
+    {
+      "id": "db-miro",
+      "name": "miro",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "miro",
+      "category": "Brand Logos",
+      "tags": [
+        "miro"
+      ]
+    },
+    {
+      "id": "db-misskey-light",
+      "name": "misskey light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "misskey-light",
+      "category": "Brand Logos",
+      "tags": [
+        "misskey",
+        "light"
+      ]
+    },
+    {
+      "id": "db-misskey",
+      "name": "misskey",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "misskey",
+      "category": "Brand Logos",
+      "tags": [
+        "misskey"
+      ]
+    },
+    {
+      "id": "db-mistral-ai",
+      "name": "mistral ai",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mistral-ai",
+      "category": "Brand Logos",
+      "tags": [
+        "mistral",
+        "ai"
+      ]
+    },
+    {
+      "id": "db-mitra",
+      "name": "mitra",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mitra",
+      "category": "Brand Logos",
+      "tags": [
+        "mitra"
+      ]
+    },
+    {
+      "id": "db-mixpost",
+      "name": "mixpost",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mixpost",
+      "category": "Brand Logos",
+      "tags": [
+        "mixpost"
+      ]
+    },
+    {
+      "id": "db-mkdocs-light",
+      "name": "mkdocs light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mkdocs-light",
+      "category": "Brand Logos",
+      "tags": [
+        "mkdocs",
+        "light"
+      ]
+    },
+    {
+      "id": "db-mkdocs",
+      "name": "mkdocs",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mkdocs",
+      "category": "Brand Logos",
+      "tags": [
+        "mkdocs"
+      ]
+    },
+    {
+      "id": "db-ml-flow-wordmark-dark",
+      "name": "ml flow wordmark dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ml-flow-wordmark-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "ml",
+        "flow",
+        "wordmark",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-ml-flow-wordmark",
+      "name": "ml flow wordmark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "ml-flow-wordmark",
+      "category": "Brand Logos",
+      "tags": [
+        "ml",
+        "flow",
+        "wordmark"
+      ]
+    },
+    {
+      "id": "db-mlb-tv",
+      "name": "mlb tv",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mlb-tv",
+      "category": "Brand Logos",
+      "tags": [
+        "mlb",
+        "tv"
+      ]
+    },
+    {
+      "id": "db-mobilizon",
+      "name": "mobilizon",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mobilizon",
+      "category": "Brand Logos",
+      "tags": [
+        "mobilizon"
+      ]
+    },
+    {
+      "id": "db-mobotix-light",
+      "name": "mobotix light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mobotix-light",
+      "category": "Brand Logos",
+      "tags": [
+        "mobotix",
+        "light"
+      ]
+    },
+    {
+      "id": "db-mobotix",
+      "name": "mobotix",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mobotix",
+      "category": "Brand Logos",
+      "tags": [
+        "mobotix"
+      ]
+    },
+    {
+      "id": "db-modrinth",
+      "name": "modrinth",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "modrinth",
+      "category": "Brand Logos",
+      "tags": [
+        "modrinth"
+      ]
+    },
+    {
+      "id": "db-mojeek",
+      "name": "mojeek",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mojeek",
+      "category": "Brand Logos",
+      "tags": [
+        "mojeek"
+      ]
+    },
+    {
+      "id": "db-monarch-money-light",
+      "name": "monarch money light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "monarch-money-light",
+      "category": "Brand Logos",
+      "tags": [
+        "monarch",
+        "money",
+        "light"
+      ]
+    },
+    {
+      "id": "db-monarch-money",
+      "name": "monarch money",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "monarch-money",
+      "category": "Brand Logos",
+      "tags": [
+        "monarch",
+        "money"
+      ]
+    },
+    {
+      "id": "db-monero",
+      "name": "monero",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "monero",
+      "category": "Brand Logos",
+      "tags": [
+        "monero"
+      ]
+    },
+    {
+      "id": "db-mongodb",
+      "name": "mongodb",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mongodb",
+      "category": "Brand Logos",
+      "tags": [
+        "mongodb"
+      ]
+    },
+    {
+      "id": "db-monica-light",
+      "name": "monica light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "monica-light",
+      "category": "Brand Logos",
+      "tags": [
+        "monica",
+        "light"
+      ]
+    },
+    {
+      "id": "db-monica",
+      "name": "monica",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "monica",
+      "category": "Brand Logos",
+      "tags": [
+        "monica"
+      ]
+    },
+    {
+      "id": "db-monkeytype",
+      "name": "monkeytype",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "monkeytype",
+      "category": "Brand Logos",
+      "tags": [
+        "monkeytype"
+      ]
+    },
+    {
+      "id": "db-moodist-dark",
+      "name": "moodist dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "moodist-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "moodist",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-moodist",
+      "name": "moodist",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "moodist",
+      "category": "Brand Logos",
+      "tags": [
+        "moodist"
+      ]
+    },
+    {
+      "id": "db-moodle-light",
+      "name": "moodle light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "moodle-light",
+      "category": "Brand Logos",
+      "tags": [
+        "moodle",
+        "light"
+      ]
+    },
+    {
+      "id": "db-moodle",
+      "name": "moodle",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "moodle",
+      "category": "Brand Logos",
+      "tags": [
+        "moodle"
+      ]
+    },
+    {
+      "id": "db-morphos",
+      "name": "morphos",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "morphos",
+      "category": "Brand Logos",
+      "tags": [
+        "morphos"
+      ]
+    },
+    {
+      "id": "db-morss",
+      "name": "morss",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "morss",
+      "category": "Brand Logos",
+      "tags": [
+        "morss"
+      ]
+    },
+    {
+      "id": "db-mosquitto",
+      "name": "mosquitto",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mosquitto",
+      "category": "Brand Logos",
+      "tags": [
+        "mosquitto"
+      ]
+    },
+    {
+      "id": "db-motioneye-dark",
+      "name": "motioneye dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "motioneye-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "motioneye",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-motioneye",
+      "name": "motioneye",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "motioneye",
+      "category": "Brand Logos",
+      "tags": [
+        "motioneye"
+      ]
+    },
+    {
+      "id": "db-mousehole-dark",
+      "name": "mousehole dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mousehole-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "mousehole",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-mousehole",
+      "name": "mousehole",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mousehole",
+      "category": "Brand Logos",
+      "tags": [
+        "mousehole"
+      ]
+    },
+    {
+      "id": "db-movie-pilot",
+      "name": "movie pilot",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "movie-pilot",
+      "category": "Brand Logos",
+      "tags": [
+        "movie",
+        "pilot"
+      ]
+    },
+    {
+      "id": "db-mqtt",
+      "name": "mqtt",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mqtt",
+      "category": "Brand Logos",
+      "tags": [
+        "mqtt"
+      ]
+    },
+    {
+      "id": "db-mstream",
+      "name": "mstream",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mstream",
+      "category": "Brand Logos",
+      "tags": [
+        "mstream"
+      ]
+    },
+    {
+      "id": "db-mtlynch-picoshare",
+      "name": "mtlynch picoshare",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mtlynch-picoshare",
+      "category": "Brand Logos",
+      "tags": [
+        "mtlynch",
+        "picoshare"
+      ]
+    },
+    {
+      "id": "db-mubi-dark",
+      "name": "mubi dark",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mubi-dark",
+      "category": "Brand Logos",
+      "tags": [
+        "mubi",
+        "dark"
+      ]
+    },
+    {
+      "id": "db-mubi",
+      "name": "mubi",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mubi",
+      "category": "Brand Logos",
+      "tags": [
+        "mubi"
+      ]
+    },
+    {
+      "id": "db-mullvad-browser",
+      "name": "mullvad browser",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mullvad-browser",
+      "category": "Brand Logos",
+      "tags": [
+        "mullvad",
+        "browser"
+      ]
+    },
+    {
+      "id": "db-mullvad-vpn",
+      "name": "mullvad vpn",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mullvad-vpn",
+      "category": "Brand Logos",
+      "tags": [
+        "mullvad",
+        "vpn"
+      ]
+    },
+    {
+      "id": "db-mullvad",
+      "name": "mullvad",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mullvad",
+      "category": "Brand Logos",
+      "tags": [
+        "mullvad"
+      ]
+    },
+    {
+      "id": "db-multi-scrobbler",
+      "name": "multi scrobbler",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "multi-scrobbler",
+      "category": "Brand Logos",
+      "tags": [
+        "multi",
+        "scrobbler"
+      ]
+    },
+    {
+      "id": "db-mumble-light",
+      "name": "mumble light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mumble-light",
+      "category": "Brand Logos",
+      "tags": [
+        "mumble",
+        "light"
+      ]
+    },
+    {
+      "id": "db-mumble",
+      "name": "mumble",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mumble",
+      "category": "Brand Logos",
+      "tags": [
+        "mumble"
+      ]
+    },
+    {
+      "id": "db-musescore",
+      "name": "musescore",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "musescore",
+      "category": "Brand Logos",
+      "tags": [
+        "musescore"
+      ]
+    },
+    {
+      "id": "db-music-assistant-light",
+      "name": "music assistant light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "music-assistant-light",
+      "category": "Brand Logos",
+      "tags": [
+        "music",
+        "assistant",
+        "light"
+      ]
+    },
+    {
+      "id": "db-music-assistant",
+      "name": "music assistant",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "music-assistant",
+      "category": "Brand Logos",
+      "tags": [
+        "music",
+        "assistant"
+      ]
+    },
+    {
+      "id": "db-musicbrainz-picard",
+      "name": "musicbrainz picard",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "musicbrainz-picard",
+      "category": "Brand Logos",
+      "tags": [
+        "musicbrainz",
+        "picard"
+      ]
+    },
+    {
+      "id": "db-musicbrainz",
+      "name": "musicbrainz",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "musicbrainz",
+      "category": "Brand Logos",
+      "tags": [
+        "musicbrainz"
+      ]
+    },
+    {
+      "id": "db-myheats-light",
+      "name": "myheats light",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "myheats-light",
+      "category": "Brand Logos",
+      "tags": [
+        "myheats",
+        "light"
+      ]
+    },
+    {
+      "id": "db-myheats",
+      "name": "myheats",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "myheats",
+      "category": "Brand Logos",
+      "tags": [
+        "myheats"
+      ]
+    },
+    {
+      "id": "db-mympd",
+      "name": "mympd",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mympd",
+      "category": "Brand Logos",
+      "tags": [
+        "mympd"
+      ]
+    },
+    {
+      "id": "db-myspeed",
+      "name": "myspeed",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "myspeed",
+      "category": "Brand Logos",
+      "tags": [
+        "myspeed"
+      ]
+    },
+    {
+      "id": "db-mysql",
+      "name": "mysql",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mysql",
+      "category": "Brand Logos",
+      "tags": [
+        "mysql"
+      ]
+    },
+    {
+      "id": "db-mysterium",
+      "name": "mysterium",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mysterium",
+      "category": "Brand Logos",
+      "tags": [
+        "mysterium"
+      ]
+    },
+    {
+      "id": "db-mythtv",
+      "name": "mythtv",
+      "provider": "db",
+      "sourcePackageKey": "dashboard-icons-main",
+      "licenseKey": "apache-2.0",
+      "formats": {
+        "svg": true,
+        "png": true,
+        "xml": false
+      },
+      "routeKey": "mythtv",
+      "category": "Brand Logos",
+      "tags": [
+        "mythtv"
+      ]
+    }
+  ]
+}

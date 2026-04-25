@@ -1,0 +1,1004 @@
+{
+  "chunkId": "iconify-006",
+  "sourceFile": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\data\\iconify-metadata-chunks\\iconify-006.json",
+  "generatedAt": "2026-04-20T17:44:59.480Z",
+  "packageKey": "iconify-iconify-006",
+  "batchSizes": {
+    "icons": 50,
+    "icon_formats": 500,
+    "icon_tags": 1000,
+    "icon_aliases": 500
+  },
+  "dedupe": {
+    "inputIcons": 4966,
+    "uniqueIcons": 4966,
+    "removedDuplicates": 0
+  },
+  "counts": {
+    "icons": 4966,
+    "icon_formats": 4966,
+    "icon_tags": 26418,
+    "icon_aliases": 128
+  },
+  "files": {
+    "packages": {
+      "fileName": "packages.sql",
+      "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\packages.sql",
+      "rows": 1
+    },
+    "icons": [
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0001.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0001.sql",
+        "rows": 50,
+        "batchIndex": 1
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0002.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0002.sql",
+        "rows": 50,
+        "batchIndex": 2
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0003.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0003.sql",
+        "rows": 50,
+        "batchIndex": 3
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0004.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0004.sql",
+        "rows": 50,
+        "batchIndex": 4
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0005.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0005.sql",
+        "rows": 50,
+        "batchIndex": 5
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0006.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0006.sql",
+        "rows": 50,
+        "batchIndex": 6
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0007.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0007.sql",
+        "rows": 50,
+        "batchIndex": 7
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0008.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0008.sql",
+        "rows": 50,
+        "batchIndex": 8
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0009.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0009.sql",
+        "rows": 50,
+        "batchIndex": 9
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0010.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0010.sql",
+        "rows": 50,
+        "batchIndex": 10
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0011.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0011.sql",
+        "rows": 50,
+        "batchIndex": 11
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0012.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0012.sql",
+        "rows": 50,
+        "batchIndex": 12
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0013.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0013.sql",
+        "rows": 50,
+        "batchIndex": 13
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0014.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0014.sql",
+        "rows": 50,
+        "batchIndex": 14
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0015.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0015.sql",
+        "rows": 50,
+        "batchIndex": 15
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0016.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0016.sql",
+        "rows": 50,
+        "batchIndex": 16
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0017.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0017.sql",
+        "rows": 50,
+        "batchIndex": 17
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0018.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0018.sql",
+        "rows": 50,
+        "batchIndex": 18
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0019.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0019.sql",
+        "rows": 50,
+        "batchIndex": 19
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0020.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0020.sql",
+        "rows": 50,
+        "batchIndex": 20
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0021.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0021.sql",
+        "rows": 50,
+        "batchIndex": 21
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0022.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0022.sql",
+        "rows": 50,
+        "batchIndex": 22
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0023.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0023.sql",
+        "rows": 50,
+        "batchIndex": 23
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0024.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0024.sql",
+        "rows": 50,
+        "batchIndex": 24
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0025.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0025.sql",
+        "rows": 50,
+        "batchIndex": 25
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0026.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0026.sql",
+        "rows": 50,
+        "batchIndex": 26
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0027.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0027.sql",
+        "rows": 50,
+        "batchIndex": 27
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0028.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0028.sql",
+        "rows": 50,
+        "batchIndex": 28
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0029.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0029.sql",
+        "rows": 50,
+        "batchIndex": 29
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0030.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0030.sql",
+        "rows": 50,
+        "batchIndex": 30
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0031.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0031.sql",
+        "rows": 50,
+        "batchIndex": 31
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0032.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0032.sql",
+        "rows": 50,
+        "batchIndex": 32
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0033.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0033.sql",
+        "rows": 50,
+        "batchIndex": 33
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0034.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0034.sql",
+        "rows": 50,
+        "batchIndex": 34
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0035.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0035.sql",
+        "rows": 50,
+        "batchIndex": 35
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0036.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0036.sql",
+        "rows": 50,
+        "batchIndex": 36
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0037.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0037.sql",
+        "rows": 50,
+        "batchIndex": 37
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0038.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0038.sql",
+        "rows": 50,
+        "batchIndex": 38
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0039.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0039.sql",
+        "rows": 50,
+        "batchIndex": 39
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0040.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0040.sql",
+        "rows": 50,
+        "batchIndex": 40
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0041.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0041.sql",
+        "rows": 50,
+        "batchIndex": 41
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0042.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0042.sql",
+        "rows": 50,
+        "batchIndex": 42
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0043.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0043.sql",
+        "rows": 50,
+        "batchIndex": 43
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0044.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0044.sql",
+        "rows": 50,
+        "batchIndex": 44
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0045.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0045.sql",
+        "rows": 50,
+        "batchIndex": 45
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0046.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0046.sql",
+        "rows": 50,
+        "batchIndex": 46
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0047.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0047.sql",
+        "rows": 50,
+        "batchIndex": 47
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0048.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0048.sql",
+        "rows": 50,
+        "batchIndex": 48
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0049.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0049.sql",
+        "rows": 50,
+        "batchIndex": 49
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0050.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0050.sql",
+        "rows": 50,
+        "batchIndex": 50
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0051.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0051.sql",
+        "rows": 50,
+        "batchIndex": 51
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0052.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0052.sql",
+        "rows": 50,
+        "batchIndex": 52
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0053.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0053.sql",
+        "rows": 50,
+        "batchIndex": 53
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0054.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0054.sql",
+        "rows": 50,
+        "batchIndex": 54
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0055.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0055.sql",
+        "rows": 50,
+        "batchIndex": 55
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0056.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0056.sql",
+        "rows": 50,
+        "batchIndex": 56
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0057.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0057.sql",
+        "rows": 50,
+        "batchIndex": 57
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0058.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0058.sql",
+        "rows": 50,
+        "batchIndex": 58
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0059.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0059.sql",
+        "rows": 50,
+        "batchIndex": 59
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0060.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0060.sql",
+        "rows": 50,
+        "batchIndex": 60
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0061.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0061.sql",
+        "rows": 50,
+        "batchIndex": 61
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0062.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0062.sql",
+        "rows": 50,
+        "batchIndex": 62
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0063.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0063.sql",
+        "rows": 50,
+        "batchIndex": 63
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0064.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0064.sql",
+        "rows": 50,
+        "batchIndex": 64
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0065.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0065.sql",
+        "rows": 50,
+        "batchIndex": 65
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0066.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0066.sql",
+        "rows": 50,
+        "batchIndex": 66
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0067.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0067.sql",
+        "rows": 50,
+        "batchIndex": 67
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0068.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0068.sql",
+        "rows": 50,
+        "batchIndex": 68
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0069.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0069.sql",
+        "rows": 50,
+        "batchIndex": 69
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0070.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0070.sql",
+        "rows": 50,
+        "batchIndex": 70
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0071.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0071.sql",
+        "rows": 50,
+        "batchIndex": 71
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0072.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0072.sql",
+        "rows": 50,
+        "batchIndex": 72
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0073.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0073.sql",
+        "rows": 50,
+        "batchIndex": 73
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0074.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0074.sql",
+        "rows": 50,
+        "batchIndex": 74
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0075.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0075.sql",
+        "rows": 50,
+        "batchIndex": 75
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0076.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0076.sql",
+        "rows": 50,
+        "batchIndex": 76
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0077.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0077.sql",
+        "rows": 50,
+        "batchIndex": 77
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0078.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0078.sql",
+        "rows": 50,
+        "batchIndex": 78
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0079.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0079.sql",
+        "rows": 50,
+        "batchIndex": 79
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0080.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0080.sql",
+        "rows": 50,
+        "batchIndex": 80
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0081.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0081.sql",
+        "rows": 50,
+        "batchIndex": 81
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0082.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0082.sql",
+        "rows": 50,
+        "batchIndex": 82
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0083.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0083.sql",
+        "rows": 50,
+        "batchIndex": 83
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0084.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0084.sql",
+        "rows": 50,
+        "batchIndex": 84
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0085.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0085.sql",
+        "rows": 50,
+        "batchIndex": 85
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0086.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0086.sql",
+        "rows": 50,
+        "batchIndex": 86
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0087.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0087.sql",
+        "rows": 50,
+        "batchIndex": 87
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0088.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0088.sql",
+        "rows": 50,
+        "batchIndex": 88
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0089.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0089.sql",
+        "rows": 50,
+        "batchIndex": 89
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0090.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0090.sql",
+        "rows": 50,
+        "batchIndex": 90
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0091.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0091.sql",
+        "rows": 50,
+        "batchIndex": 91
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0092.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0092.sql",
+        "rows": 50,
+        "batchIndex": 92
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0093.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0093.sql",
+        "rows": 50,
+        "batchIndex": 93
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0094.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0094.sql",
+        "rows": 50,
+        "batchIndex": 94
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0095.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0095.sql",
+        "rows": 50,
+        "batchIndex": 95
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0096.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0096.sql",
+        "rows": 50,
+        "batchIndex": 96
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0097.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0097.sql",
+        "rows": 50,
+        "batchIndex": 97
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0098.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0098.sql",
+        "rows": 50,
+        "batchIndex": 98
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0099.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0099.sql",
+        "rows": 50,
+        "batchIndex": 99
+      },
+      {
+        "table": "icons",
+        "fileName": "icons.batch-0100.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icons\\icons.batch-0100.sql",
+        "rows": 16,
+        "batchIndex": 100
+      }
+    ],
+    "icon_formats": [
+      {
+        "table": "icon_formats",
+        "fileName": "icon_formats.batch-0001.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0001.sql",
+        "rows": 500,
+        "batchIndex": 1
+      },
+      {
+        "table": "icon_formats",
+        "fileName": "icon_formats.batch-0002.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0002.sql",
+        "rows": 500,
+        "batchIndex": 2
+      },
+      {
+        "table": "icon_formats",
+        "fileName": "icon_formats.batch-0003.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0003.sql",
+        "rows": 500,
+        "batchIndex": 3
+      },
+      {
+        "table": "icon_formats",
+        "fileName": "icon_formats.batch-0004.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0004.sql",
+        "rows": 500,
+        "batchIndex": 4
+      },
+      {
+        "table": "icon_formats",
+        "fileName": "icon_formats.batch-0005.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0005.sql",
+        "rows": 500,
+        "batchIndex": 5
+      },
+      {
+        "table": "icon_formats",
+        "fileName": "icon_formats.batch-0006.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0006.sql",
+        "rows": 500,
+        "batchIndex": 6
+      },
+      {
+        "table": "icon_formats",
+        "fileName": "icon_formats.batch-0007.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0007.sql",
+        "rows": 500,
+        "batchIndex": 7
+      },
+      {
+        "table": "icon_formats",
+        "fileName": "icon_formats.batch-0008.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0008.sql",
+        "rows": 500,
+        "batchIndex": 8
+      },
+      {
+        "table": "icon_formats",
+        "fileName": "icon_formats.batch-0009.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0009.sql",
+        "rows": 500,
+        "batchIndex": 9
+      },
+      {
+        "table": "icon_formats",
+        "fileName": "icon_formats.batch-0010.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_formats\\icon_formats.batch-0010.sql",
+        "rows": 466,
+        "batchIndex": 10
+      }
+    ],
+    "icon_tags": [
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0001.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0001.sql",
+        "rows": 1000,
+        "batchIndex": 1
+      },
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0002.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0002.sql",
+        "rows": 1000,
+        "batchIndex": 2
+      },
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0003.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0003.sql",
+        "rows": 1000,
+        "batchIndex": 3
+      },
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0004.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0004.sql",
+        "rows": 1000,
+        "batchIndex": 4
+      },
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0005.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0005.sql",
+        "rows": 1000,
+        "batchIndex": 5
+      },
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0006.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0006.sql",
+        "rows": 1000,
+        "batchIndex": 6
+      },
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0007.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0007.sql",
+        "rows": 1000,
+        "batchIndex": 7
+      },
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0008.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0008.sql",
+        "rows": 1000,
+        "batchIndex": 8
+      },
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0009.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0009.sql",
+        "rows": 1000,
+        "batchIndex": 9
+      },
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0010.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0010.sql",
+        "rows": 1000,
+        "batchIndex": 10
+      },
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0011.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0011.sql",
+        "rows": 1000,
+        "batchIndex": 11
+      },
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0012.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0012.sql",
+        "rows": 1000,
+        "batchIndex": 12
+      },
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0013.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0013.sql",
+        "rows": 1000,
+        "batchIndex": 13
+      },
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0014.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0014.sql",
+        "rows": 1000,
+        "batchIndex": 14
+      },
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0015.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0015.sql",
+        "rows": 1000,
+        "batchIndex": 15
+      },
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0016.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0016.sql",
+        "rows": 1000,
+        "batchIndex": 16
+      },
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0017.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0017.sql",
+        "rows": 1000,
+        "batchIndex": 17
+      },
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0018.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0018.sql",
+        "rows": 1000,
+        "batchIndex": 18
+      },
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0019.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0019.sql",
+        "rows": 1000,
+        "batchIndex": 19
+      },
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0020.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0020.sql",
+        "rows": 1000,
+        "batchIndex": 20
+      },
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0021.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0021.sql",
+        "rows": 1000,
+        "batchIndex": 21
+      },
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0022.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0022.sql",
+        "rows": 1000,
+        "batchIndex": 22
+      },
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0023.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0023.sql",
+        "rows": 1000,
+        "batchIndex": 23
+      },
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0024.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0024.sql",
+        "rows": 1000,
+        "batchIndex": 24
+      },
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0025.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0025.sql",
+        "rows": 1000,
+        "batchIndex": 25
+      },
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0026.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0026.sql",
+        "rows": 1000,
+        "batchIndex": 26
+      },
+      {
+        "table": "icon_tags",
+        "fileName": "icon_tags.batch-0027.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_tags\\icon_tags.batch-0027.sql",
+        "rows": 418,
+        "batchIndex": 27
+      }
+    ],
+    "icon_aliases": [
+      {
+        "table": "icon_aliases",
+        "fileName": "icon_aliases.batch-0001.sql",
+        "filePath": "D:\\hus\\Nour01-Workspace\\web\\nour01ui\\db\\iconify\\table-batches\\iconify-006\\icon_aliases\\icon_aliases.batch-0001.sql",
+        "rows": 128,
+        "batchIndex": 1
+      }
+    ]
+  }
+}
